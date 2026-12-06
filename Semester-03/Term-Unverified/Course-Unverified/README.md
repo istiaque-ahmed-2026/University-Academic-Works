@@ -4,11 +4,12 @@
 
 Course or semester placement needs confirmation. / কোর্স বা সেমিস্টার যাচাই প্রয়োজন।
 
-**Source files in private archive:** 3 / ব্যক্তিগত আর্কাইভে 3টি ফাইল।
+**Source files represented in this catalog:** 4 / এই তালিকায় 4টি মূল ফাইল।
 
 | Category | Material | বাংলা |
 | --- | --- | --- |
 | Source code | [Grade-Calculator.c](Source-Code/Grade-Calculator.c); course unverified | গ্রেড ক্যালকুলেটর, কোর্স নিশ্চিত নয় |
+| Lab report | KVL report (mislabeled Bangla assignment in original archive) | KVL রিপোর্ট; মূল ফাইলের নামে ভুল ছিল |
 | Review only | Two unverified lab photographs | যাচাইয়ের জন্য দুটি ল্যাব ছবি |
 
 **Publication status / প্রকাশের অবস্থা:** This is a catalog of the locally organized archive. The linked C source is published and verified byte-for-byte. Remaining original files are not yet published on GitHub. Instructor materials and group work require permission; personal identifiers must be removed before public release.
@@ -16,3 +17,9 @@ Course or semester placement needs confirmation. / কোর্স বা সে
 এটি স্থানীয়ভাবে সাজানো আর্কাইভের তালিকা। লিংক করা C সোর্স প্রকাশিত ও মূল ফাইলের সঙ্গে যাচাইকৃত। বাকি মূল ফাইলগুলো এখনো GitHub-এ প্রকাশ করা হয়নি। শিক্ষকের উপকরণ ও গ্রুপের কাজে অনুমতি এবং ব্যক্তিগত তথ্য যাচাই প্রয়োজন।
 
 Historical source code; grading thresholds are not verified as current policy. / পুরোনো কোড; বর্তমান গ্রেডিং নীতি হিসেবে যাচাই করা হয়নি।
+
+## Batch 5 — Public results extracts / প্রকাশযোগ্য ফলাফলের অংশ
+
+These are derived copies of historical student results, not full original reports. Available measurement tables, student calculations, results and reviewed graphs are retained where appropriate. Personal covers, signatures, instructor instructions, theory handouts and unreviewed images are omitted. PDF copies are regenerated; calculations and historical answers have not been corrected or independently verified. / এগুলো পুরোনো রিপোর্টের ফলাফলভিত্তিক প্রকাশযোগ্য অংশ, পূর্ণ মূল রিপোর্ট নয়। প্রযোজ্য ক্ষেত্রে পরিমাপ, হিসাব, ফলাফল ও যাচাইকৃত গ্রাফ রাখা হয়েছে। ব্যক্তিগত তথ্য, স্বাক্ষর, শিক্ষকের নির্দেশনা ও যাচাই না করা ছবি বাদ। PDF নতুন করে তৈরি; পুরোনো সমাধান ও হিসাবের যথার্থতা স্বাধীনভাবে যাচাই করা হয়নি।
+
+- [KVL-Lab-Report-Course-Unverified-Public-Results.docx](Lab-Reports/KVL-Lab-Report-Course-Unverified-Public-Results.docx)

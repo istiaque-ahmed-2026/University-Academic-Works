@@ -2,14 +2,6 @@
 
 বাংলা ভাষা ও সাহিত্য।
 
-Provisional third-semester placement based on the supplied archive. / প্রদত্ত আর্কাইভের ভিত্তিতে আপাতত তৃতীয় সেমিস্টারে রাখা হয়েছে।
+The source file labeled as a Bangla assignment contains a KVL circuit lab report instead. No verified Bangla assignment is represented by that file. The source archive is unchanged; the public results extract is cataloged [under Course-Unverified](../Term-Unverified/Course-Unverified/Lab-Reports/KVL-Lab-Report-Course-Unverified-Public-Results.docx).
 
-**Source files in private archive:** 1 / ব্যক্তিগত আর্কাইভে 1টি ফাইল।
-
-| Category | Material | বাংলা |
-| --- | --- | --- |
-| Assignments | Student movements and uprisings in Bangladesh | বাংলাদেশের ছাত্র আন্দোলন ও গণঅভ্যুত্থান বিষয়ক অ্যাসাইনমেন্ট |
-
-**Publication status / প্রকাশের অবস্থা:** This is a catalog of the locally organized archive. The listed original files are not yet published on GitHub. Instructor materials and group work require permission; personal identifiers must be removed before public release.
-
-এটি স্থানীয়ভাবে সাজানো আর্কাইভের তালিকা। তালিকার মূল ফাইলগুলো এখনো GitHub-এ প্রকাশ করা হয়নি। শিক্ষকের উপকরণ ও গ্রুপের কাজে অনুমতি এবং ব্যক্তিগত তথ্য যাচাই প্রয়োজন।
+বাংলা অ্যাসাইনমেন্ট নামে থাকা ফাইলটিতে আসলে KVL সার্কিট ল্যাব রিপোর্ট পাওয়া গেছে। মূল আর্কাইভ অপরিবর্তিত; প্রকাশযোগ্য ফলাফলের অংশ কোর্স যাচাইয়ের ফোল্ডারে রাখা হয়েছে।

@@ -1,17 +1,17 @@
 # Semester 03 / তৃতীয় সেমিস্টার
 
-The archive contains work associated with Semester 03 and material from potentially different terms. Four course folders have been provisionally placed in Semester 03; other material is separately indexed pending term verification.
+The archive contains work associated with Semester 03 and material from potentially different terms. Three course folders have been provisionally placed in Semester 03; other material is separately indexed pending term verification.
 
-তৃতীয় সেমিস্টারের আর্কাইভে সম্ভাব্য অন্য সেমিস্টারের ফাইলও পাওয়া গেছে। চারটি কোর্সের উপকরণ আপাতত তৃতীয় সেমিস্টারে রাখা হয়েছে; বাকিগুলো সেমিস্টার যাচাইয়ের জন্য আলাদা।
+তৃতীয় সেমিস্টারের আর্কাইভে সম্ভাব্য অন্য সেমিস্টারের ফাইলও পাওয়া গেছে। তিনটি কোর্সের উপকরণ আপাতত তৃতীয় সেমিস্টারে রাখা হয়েছে; বাকিগুলো সেমিস্টার যাচাইয়ের জন্য আলাদা।
 
 | Course | বাংলা | Source files |
 | --- | --- | --- |
 | [CSE 1201 — Structured Programming](CSE-1201-Structured-Programming/README.md) | স্ট্রাকচার্ড প্রোগ্রামিং | 6 |
 | [EEE 1101 — Electrical Circuits I](EEE-1101-Electrical-Circuits-I/README.md) | ইলেকট্রিক্যাল সার্কিটস I | 2 |
 | [EEE 1102 / ETE 102 — Electrical Circuit I Lab](EEE-1102-Electrical-Circuits-I-Lab/README.md) | ইলেকট্রিক্যাল সার্কিট ল্যাব I | 5 |
-| [UCC 1101 — Bangla Bhasha O Sahitya](UCC-1101-Bangla-Bhasha-O-Sahitya/README.md) | বাংলা ভাষা ও সাহিত্য | 1 |
+| [UCC 1101 — Bangla Bhasha O Sahitya](UCC-1101-Bangla-Bhasha-O-Sahitya/README.md) | বাংলা ভাষা ও সাহিত্য (ফাইলের বিষয় ভিন্ন) | 0 |
 
-[Term-unverified materials (43 files) / সেমিস্টার যাচাই প্রয়োজন](Term-Unverified/README.md)
+[Term-unverified materials (44 files) / সেমিস্টার যাচাই প্রয়োজন](Term-Unverified/README.md)
 
 75 extracted files; 57 retained in the private organized archive; 18 excluded (9 administrative/routine files, 4 exact duplicates, and 5 other unsuitable items). Editable and PDF versions count as separate files.
 
@@ -42,3 +42,5 @@ These two DOCX files are text-only public copies of the student's original answe
 Public text copies preserve the available answers and code, excluding cover information, images and output screenshots. Assignment 01 contains corrupt image data in the source; its text was recovered. Assignment 04 includes an incomplete original solution. Neither was corrected or execution-tested. / মূল উত্তর ও কোডের টেক্সট রাখা হয়েছে; কভার, ছবি ও স্ক্রিনশট বাদ। Assignment 01-এর মূল ছবির ডেটা নষ্ট; টেক্সট উদ্ধার করা হয়েছে। Assignment 04-এ একটি অসম্পূর্ণ মূল সমাধান আছে। সমাধান সংশোধন বা চালিয়ে পরীক্ষা করা হয়নি।
 
 [Upload progress / আপলোডের অগ্রগতি](UPLOAD-PROGRESS.md)
+
+Batch 5: 19 public results extracts published. One source labeled as a Bangla assignment contains a KVL lab report; it is cataloged as course-unverified. Current total: 39 of 57 represented; 18 pending. / পঞ্চম ব্যাচে ১৯টি ফলাফলভিত্তিক কপি প্রকাশিত। বাংলা অ্যাসাইনমেন্ট নামে থাকা KVL রিপোর্টটি কোর্স যাচাইয়ের তালিকায় রাখা হয়েছে। মোট ৫৭টির ৩৯টির সংস্করণ প্রকাশিত, ১৮টি বাকি।
