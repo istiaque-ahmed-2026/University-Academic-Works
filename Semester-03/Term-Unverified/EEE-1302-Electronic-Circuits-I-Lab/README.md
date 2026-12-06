@@ -42,3 +42,7 @@ These are derived copies of historical student results, not full original report
 ## Pending instructor resources / শিক্ষকের উপকরণ
 
 The semiconductor diode handout (PDF), Zener diode handout (DOCX and PDF), and lab-report template (DOCX) are instructor-provided references. The first covers forward/reverse diode characteristics; the second covers reverse-bias behavior and breakdown voltage; the template outlines lab-report structure. Full files remain unpublished until sharing rights are confirmed. / সেমিকন্ডাক্টর ডায়োড হ্যান্ডআউট, জেনার ডায়োড হ্যান্ডআউটের দুই সংস্করণ ও ল্যাব রিপোর্ট টেমপ্লেট শিক্ষকের উপকরণ; প্রকাশের অনুমতি নিশ্চিত না হওয়া পর্যন্ত মূল ফাইল প্রকাশ হয়নি।
+
+## Batch 7 / সপ্তম ব্যাচ
+
+[Reference descriptions / রেফারেন্সের বিবরণ](Teacher-Provided-Materials/README.md) — newly written descriptions only; the original third-party files remain unpublished. / নতুন করে লেখা বিবরণ, অন্যের মূল ফাইল প্রকাশ করা হয়নি।

@@ -26,3 +26,9 @@ Course or semester placement needs confirmation. / কোর্স বা সে
 - [Virtual-Reality-Presentation-My-Section-Public.pdf](Group-Presentations/Virtual-Reality-Presentation-My-Section-Public.pdf) (individual speaking-section extract)
 
 Three writing documents are exact originals, with student document metadata but independently unverified authorship. Historical claims are not independently fact-checked. The summary extract omits the external article and compiled examples. The VR script includes only Person 3, explicitly marked as the student's own role. Other speakers and identifying information are excluded. The full group deck and three reference-presentation files remain unpublished because group/third-party rights are not confirmed. / তিনটি লেখার মূল ফাইল অপরিবর্তিত। সারাংশ অনুশীলনে বাইরের মূল নিবন্ধ ও সংকলিত উদাহরণ বাদ। VR স্ক্রিপ্টে শুধু নিজের হিসেবে চিহ্নিত তৃতীয় বক্তার অংশ আছে। অন্য বক্তাদের তথ্য বাদ। দলীয় স্লাইড ও তিনটি রেফারেন্স ফাইলের প্রকাশের অনুমতি নিশ্চিত নয়।
+
+## Batch 7 / সপ্তম ব্যাচ
+
+[Reference descriptions / রেফারেন্সের বিবরণ](Reference-Presentations/README.md) — newly written descriptions only; the original third-party files remain unpublished. / নতুন করে লেখা বিবরণ, অন্যের মূল ফাইল প্রকাশ করা হয়নি।
+
+[Virtual Reality — Practical Skills (PPTX)](Group-Presentations/Virtual-Reality-Practical-Skills-Individual-Extract.pptx) is a newly designed single-slide reconstruction of the student's own speaking topic, matched to the practical-skills section of the original deck and the individual speaking script. It is not the full original presentation. Original imagery, group identifiers and other members' contributions are omitted. / নিজের বক্তৃতার বিষয় থেকে নতুনভাবে তৈরি একটি স্লাইড; মূল পূর্ণ প্রেজেন্টেশন নয়। অন্য সদস্যদের অংশ, পরিচয় ও মূল ছবি বাদ দেওয়া হয়েছে।

@@ -42,4 +42,4 @@ Public text copies preserve the available answers and code, excluding cover info
 
 ## Current upload status / বর্তমান অগ্রগতি
 
-48 of 57 selected source files are represented: seven exact originals and 41 public copies. Nine remain withheld pending instructor/group publication rights and privacy review. See the [detailed upload ledger](Semester-03/UPLOAD-PROGRESS.md). / ৫৭টির মধ্যে ৪৮টির সংস্করণ প্রকাশিত: সাতটি মূল ফাইল, ৪১টি প্রকাশযোগ্য কপি। নয়টি উপকরণের প্রকাশের অনুমতি ও গোপনীয়তা যাচাই বাকি।
+49 of 57 selected source files are represented: seven exact originals and 42 public copies or reconstructions. Eight remain withheld pending third-party publication rights. See the [detailed upload ledger](Semester-03/UPLOAD-PROGRESS.md). / ৫৭টির মধ্যে ৪৯টির সংস্করণ প্রকাশিত: সাতটি মূল ফাইল, ৪২টি প্রকাশযোগ্য কপি বা পুনর্নির্মাণ। আটটির মূল ফাইল প্রকাশের অনুমতি নিশ্চিত নয়।
