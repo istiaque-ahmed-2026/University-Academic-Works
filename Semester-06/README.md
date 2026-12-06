@@ -8,11 +8,11 @@ The supplied sixth-semester archive contains 2,799 file entries and 412 unique b
 | [CSE 2202 — Algorithm Lab](CSE-2202-Algorithm-Lab/README.md) | 1 | 1 | 0 |
 | [CSE 2203 — Computer Organization and Architecture](CSE-2203-Computer-Organization-and-Architecture/README.md) | 12 | 7 | 5 |
 | [CSE 2200 — Design Project I](CSE-2200-Design-Project-I/README.md) | 53 | 0 | 53 |
-| [History (course code unverified)](Course-Unverified/History/README.md) | 6 | 0 | 6 |
-| [Statistics and Data Analysis (course code unverified)](Course-Unverified/Statistics-and-Data-Analysis/README.md) | 13 | 6 | 7 |
+| [History (course code unverified)](Course-Unverified/History/README.md) | 6 | 6 | 0 |
+| [Statistics and Data Analysis (course code unverified)](Course-Unverified/Statistics-and-Data-Analysis/README.md) | 13 | 7 | 6 |
 | [Other training and references](Course-Unverified/Other-Training-and-References/README.md) | 3 | 0 | 3 |
 | [Unclassified materials](Course-Unverified/Unclassified/README.md) | 3 | 0 | 3 |
-| Total | 93 | 16 | 77 |
+| Total | 93 | 23 | 70 |
 
 [Upload progress / আপলোডের অগ্রগতি](UPLOAD-PROGRESS.md)
 
@@ -22,3 +22,11 @@ Teacher and group permission for Semester 03 does not automatically apply to thi
 
 12 new public text versions. Total 16 of 93, remaining 77. / নতুন ১২টি টেক্সট সংস্করণ; মোট ৯৩টির ১৬টি, বাকি ৭৭টি।
 
+
+## Batch 03 / তৃতীয় ব্যাচ
+
+Seven newly uploaded public files: three text extracts and four condensed summaries. Total 23 of 93 represented; 70 pending. / সাতটি নতুন প্রকাশযোগ্য ফাইল: তিনটি টেক্সট কপি ও চারটি সংক্ষিপ্ত সংস্করণ। মোট ৯৩টির ২৩টি, বাকি ৭০টি।
+
+Three text extracts and four newly written condensed study/reference summaries, each mapped to one selected source file. These are not the original DOCX, PDF or PPTX files. The two Liberation War source formats contain the same seven topics and their summaries intentionally overlap. Personal metadata, images, detailed conflict descriptions and unverified quotations are omitted as applicable. Historical and salary claims were not independently verified. / তিনটি টেক্সট কপি এবং চারটি নতুন সংক্ষিপ্ত শিক্ষামূলক বা রেফারেন্স সংস্করণ, প্রতিটি একটি নির্বাচিত মূল ফাইলের সঙ্গে সম্পর্কিত। মূল DOCX, PDF বা PPTX নয়। মুক্তিযুদ্ধের দুই ফরম্যাটের সাতটি বিষয় একই; সারাংশেও মিল রয়েছে। প্রযোজ্য ক্ষেত্রে ব্যক্তিগত মেটাডেটা, ছবি, সংঘাতের বিস্তারিত বর্ণনা ও যাচাই না করা উদ্ধৃতি বাদ। ইতিহাস ও বেতনসংক্রান্ত দাবি স্বাধীনভাবে যাচাই করা হয়নি।
+
+CraftCycle group code and reports, teacher materials, external datasets and other references are not yet published; rights or privacy review is pending. / CraftCycle দলীয় কোড ও রিপোর্ট, শিক্ষকের উপকরণ, বাইরের ডেটাসেট এবং অন্যান্য রেফারেন্সের প্রকাশের অনুমতি বা গোপনীয়তা যাচাই বাকি।

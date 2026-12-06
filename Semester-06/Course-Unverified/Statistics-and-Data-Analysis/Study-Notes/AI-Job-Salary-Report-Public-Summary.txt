@@ -1,0 +1,13 @@
+Source: ai_job_salary_report.pdf
+Publication type: Newly written reference/study summary; authorship uncertain; not an original report upload.
+Historical coursework from the supplied archive. Authorship and factual claims are not independently authenticated. Personal metadata, cover details and original images are excluded.
+
+Insights into Global AI Job Salary Trends: report summary
+
+The supplied report describes exploratory analysis of salary records from 2020 to 2025, comparing job roles, experience levels, employment types, remote work, company size and geographic fields. It reports a dataset with 151,445 rows and 11 columns, but these figures have not been reproduced or independently verified.
+
+Methodology: The report describes Python-based data loading, exploratory checks, interquartile-range outlier filtering, descriptive statistics and Matplotlib visualizations. It presents charts for job-title counts and average salaries, annual salary trends, experience-level distributions, company-size comparisons, remote-work categories and a correlation heatmap.
+
+Reported interpretation: The report associates senior and research-oriented positions and larger employers with higher pay. It describes salary patterns across work arrangements and notes variation across organizational contexts. These are the original report's interpretations, not independently established conclusions.
+
+Limitations: The author field in the report is a placeholder. Ownership is not established. The underlying dataset license and source, chart values, methodology and conclusions have not been independently verified. This newly written summary does not reproduce charts, screenshots or the original report, and it is not presented as the repository owner's original analysis.

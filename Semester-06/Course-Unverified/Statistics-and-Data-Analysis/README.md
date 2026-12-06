@@ -6,7 +6,7 @@ Study notes, dataset links, AI salary report, group EDA report versions, two ext
 
 পড়ার নোট, ডেটাসেট লিংক, AI চাকরির বেতন রিপোর্ট, দলীয় EDA, দুটি বাইরের CSV ডেটাসেট, নমুনা রিপোর্ট ও notebook। প্রকাশযোগ্য notebook থেকে আউটপুট ও অ্যাকাউন্ট মেটাডেটা বাদ। ডেটাসেট লাইসেন্স ও ফলাফল স্বাধীনভাবে যাচাই হয়নি।
 
-Selected source files: 13; published versions: 6; pending: 7. / নির্বাচিত 13, প্রকাশযোগ্য সংস্করণ 6, বাকি 7।
+Selected source files: 13; published versions: 7; pending: 6. / নির্বাচিত 13, প্রকাশযোগ্য সংস্করণ 7, বাকি 6।
 
 - [AI-Job-Trends-EDA-Public.ipynb](Notebook/AI-Job-Trends-EDA-Public.ipynb)
 - [Dataset-Source-Links-Public.txt](Study-Notes/Dataset-Source-Links-Public.txt)
@@ -23,3 +23,11 @@ Probability notes using card examples and individual salary-analysis speaking no
 - [Salary-Analysis-Speaking-Notes-Text.txt](Study-Notes/Salary-Analysis-Speaking-Notes-Text.txt)
 
 Public text extracts from the supplied documents, not identical DOCX or PDF originals. Covers, images, embedded objects and metadata are omitted; PDF reading order may be imperfect. The original academic content has not been independently tested or fact-checked. / প্রদত্ত নথির প্রকাশযোগ্য টেক্সট সংস্করণ, মূল DOCX বা PDF নয়। কভার, ছবি, এমবেডেড উপকরণ ও মেটাডেটা বাদ দেওয়া হয়েছে; PDF থেকে টেক্সটের ক্রমে অসংগতি থাকতে পারে। মূল শিক্ষাগত তথ্য স্বাধীনভাবে যাচাই করা হয়নি।
+
+## Batch 03 / তৃতীয় ব্যাচ
+
+Salary report reference summary. The original report has a placeholder author field; authorship is not established, and it is not claimed as the repository owner's analysis. External datasets and group reports remain pending. / বেতন রিপোর্টের রেফারেন্স সারাংশ। মূল রিপোর্টে লেখকের নামের জায়গায় placeholder রয়েছে; লেখকত্ব নিশ্চিত নয় এবং নিজের গবেষণা হিসেবে দাবি করা হয়নি। বাইরের ডেটাসেট ও দলীয় রিপোর্ট বাকি।
+
+- [AI-Job-Salary-Report-Public-Summary.txt](Study-Notes/AI-Job-Salary-Report-Public-Summary.txt) (reference summary, ownership unverified)
+
+Three text extracts and four newly written condensed study/reference summaries, each mapped to one selected source file. These are not the original DOCX, PDF or PPTX files. The two Liberation War source formats contain the same seven topics and their summaries intentionally overlap. Personal metadata, images, detailed conflict descriptions and unverified quotations are omitted as applicable. Historical and salary claims were not independently verified. / তিনটি টেক্সট কপি এবং চারটি নতুন সংক্ষিপ্ত শিক্ষামূলক বা রেফারেন্স সংস্করণ, প্রতিটি একটি নির্বাচিত মূল ফাইলের সঙ্গে সম্পর্কিত। মূল DOCX, PDF বা PPTX নয়। মুক্তিযুদ্ধের দুই ফরম্যাটের সাতটি বিষয় একই; সারাংশেও মিল রয়েছে। প্রযোজ্য ক্ষেত্রে ব্যক্তিগত মেটাডেটা, ছবি, সংঘাতের বিস্তারিত বর্ণনা ও যাচাই না করা উদ্ধৃতি বাদ। ইতিহাস ও বেতনসংক্রান্ত দাবি স্বাধীনভাবে যাচাই করা হয়নি।
