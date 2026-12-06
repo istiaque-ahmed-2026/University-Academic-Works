@@ -1,0 +1,212 @@
+Public text extract of supplied Architecture-Before-Mid-Draft.docx
+Student study material or individual coursework; authorship not independently authenticated.
+Text retained as supplied; images, covers, embedded objects, metadata and formatting are omitted. PDF reading order may be imperfect. Historical statements and answers have not been independently verified.
+
+Lecture 1:
+
+Lecture 2:
+The internal system has four main components:
+Central Processing Unit (CPU): Executes instructions and controls operations.
+Registers: Fast CPU storage for temporary data and instructions.
+ALU: Performs calculations (math) and logic operations (comparisons).
+Control Unit: Manages CPU operations and data flow.
+Sequencing Logic: Determines the order of instruction processing.
+Registers and Decoders: Store control data and decode instructions.
+Control	Memory:	Holds
+microcode	or firmware for operation control.
+Internal CPU Interconnection: Buses and pathways for internal CPU communication.
+Main Memory: Stores data and programs temporarily.
+Input/Output Manages interaction with external devices.
+System Interconnection: Connects CPU, memory, and I/O components (usually via buses).
+
+Lecture 4:
+
+Lecture 6:
+Key Factors That Affect CPU Performance:
+Clock Speed
+Measures how fast the CPU executes instructions.
+Measured in GHz (Gigahertz).
+Example: A 3.5 GHz processor performs 3.5 billion cycles per second.
+Number of Cores
+More cores = more tasks handled at the same time.
+Example: A quad core CPU can process 4 tasks simultaneously.
+Instruction Set Architecture (ISA)
+The set of instructions a CPU can execute.
+Example: x86 (used in PCs), ARM (used in smartphones).
+Cache Memory
+A small, fast memory inside the CPU for storing frequently used data.
+L1 is fastest but smallest, L3 is larger but slower.
+RAM Design
+Faster and larger RAM improves CPU data access speed.
+Example: DDR4 (3200 MHz) is faster than DDR3 (1600 MHz).
+Storage Type
+Affects data load times and overall system responsiveness.
+Example: SSD is much faster than a traditional HDD.
+CPU Architecture Generation
+Newer generations bring better speed, efficiency, and power usage.
+Example: Intel 12th Gen CPUs perform better than 8th Gen
+ones.
+Operating System
+Controls hardware and software interaction.
+Example: Windows 11 includes improvements for better multitasking.
+
+Lecture 7:
+Computer System Hierarchy
+
+What is a Digital Computer?
+A digital computer processes data in discrete numeric form, usually using binary code (0s and 1s).
+It performs	calculations	and	logical operations	using binary numbers.
+It follows a set of instructions to solve problems accurately and efficiently.
+General Structure of a Digital Computer
+Main Memory
+Stores both data and instructions.
+Arithmetic and Logic Unit (ALU)
+Performs mathematical and logical operations on binary data.
+Control Unit
+Interprets instructions and directs the operation of the computer.
+Input/Output Devices
+Operated under control of the control unit to communicate with external devices.
+Two Fundamental Components of Digital Computers
+Gate
+Performs Boolean/logical functions and controls data flow.
+Responsible for data processing.
+Examples: AND, OR, NOT, NAND, NOR, XOR, XNOR.
+Memory
+Stores binary data (0 or 1) using stable states.
+Assists in data storage and retrieval.
+Examples: Registers, Cache, RAM, ROM.
+Lecture 8:
+ISA (Instruction Set Architecture) is the interface between the hardware and the software  it defines:
+What instructions a processor can execute
+What kinds of data it can handle
+How the instructions interact with memory, registers, etc.
+ISA like grammar in a language. Software “speaks” to hardware using
+this grammar.
+Characteristics of ISA:
+Acts as a bridge between hardware and software.
+Defines the operations that the processor can perform.
+Describes how the processor communicates with memory.
+Supports parallel execution for better performance.
+Impacts execution speed, power efficiency, and overall system design.
+Guides how the CPU uses operands and operations to execute instructions.
+MOV: Move the number 25 into register R1.
+Assembly Command: 
+MOV R1,25 
+After execution: R1 = 25
+CLEAR: Clear the register R2 (set it to 0).
+Assembly Command: 
+MOV R2, 0 
+Directly sets R2 to zero.
+Two Shift Instructions:
+SHL → Shift Left, SHR → Shift Right
+Two Rotation Instructions:
+ROL → Rotate Left,	ROR → Rotate Right
+
+Shift Instruction:
+Shift the decimal number 201 left by 3 positions Ans: Binary Form: 11001001
+01001 000
+here, first shift the elements 3 times in the left then blanks are full with zero
+Assembly Command: SHL R1, 3
+After Execution: R1 = 01001000
+Shift the decimal number 201 right by 4 positions Ans: Binary Form: 11001001
+0000 1100
+here, first shift the elements 3 times in theright then blanks are full with zero
+
+Assembly Command: SHR R1, 4 After Execution: R1 = 00001100
+Rotation Instruction:
+Rotate the decimal number 201 left by 3 positions Binary Form: 11001001
+01001 110
+here, first shift the elements 3 times in the left then blanks are full
+with the numbers that’s are shifted first
+Assembly Command: ROL R1, 3 After Execution: R1 = 01001110
+Rotate the decimal number 201 right by 4 positions Binary Form: 11001001
+1001 1100
+Assembly Command: ROR R1, 4 After Execution: R1 = 10011100
+
+Binary Numbers: Complements
+Unsigned Binary Number
+These binary numbers are always positive 
+(101)2 = (5)10
+
+Lecture 10:
+Microoperations
+Definition: Microoperations are basic operations performed on the data stored in CPU registers.
+Purpose: They are the smallest units of operation in a computer and are used to manipulate data inside the CPU (transfer, add, shift).
+Timing: Each microoperation is usually carried out in one clock cycle
+Types of Microoperations
+Microoperations are basic operations carried out on the data stored in
+registers. They are the core actions that a CPU performs.
+Register Transfer Microoperations
+Arithmetic Microoperations
+Logic Microoperations
+Shift Microoperations
+
+ Role of Registers in Microoperations
+Registers are small, fast storage units inside the CPU that temporarily hold data, instructions, or addresses.
+Size: Typically 8, 16, 32, or 64 bits
+Speed: Much faster than RAM, working at CPU speed
+Naming Convention: Named by capital letters, often with function (e.g., AC, IR, PC)
+
+Common Registers and Their Functions
+Register | Function
+AC (Accumulator) | Stores	intermediate	arithmetic/logic results
+DR (Data Register) | Holds data from/to memory
+MAR(Memory Address Register) | Holds memory address to be accessed | Holds memory address to be accessed
+PC (Program Counter) | Holds address of next instruction | Holds address of next instruction
+IR (Instruction Register) | Holds current instruction | Holds current instruction
+TR (Temporary Register) | Holds	temporary	values	during processing | Holds	temporary	values	during processing
+INPR (Input Register)  | Holds input from input devices | Holds input from input devices
+OUTR (Output Register) | Holds output for output devices | Holds output for output devices
+Flag Register | Holds status/condition flags (e.g., Zero, Carry) | Holds status/condition flags (e.g., Zero, Carry)
+
+Importance of Registers
+Store intermediate results during execution
+Enable faster data access than RAM
+Allow direct arithmetic and logic operations
+Reduce delays and boost CPU performance
+Essential for executing microoperations efficiently
+
+Lecture 11:
+Lecture 11:
+Microoperations are elementary operations performed on the data stored in registers.
+Types of Microoperations:
+Register Transfer Microoperations Arithmetic Microoperations
+Logic Microoperations Shift Microoperations
+
+Register Transfer Microoperations
+
+Operation | Example/Format | Description
+Simple Transfer | R2 ← R1 | Transfer contents of R1 to R2
+Memory to Register Transfer | R1 ← M[ADDRESS] | Load memory data into register
+Register to Memory Transfer | M[ADDRESS] ← R1 | Store register data into memory
+Bus Transfer | Common Bus ← R1 | Send register data to a common bus
+ |  | 
+
+Arithmetic Microoperations
+ / Operation | Example/Format | Description
+Addition | R3 ← R1 + R2 | Add contents of R1 and R2
+Subtraction | R3 ← R1 - R2 | Subtract contents of R2 from R1
+Multiplication | R3 ← R1 × R2 | Multiply contents of two registers
+Division | R3 ← R1 ÷ R2 | Divide contents of two registers
+Increment | R1 ← R1 + 1 | Increase contents of R1 by 1
+Decrement | R1 ← R1 – 1 | Decrease contents of R1 by 1
+Two's Complement Subtraction | R3 ← R1 + R2’ + 1 | Subtract using 2's complement
+Addition with Carry | R3 ← R1 + R2 + C | Add with carry flag included
+Subtraction with Borrow | R3 ← R1 - R2 – C | Subtract with borrow flag considered
+Negate (Two's Complement) | R2 ← R2’ + 1 | Negate the value of R2
+
+Logic Microoperations
+ / Operation | Example/Format | Description
+Bitwise AND | R3 ← R1 ∧ R2 | Logical AND of R1 and R2
+Bitwise OR | R3 ← R1 ∨ R2 | Logical OR of R1 and R2
+Bitwise XOR | R3 ← R1 ⊕ R2 | Logical Exclusive OR
+Bitwise Complement | R2 ← R2’ | Complement all bits of R2
+
+Shift Microoperations
+ / Operation |  / Example/Format |  / Description
+Logical Shift Left | R1 ← R1 << 1 | Shift bits left, insert 0 on right
+Logical Shift Right | R1 ← R1 >> 1 | Shift bits right, insert 0 on left
+Arithmetic Shift Right | R1 ← ASR(R1) | Shift right, preserve sign bit (MSB)
+Rotate Left | R1 ← R1 ROL | Circular left shift
+Rotate Right | R1 ← R1 ROR | Circular right shift
+Rotate Left through Carry | R1 ← R1 RCL | Rotate left including carry flag

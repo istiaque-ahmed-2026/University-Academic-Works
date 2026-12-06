@@ -1,0 +1,162 @@
+Public text extract of supplied Computer-Performance.pdf
+Student study material or individual coursework; authorship not independently authenticated.
+Text retained as supplied; images, covers, embedded objects, metadata and formatting are omitted. PDF reading order may be imperfect. Historical statements and answers have not been independently verified.
+
+Introduction: 
+Computer performance means how well and how fast a computer can do its 
+work. It is usually judged by speed (how quickly it works), efficiency (how well it 
+uses its resources), and throughput (how much work it can finish in a certain time).  
+ 
+In today’s modern world, computers are used in almost every field of life. So good 
+performance is very important. A faster computer can help in many ways. For 
+example: running complex calculations, giving smooth gameplay, or handling big 
+financial transactions without delay. In fields like healthcare, defense, or artificial 
+intelligence, even small speed improvements can make a big difference. Many 
+things affect a computer’s performance. The hardware such as the processor’s 
+speed, the number of cores, the size of the cache, and the memory speed matters 
+a lot. Software also plays a role. Well written programs and smart algorithms make 
+computers work faster. Other factors include the type of computer architecture, 
+the speed of input/output devices, and the quality of the network connection. 
+ 
+Performance Metrics: 
+I. 
+MIPS (Million Instructions Per Second): MIPS is a common way to 
+measure how fast a processor can work. It tells us how many millions of 
+machine level instructions CPU can complete in one second. For example, 
+if a processor has a rating of 200 MIPS, it means it can execute 200 million 
+basic instructions every second. At first glance, it seems like a higher 
+MIPS number always means better performance. In many cases, that’s 
+true but not always. This is because not all instructions are equal. Some 
+are simple and finish quickly, while others are more complex and take 
+more time. Also, MIPS doesn’t directly measure how fast a computer 
+completes real tasks like opening software, editing a video, or playing a 
+
+game. Therefore, while MIPS is useful for comparing processors of the 
+same type, it’s less accurate when comparing completely different 
+architectures (like RISC vs. CISC). That’s why computer performance is 
+usually judged using MIPS along with other metrics such as 
+benchmarking tests. 
+ 
+II. 
+Benchmarks: Benchmarks are special tests used to check how well a 
+computer performs. They provide a standard way to compare different 
+systems fairly, using the same type of tasks for each. 
+Here are some popular applications we can use to test computer 
+benchmarks. 
+➢ PassMark PerformanceTest :Tests CPU, GPU, memory, and disk 
+performance. 
+➢ UserBenchmark: Quick online tool to test and compare your PC 
+with others. 
+➢ Geekbench: Cross-platform benchmark for CPU and GPU 
+performance. 
+ 
+Factors Affecting Computer Performance: 
+Clock Speed: Clock speed is how fast the CPU can perform its basic 
+operations, measured in gigahertz (GHz). A higher clock speed means the 
+processor can handle more instructions per second. Example: A CPU 
+running at 4.0 GHz will generally process tasks faster than one at 2.5 GHz if 
+all other factors are the same.  
+Number of Cores: Each CPU core can work on a separate task at the same 
+time. More cores mean better multitasking and faster processing for 
+programs that use parallel computing. Example: A quad-core CPU can edit 
+
+videos, run antivirus scans, and browse the internet simultaneously with less 
+slowdown compared to a dual-core processor. 
+Number of Threads: Threads are the smallest units of work that a CPU can 
+handle. A thread represents a sequence of programmed instructions that 
+the processor executes. This means a CPU with 4 physical cores and 2 
+threads per core can process 8 threads simultaneously. More threads 
+improve multitasking and speed up programs that are designed to use 
+them, such as video editing software, 3D rendering tools, or large data 
+analysis applications. Example: A CPU with 12 cores and 24 threads will 
+handle heavy multitasking and complex workloads more smoothly than a 
+CPU with 6 cores and 6 threads. 
+Instruction Set Architecture (ISA): ISA is the set of instructions a CPU 
+understands and can execute. It acts as a bridge between software and 
+hardware. Different ISAs can affect performance, compatibility, and power 
+efficiency. Example: x86 (used in most desktops and laptops) can run many 
+powerful desktop applications, while ARM  is designed for high efficiency 
+and low power use. 
+Cache Memory: Cache is very fast memory inside the CPU, used to store 
+frequently accessed data so the processor doesn’t have to wait for slower 
+RAM or storage. Larger and smarter caches improve speed. Example: A CPU 
+with 16 MB of cache can process repeated calculations much faster than one 
+with only 4 MB, especially in tasks like gaming or data analysis. 
+RAM Design: RAM (Random Access Memory) temporarily stores data for 
+active programs. Its size (capacity) and speed (measured in MHz) both 
+matter for performance. Example: A system with 16 GB DDR5 RAM at 5200 
+MHz will handle multitasking and large programs much better than one with 
+8 GB DDR3 at 1600 MHz. 
+Storage Type: Storage affects how quickly data can be loaded or saved. 
+SSDs (Solid State Drives) are much faster than HDDs (Hard Disk Drives). 
+
+NVMe SSDs are even faster because they connect directly to the CPU via 
+PCIe. Example: A computer with an NVMe SSD can boot in under 10 
+seconds, while one with a traditional HDD might take over 40 seconds. 
+CPU Architecture Generation: Each new CPU generation often brings 
+improvements in speed, efficiency, and power usage due to better design 
+and manufacturing technology. Example: An Intel Core i5 13th Gen 
+processor will generally outperform an older i5 8th Gen even if they have 
+the same clock speed, because of better architecture and newer features. 
+Operating System (OS): The OS manages hardware and software resources. 
+A well-optimized OS can make better use of the CPU, memory, and storage, 
+improving overall performance. Example: Windows 11 and modern Linux 
+distributions have better CPU scheduling and memory management than 
+older systems like Windows 7, making programs run smoother on the same 
+hardware. 
+ 
+CPU vs RAM vs GPU vs SSD vs Generation: 
+PC Speed: What Makes It Faster? 
+Component 
+Why It Matters & How It Speeds Things Up 
+CPU (Processor) 
+The "brain" that handles instructions and decision-making. A faster or 
+newer CPU processes tasks more quickly and keeps other parts of the 
+system fed with data preventing slowdowns known as bottlenecks . 
+RAM (Memory) 
+Stores the stuff your computer is working on right now. If you don’t 
+have enough RAM, your PC starts relying on the slower storage, which 
+slows everything down. So, adding more or faster RAM is one of the 
+easiest and most budget-friendly upgrades  
+
+GPU 
+(Graphics 
+Card) 
+Handles visuals and parallel tasks like video processing. A weak GPU 
+can cause graphical delays, especially in games or creative work, even 
+if your CPU is strong 
+SSD (Storage) 
+Loads programs, files, and games much faster than traditional hard 
+drives (HDDs), cutting down wait times and keeping things smooth. 
+That said, it won’t fix a slow CPU or GPU—but it’ll make a noticeable 
+difference in responsiveness 
+Generation  
+Each new generation of CPUs, RAM, or SSDs brings small design 
+improvements and better efficiency. Even at similar specs, newer 
+components usually outperform older ones—like a newer CPU 
+running smoother than an older one, even at the same clock speed 
+Putting It All Together, Think of our PC like a car. 
+➢ The CPU is the engine crucial for everything. 
+➢ RAM is the fuel without enough, the engine won’t run smoothly. 
+➢ The GPU is the paint and details making things look good. 
+➢ The SSD is a polished road smooth, fast starts. 
+➢ Upgrading to newer tech (generation) means everything runs more 
+efficiently, like using a modern engine with better fuel economy. 
+Balance is key: A strong CPU fed by plenty of fast RAM, a good GPU, and a fast 
+SSD will keep your PC zooming not stuck in traffic. 
+ 
+Conclusion: 
+Computer performance is the result of many interconnected parts working 
+together. A powerful CPU ensures quick processing, while enough fast RAM keeps 
+tasks flowing smoothly without unnecessary delays. A capable GPU delivers better 
+visuals and speeds up graphics-intensive work, and an SSD significantly reduces 
+loading times for files and applications. Choosing newer-generation components 
+
+often brings improvements in both speed and efficiency, even if the basic 
+specifications seem similar to older hardware. 
+Ultimately, no single component alone guarantees the fastest PC—true 
+performance comes from a balanced system where the CPU, RAM, GPU, storage, 
+and software environment complement each other. By understanding how each 
+part contributes and upgrading thoughtfully, we can build or maintain a computer 
+that meets our needs efficiently, whether for everyday tasks, professional work, or 
+high-performance gaming.

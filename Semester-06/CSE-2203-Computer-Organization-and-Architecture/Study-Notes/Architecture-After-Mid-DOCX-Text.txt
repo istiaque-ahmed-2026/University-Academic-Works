@@ -1,0 +1,456 @@
+Public text extract of supplied Computer architecture after mid.docx
+Student study material or individual coursework; authorship not independently authenticated.
+Text retained as supplied; images, covers, embedded objects, metadata and formatting are omitted. PDF reading order may be imperfect. Historical statements and answers have not been independently verified.
+
+Lecture 12:
+CPU Speed Growth
+In the early 2000s, CPU manufacturers like Intel and AMD kept increasing clock speeds to boost performance, going from about 1 GHz in 2000 to 3.8 GHz by 2005. It looked like processors would just keep getting faster each year. But after that, things slowed down. Clock speeds didn’t rise much anymore, and today most CPUs still run between 2.5 to 4 GHz.
+This happened because of a limit called the Power Wall, where making chips faster would create too much heat and use too much power. The Power Wall is a big challenge in CPU design. When clock speed increases, the processor uses more power, and that extra power turns into heat. The faster the CPU runs, the hotter it gets and controlling that heat becomes difficult without costly cooling systems.
+Why it happens:
+  we know, Power = Capacitance × Voltage² × Frequency
+Increasing frequency or voltage greatly increases power use.
+Example: Let’s consider Intel’s Pentium 4 processor 
+2.0 GHz power ≈ 55 Watt ,	3.8 GHz power ≈ 100 Watt , Capacitance = 1C , Voltage 𝑉=1.2𝑉
+Ans: 	At 2.0 GHz: 	P1​=1×(1.2)2×2.0=2.88 (units), 
+At 3.8 GHz: 	P2=1×(1.2)2×3.8=1.44×3.8=5.472 (units)
+Now, compare the increase ,P2/P1 = 5.472/2.88 ≈ 1.9
+This means power consumption increases by about 1.9 times when the clock speed rises from 2.0 GHz to 3.8 GHz (assuming voltage stays the same). This matches real-world data, where CPU power use went from roughly 55W to 100W, showing exactly how the Power Wall limits further speed increases.
+
+Multiprocessor
+A multiprocessor is a computer system with two or more CPUs that work together and share the same main memory (RAM), allowing them to run tasks in parallel and boost overall performance.
+
+Advantages of Multiprocessors
+Faster Performance: Tasks are shared across processors.
+Parallel Processing: Multiple tasks can run at the same time.
+Scalability: Easy to add more processors for higher workloads.
+Reliability: System continues working even if one processor fails.
+Cost-Effective: Cheaper than using multiple single processor systems.
+
+Two types of multiprocessors
+Shared Memory Multiprocessors: All CPUs share a common memory and communicate through it.
+In a shared memory system, all processors use the same global memory space. When one processor changes a memory location, the update is instantly visible to all others. This makes sharing data easy, but it also creates challenges in keeping memory consistent and managing access.
+
+Distributed Memory Multiprocessors: Each CPU has its own memory and communicates via message passing.
+In a distributed memory system, each processor has its own private memory that other processors cannot access directly. To share data, processors must send and receive messages. This design improves scalability and avoids competition for the same memory, but it also makes programming more complex, as developers must handle data sharing and coordination manually.
+
+Interconnection in Multiprocessors: To link two or more processors with shared memory, three main methods are used:
+Time Shared Common Bus:  In this method, all processors share a single communication bus to connect with the memory unit. Since only one processor can use the bus at a time, access must be carefully coordinated to avoid conflicts and delays.
+
+Multiport Memories :  In this method, each processor has its own dedicated bus to connect directly with the memory module. This setup allows multiple processors to access memory at the same time , eliminating bus conflicts and improving overall speed.
+
+Crossbar Switch Network: In multiport systems, a crossbar switch is placed between the processors and memory modules. It efficiently manages requests and ensures each processor is connected to the correct memory module, allowing simultaneous and conflict free access.
+
+Parallelism
+Multiprocessor systems use multiple processors to work on tasks at the same time, boosting speed and efficiency. By splitting work among processors, they can handle larger and more complex tasks better than single core systems. This design improves performance in areas like scientific computing, data analysis, and gaming. It also offers scalability more processors can be added as needed. However, it comes with challenges such as coordination, memory management, and diminishing performance gains if not optimized properly.
+
+Pitfalls in Parallelism
+Parallelism can speed up tasks by using multiple processors, but certain issues can slow things down like Communication delays , Uneven workload ,Memory conflicts. Understanding these pitfalls helps in designing better parallel systems that make full use of the available processing power.
+Common Challenges in Parallelism
+Communication Overhead – Too much time spent transferring data between processors reduces system performance.
+Load Imbalance – Tasks are unevenly distributed, leaving some processors idle while others are overloaded.
+Memory Bottlenecks – Issues like false sharing and cache coherence slow down memory access and disrupt data consistency.
+Resource Contention – Processors competing for the same resources cause delays and lower efficiency.
+
+Amdahl’s Law
+Amdahl’s Law explains that no matter how many processors you use, there’s a limit to how much faster a program can run because some parts must still be done one step at a time. In simple terms, it tells us how much faster a program can run when certain parts are handled in parallel by multiple processors. 
+The speedup depends on the fraction of work that can be parallelized and the number of processors used.
+Speedup = 1 / { (1-P) + (P/N) }
+Example: If 80% of a task can be done in parallel multiprocessor and use 4 processors, then using Amdahl’s Law:
+	Fraction of the task that is parallelizable, P = 80% = 0.8
+	Number of processor, N = 4
+	Speedup = 1 / ((1 − P) + P / N)
+		= 1/((1 - 0.8) + 0.8 / 4)
+		= 1 / (0.2 + 0.2)
+		= 1 / 0.4
+		= 2.5
+Decision: If 80% of a task can be done in parallel using a multiprocessor system with 4 processors, then according to Amdahl’s Law, the task will run up to 2.5 times faster.
+Key Insights:
+More processors help, but speedup slows down after a limit.
+Speed improves with more processors but not equally every time.
+Fixing the slow parts is important to get better speed.
+Processors also spend time talking to each other, which can cause delays.
+
+Lecture 13:
+Procedures
+When programs become large, they are divided into smaller parts called procedures. A procedure is a set of related instructions that can be used by the main program or by other procedures. Each procedure should do only one specific task and be able to work on its own without depending on the rest of the program.
+Real-life Analogy: Recipe
+Just like a recipe lists the steps to cook a dish, a procedure lists the steps needed to complete a task in a program.
+Example Analogy: ATM Withdrawal Procedure
+Input: PIN, account number, withdrawal amount
+Steps: Authenticate → Check balance → Dispense cash
+Output: Success or failure message
+Main Program
+   ├── Procedure: Login()
+   ├── Procedure: CalculateTransaction()
+   └── Procedure: GenerateReport()
+
+Terms to represent Procedures:
+Procedure Syntax:  A procedure is a block of code with a name, written to do one specific task. It helps make programs easier to organize, reuse, and manage.
+
+Calling a Procedure: Calling a procedure means running it by writing its name in the main program (or another procedure) and giving it any required inputs (arguments).
+
+Return Values: A return value is the output sent back to the calling function when a procedure finishes.
+
+Sample Code Walkthrough: A return value is the output sent back to the calling function when a procedure finishes.
+
+Importance of Procedures
+Procedures let us reuse code.
+They break big tasks into smaller ones.
+Procedures make debugging easier.
+They improve code clarity.
+Procedures help with code maintenance.
+
+Fallacies
+A fallacy is a mistake in logic or a wrong assumption in our thinking or code that can cause errors or unexpected results. It may still exist even if the code compiles without problems, because correct syntax does not always mean the program works correctly.
+Common Programming Fallacies
+“The program runs, so it must be correct.”
+– Running without errors doesn’t mean the program’s logic is correct.
+The program runs, so it must be correct.
+Logical Fallacy: False Equivalence 
+
+Works, but what if a or b causes overflow?
+“It works for me.”
+– Code that works in one case may fail in other situations if not properly tested.
+It works for me.
+Logical Fallacy: Hasty Generalization
+
+Works here, but what if name is NULL?
+“Adding more cores will make it faster.”
+– Using more CPU cores doesn’t always improve speed, since parallelism has limits and adds extra overhead.
+Adding more cores will make it faster.
+Logical Fallacy: Oversimplification
+	
+Runs on a single core
+More example:
+
+Lecture 14:
+Computer Architecture: Complexity and Design of the Instruction Set
+Based on the complexity and design of the instruction set, computer architecture is divided into two main types:
+CISC (Complex Instruction Set Computer):
+Introduced in the 1970s, CISC uses a large set of complex instructions. Each instruction can perform several tasks at once. The goal is to reduce the total number of instructions in a program, though each instruction may take multiple CPU cycles to finish.
+Example:
+MOV AX, [BX+SI]
+Adds the values in BX and SI to calculate a memory address.
+Reads the data stored at that address.
+Copies the data into AX.
+CISC Architecture
+
+How Complex Instructions Are Executed
+Control Unit – Receives the complex instruction and sends it to the Micro program Control Unit.
+Microprogram Control Unit – Breaks the instruction into smaller micro-operations (e.g., load data, add values, store result).
+Instruction and Data Path – Carries out these micro-operations step by step, such as fetching from memory, performing addition in the ALU, and writing the result back.
+Cache – Provides quick access to frequently used data and instructions during execution.
+Main Memory – Stores the original data and saves the final result after processing.
+
+RISC (Reduced Instruction Set Computer):
+Proposed in the early 1980s, RISC comprises a small set of simple instructions that each perform a single task. It focuses on executing instructions quickly, often in one clock cycle, by simplifying the instruction set.
+ADD R3, R1, R4
+	Add values in R1 and R4, store result in R3.
+
+RISC Architecture
+
+How Simple Instructions Are Executed (Hardwired Control Unit)
+Hardwired Control Unit – Takes the simple instruction and directly triggers the hardware to carry out the operation.
+Instruction Cache – Quickly supplies the instruction to the control unit, avoiding delays.
+Data Path – Executes the task using registers and the ALU, then stores the result in a register.
+Data Cache – Provides fast access to the data (operands) needed for the operation.
+Main Memory – Holds the original data and is updated with the new result after execution.
+
+Execution Concept
+Scenario 1: Non-Pipelined Execution
+Each instruction goes through all stages step by step: Fetch → Decode → Execute → (Memory) → Write Back.
+The CPU waits until one instruction is fully completed before starting the next.
+This makes execution slow and inefficient.
+Scenario 2: Pipelined Execution
+Different stages of multiple instructions are overlapped. For example, while one instruction is being decoded, another can be fetched at the same time.
+This allows better hardware utilization and increases the number of instructions completed in a given time (higher throughput).
+
+Pipeline
+Pipelining is the process of overlapping different stages of instruction execution to improve CPU efficiency and throughput. Instead of completing one instruction at a time, each stage works on a different instruction simultaneously.
+Goal of Pipelining
+The main aim is to increase the number of instructions processed in a given time, making the CPU faster and more efficient.
+Basic Stages of a Pipeline
+Instruction Fetch (IF): The CPU gets the instruction from memory and may also fetch the data it needs.
+Instruction Decode (ID): The CPU interprets the instruction to figure out what action to take and prepares for execution.
+Execute (EX): The CPU carries out the operation (e.g., arithmetic or logic). It may also read/write data to memory at this stage.
+Write Back (WB): The CPU stores the result into a register (or sometimes memory), completing the instruction.
+
+Analogy: Washing Clothes
+Instruction Fetch: Putting clothes into the washing machine.
+Instruction Decode: Preparing to transfer washed clothes to the dryer.
+Instruction Execute: Running the dryer and folding the clothes.
+Write Back: Putting the folded clothes away.
+
+Lecture 15:
+Pipeline Datapath
+A pipeline Datapath is a CPU design where instruction execution is split into stages like IF (Instruction Fetch), ID (Instruction Decode), EX (Execute), MEM (Memory), and WB (Write Back).
+
+Instead of finishing one instruction before starting the next, multiple instructions are processed at the same time, each in a different stage during the same clock cycle.
+For example, while Instruction 1 is in the Execute stage, Instruction 2 can be in the Decode stage, and Instruction 3 can be in the Fetch stage.
+This overlap makes the CPU much faster and more efficient.
+Each instruction runs independently, as if it has the whole Datapath to itself, even though stages are shared.
+Pipeline Hazard
+A pipeline hazard occurs when the next instruction cannot proceed in the following clock cycle. This creates a delay or may even produce incorrect results. It interrupts the smooth, continuous flow of instructions in the pipeline  much like a traffic jam inside the CPU.
+Types of Pipeline Hazards
+Structural Hazard – Happens when two instructions try to use the same hardware resource at the same time, and the CPU cannot serve both together.
+Data Hazard – Happens when an instruction needs the result of an earlier instruction, but that result isn’t available yet.
+Control Hazard – Happens with branch or jump instructions, when the CPU is unsure which instruction to fetch next.
+Interlock
+A data hazard occurs when one instruction depends on the result of a previous instruction that is still being processed. In this situation, the CPU must wait until the first instruction finishes before the next one can continue. To handle this, an interlock is used, which pauses the pipeline temporarily and prevents the execution of incorrect results.
+
+Instruction 2 needs the result from Instruction 1 . But in a pipelined system, both are processed simultaneously in different stages. If the pipeline doesn’t interlock, it might read R1 before the ADD is done  causing incorrect results.
+
+Microprocessor without Interlocked Pipeline Stages (MIPS) Architecture
+Instead of depending on hardware interlocks, some processors shift the responsibility to the compiler to manage potential instruction hazards. The compiler can reorder instructions or insert NOPs (no operation instructions) so that conflicts do not occur during execution. This method simplifies processor design, lowers hardware complexity, and often improves performance. The idea is central to the design of MIPS (Microprocessor without Interlocked Pipeline Stages), where the hardware avoids interlocks and relies on the compiler to ensure smooth instruction flow.
+
+MIPS Architecture
+In the early 1980s, Professor John L. Hennessy and his team at Stanford University designed a RISC-based processor known as MIPS (Microprocessor without Interlocked Pipeline Stages). The architecture follows the principles of Reduced Instruction Set Computing (RISC), which emphasizes a small and simple set of instructions that can be executed quickly and efficiently. This streamlined approach reduces design complexity, speeds up execution, and improves overall performance.
+
+1. Instruction Fetch (IF)
+The process begins with the Program Counter (PC), which provides the address of the current instruction to the instruction memory. The memory then fetches that instruction. At the same time, an Adder calculates the address of the next instruction. The fetched instruction is stored temporarily in the Instruction Register (IR), and the IF/ID pipeline register transfers all the necessary information to the next stage.
+Main Task: Fetch the instruction from memory.
+
+2. Instruction Decode / Register Fetch (ID)
+In this stage, the instruction is decoded to understand what operation needs to be performed. The source operands are read from the Register File using registers RS1 and RS2. If the instruction contains an immediate value, it is extended to 32 bits through the Sign Extend unit. All values, along with the control signals, are then stored in the ID/EX pipeline register to be sent to the next stage.
+Main Task: Decode the instruction and prepare operands.
+
+3. Execute / Address Calculation (EX)
+The inputs for the ALU are chosen using MUXes, and the ALU carries out arithmetic or logical operations. For branch instructions, a Zero-check unit determines whether the ALU output is zero. The results, along with control signals, are forwarded to the next stage through the EX/MEM pipeline register.
+Main Task: Perform ALU operations or calculate branch/memory addresses.
+
+4. Memory Access (MEM)
+The output from the ALU may act as an address for the Data Memory, which handles load or store instructions. At this stage, a MUX decides whether the next PC will be the sequential instruction or a branch target. The results and control signals are then passed on via the MEM/WB pipeline register.
+Main Task: Access data memory or determine the branch target.
+
+5. Write Back (WB)
+Finally, a MUX selects either the data from memory or the ALU result, and this value is written back to the Register File.
+Main Task: Write the final result into the register file.
+
+Lecture 16:
+Computer Memory
+Memory is a device or component used to store data or information either temporarily or permanently for immediate use by a computer system or related hardware. In most cases, memory refers to semiconductor memory, which is built using MOS (Metal Oxide Semiconductor) technology on silicon chips. Apart from this, other forms of memory such as magnetic tape, magnetic disks, and optical storage use magnetic or optical materials and are mainly used for long term or secondary storage. The concept of computer memory becomes easier to understand when it is classified based on key factors such as access speed, storage capacity, cost, and physical location within the system.
+Location
+Internal: Processor, registers, cache, main memory.
+External: Optical disks, magnetic disks, tapes.
+Capacity
+Measured by the number of words or number of bytes stored.
+Unit of Transfer
+Word: The natural unit of data handled by the processor.
+Block: A group of words transferred together.
+Access Method
+Sequential: Data accessed in order.
+Direct: Data located by an address but accessed sequentially once found.
+Random: Any location accessed directly in constant time.
+Associative: Data located by content rather than address.
+Performance
+Access time: Time to read or write a word.
+Cycle time: Time before the same location can be accessed again.
+Transfer rate: Speed of data transfer.
+Physical Type
+Semiconductor
+Magnetic
+Optical
+Magneto-optical
+Physical Characteristics
+Volatile / Nonvolatile
+Erasable / Nonerasable
+Organization
+Memory modules
+
+Types of Memory
+There are two main types of computer memory:
+Primary Memory
+Secondary Memory
+
+Primary Memory: Also called main memory or internal memory. Located on the motherboard and directly connected to the CPU. Data is lost when the power is turned off.
+Types of Primary Memory:
+RAM (Random Access Memory): Temporarily stores data that the CPU is actively using. Helps software run faster. Volatile  all data disappears once the power goes off.
+ROM (Read Only Memory): Permanently stores essential startup instructions (e.g., BIOS). Non volatile : data stays even when the power is off. Mostly used during booting and cannot be easily modified.
+
+Secondary Memory: Used to store personal data permanently. Non-volatile – data is safe even when the computer is off. Examples: Hard drives, SSDs, CDs, DVDs.
+Data Access Methods
+There are two ways to access data from memory:
+Sequential Access: Data is searched one by one in order until the required item is found. Slower for large data. Example: Magnetic tape.
+Direct Access: The computer goes directly to the required data without scanning line by line. Faster retrieval. Examples: Hard disks, optical disks.
+
+Memory Hierarchy
+When designing memory systems, three important questions arise:
+How much? → Capacity
+How fast? → Access time
+How expensive? → Cost
+A designer needs to use expensive, faster memories with lower capacity, combined with cheaper, larger, but slower memories. Instead of relying on a single memory type, a memory hierarchy is employed to balance these trade-offs effectively.
+As one moves down the memory hierarchy, the following changes occur:
+Cost per bit decreases
+Capacity increases
+Access time increases
+Processor’s frequency decreases
+
+Types of Storage
+1. Inboard Storage: Fastest and most directly accessible storage. Holds data and     instructions that the CPU needs right away. Examples: Registers, Cache, Main Memory (RAM).
+2. Outboard Storage: Storage devices directly connected to the computer. Used for storing larger amounts of data beyond main memory. Examples: Magnetic disks, CD-ROM, CD-RW, DVD-RW, DVD-RAM.
+3. Off-line Storage: Not permanently connected to the computer. Requires manual insertion or removal. Mainly used for backups, archives, or data transfer. Example: Magnetic tape.
+
+Levels of Memory
+Level 1 – Registers:
+Fastest and smallest memory, located inside the CPU. 
+Stores immediate data and instructions needed by the processor. 
+Examples: Accumulator, Program Counter, Address Register.
+Level 2 – Cache Memory:
+Very fast temporary storage for frequently used data.
+L2 cache feeds L1 cache, which then feeds the CPU.
+Faster than RAM but slower than L1 cache.
+Level 3 – Main Memory (RAM)
+Stores programs and data currently in use.
+Volatile – data is lost when power is off.
+Larger but slower than cache; cheaper per bit.
+Level 4 – Secondary Memory
+External storage for permanent data storage.
+Non-volatile – data remains after power is off.
+Slower than RAM but provides large capacity.
+Examples: Hard Disk Drives (HDD), Solid State Drives (SSD).
+Lecture 17:
+Cache Hit
+A cache hit happens when the CPU finds the requested data already stored in cache memory. Since cache is much faster than main memory (RAM), a cache hit allows the CPU to access data almost instantly, leading to faster performance.
+Example:
+If the CPU looks for data at memory address 100, and that data is already in the cache → it’s a cache hit.
+
+Types of Cache Hits (Conceptual)
+Although not official types, cache hits can be thought of based on where in the cache hierarchy the data is found:
+Hot Cache Hit
+Data found in L1 cache .
+Fastest type of hit with almost no delay.
+Usually the most recently and frequently used data.
+Warm Cache Hit
+Data found in L2 cache.
+Slightly slower than L1, but still very fast.
+Cold Cache Hit
+Data found in L3 cache (lowest-level cache).
+Slower than L1/L2, but still much faster than RAM.
+Example Timings
+Hot (L1): ~1 nanosecond
+Warm (L2): ~3–5 nanoseconds
+Cold (L3): ~10–15 nanoseconds
+Main Memory (RAM): ~50–100+ nanoseconds
+Cache Hit Rate:
+The cache hit rate measures how often the CPU successfully finds data in the cache (a cache hit) relative to the total number of memory access attempts.
+Cache Hit Rate = (Number of Cache Hits/ Total Memory Accesses) ​×100%
+
+Example: 
+Suppose a computer performs 10,000 total memory accesses during a program’s execution. Out of these, 8,500 accesses were found in the cache (cache hits), while the rest were misses.
+Cache Hits = 8,500
+Total Accesses = 10,000
+So, Cache Hit Rate = (8500/10000)​ ×100% = 85%
+The cache hit rate is 85%, meaning the CPU successfully found the needed data in the cache 85% of the time.
+
+Cache Miss
+A cache miss happens when the CPU cannot find the needed data in the cache. In that case, it has to fetch the data from slower memory like RAM or disk, which takes more time. This extra delay is called the miss penalty.
+Example: If the CPU asks for data at address 200, but it isn’t in the cache, the system brings it from RAM → this is a cache miss.
+Cache Miss Rate
+The cache miss rate indicates how often the CPU fails to find data in the cache and must retrieve it from main memory (which is slower).
+Cache miss Rate = (Number of Cache Misses/ Total Memory Accesses) ​×100%
+Example: A system performs 20,000 memory accesses. Out of these, 3,000 result in cache misses (data not found in the cache).
+Cache Misses = 3,000
+Total Accesses = 20,000
+So, Cache Miss Rate = (3000/20000)​ ×100% = 15%
+The cache miss rate is 15%, meaning 15% of memory accesses had to go to main memory due to cache failure.
+
+Relationship between Cache Hit Rate and Cache Miss Rate
+Total Memory Accesses = Cache Hits + Cache Misses
+Mean, Cache Hit Rate + Cache Miss Rate = 100%
+Cache Miss Rate= 100% − Cache Hit Rate
+Cache Hit Rate = 100% − Cache Miss Rate
+If the cache hit rate is 92%, then:
+	Cache Miss Rate = 100% − 92% = 8%
+
+Average Memory Access Time (AMAT)
+Average Memory Access Time (AMAT) represents the average time the processor takes to access a memory location, considering both cache hits and cache misses. AMAT is a key performance metric used to evaluate the efficiency of a memory hierarchy (like cache and main memory).
+AMAT depicts three points:
+ When data is found in the cache (hit), access time is fast  (hit time).
+ The miss rate determines how often this penalty occurs.
+When data is not found (miss), the processor must fetch it from slower memory, incurring a miss penalty.
+
+AMAT = Hit Time + (Miss Rate x Miss Penalty)
+Hit Time = Time to access data in cache (usually in nanoseconds)
+Miss Rate = Fraction of memory accesses  (between 0 and 1) that result in a miss.
+Miss Penalty = Extra time to fetch data from lower-level memory after a miss.
+
+Example:
+Suppose a computer system has a hit time of 1 nanosecond, meaning it takes 1 ns to access data from the cache. The miss rate is 5% (0.05), indicating that 5% of the memory accesses result in a cache miss. When a miss occurs, there is a miss penalty of 100 nanoseconds, which is the additional time required to fetch data from the slower main memory. Using this information, calculate the Average Memory Access Time (AMAT) for the system.
+
+AMAT = Hit Time + (Miss Rate × Miss Penalty)
+AMAT = 1 ns + (0.05×100 ns) = 1+5 = 6 ns
+On average, it takes 6 nanoseconds to access memory in this system, considering both cache hits and misses.
+
+Cache Performance
+The efficiency of a cache depends on how often the CPU finds the required data in it (a hit) versus how often it must fetch from slower memory (a miss).
+
+🔹 Key Metrics
+Hit Rate
+% of memory accesses found in the cache.
+Higher hit rate = better cache efficiency.
+Miss Rate
+% of accesses not found in the cache.
+Lower miss rate = fewer delays.
+Hit Time
+Time to access data from cache.
+Extremely fast (measured in nanoseconds).
+Miss Penalty
+Extra time needed to fetch data from slower memory (RAM/disk) when a miss occurs.
+Average Memory Access Time (AMAT)
+Overall average time to access memory, considering both hits and misses.
+
+Factors Affecting Cache Performance
+Cache Size
+Larger caches store more data → fewer capacity misses.
+But very large caches may increase access time.
+Cache Organization
+Mapping method (direct-mapped, associative, set-associative) influences conflict misses and complexity.
+Block Size
+Larger blocks exploit spatial locality (nearby data fetched together).
+But may increase miss penalty and waste space.
+Replacement Policy
+Decides which block to remove on a miss.
+Common strategies: Least Recently Used (LRU), Random, FIFO.
+
+Lecture 18:
+Virtual Memory
+A memory management method that makes it look like you have more RAM than you really do.
+Used when programs or data are bigger than the available RAM.
+Stores extra data temporarily in secondary storage (hard drive/SSD).
+Works together with RAM to handle larger tasks.
+Not actual hardware, but a system concept combining RAM + disk space.
+Disk is slower than RAM, so performance can be affected.
+Depending on the system, it can give programs from 512 MB up to 128 GB of usable memory space. 
+Logical View of Virtual Memory
+
+Allows programs bigger than RAM to run smoothly.
+Uses both RAM and a reserved part of the hard disk/SSD as memory space.
+When RAM is full, the OS swaps data between RAM and disk.
+Unused data is moved to disk, freeing RAM for active tasks.
+This swapping makes it seem like there is more memory than actually exists.
+Concept of Virtual Memory
+
+Virtual Address Space
+Represents the program’s logical memory.
+The MMU (Memory Management Unit) changes virtual addresses into physical addresses.
+RAM holds active data and the operating system.
+If data isn’t in RAM, it stays in secondary storage (disk/SSD).
+The MMU and OS work together to move data between RAM and disk automatically.
+
+Page Fault
+Happens when a program asks for data that is not in RAM.
+The OS must bring the data from the hard disk/SSD into RAM.
+Page Hit
+Happens when the requested data is already in RAM.
+The program can use it right away with no delay.
+
+Page Replacement Algorithms
+When a computer runs many programs, it sometimes runs out of RAM. In this case, the operating system needs to free up space by removing some memory pages. The method it uses to decide which pages to remove is called a page replacement algorithm.
+Common page replacement algorithms are:
+FIFO (First In First Out): Remove the oldest page in memory.
+LRU (Least Recently Used): Remove the page that hasn’t been used for the longest time.
+MRU (Most Recently Used): Remove the page that was used most recently.
+OPT (Optimal): Remove the page that won’t be needed for the longest time in the future.
+Page Replacement Algorithm: FIFO
+
+Page Replacement Algorithm: Optimal

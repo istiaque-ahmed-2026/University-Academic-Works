@@ -1,0 +1,106 @@
+Public text extract of supplied Cards.pdf
+Student study material or individual coursework; authorship not independently authenticated.
+Text retained as supplied; images, covers, embedded objects, metadata and formatting are omitted. PDF reading order may be imperfect. Historical statements and answers have not been independently verified.
+
+Classification of Playing Cards 
+A standard deck has 52 cards, divided into the following 
+categories: 
+1. Suits (4 types): Each suit has 13 cards. The suits are: 
+♠ Spades (black), ♣ Clubs (black)  
+♥ Hearts (red), ♦ Diamonds (red) 
+2. Ranks (13 per suit): 
+Each suit contains these cards: 
+I. 
+Number cards: 2 to 10 
+II. 
+Face cards: 
+
+• J (Jack) 
+• Q (Queen) 
+• K (King) 
+III. 
+A (Ace) 
+3. Card Categories: 
+Category 
+Cards Included 
+Total in Deck 
+Number Cards 
+2–10 in each suit 
+4 suits × 9 = 36 
+cards 
+Face Cards 
+J, Q, K in each suit 
+4 suits × 3 = 12 
+cards 
+Aces 
+A in each suit 
+4 cards 
+ 
+4. Color Classification: 
+•   Red cards: Hearts (♥) and Diamonds (♦) → 26 cards total 
+• ⚫ Black cards: Spades (♠) and Clubs (♣) → 26 cards total 
+ 
+  Card Probability Examples (Using a 52-Card Deck) 
+1. Probability of drawing an Ace 
+
+There are 4 Aces in the whole deck. 
+So, 
+P(Ace) = 4 / 52 = 1 / 13 
+ 
+2. Probability of drawing a red card 
+
+Red cards are from Hearts and Diamonds. Each suit has 13 
+cards, so: 
+13 + 13 = 26 red cards 
+P(Red card) = 26 / 52 = 1 / 2 
+ 
+3. Probability of drawing a face card (J, Q, K) 
+
+Each suit has 3 face cards (Jack, Queen, King), and there 
+are 4 suits: 
+3 × 4 = 12 face cards 
+P(Face card) = 12 / 52 = 3 / 13 
+ 
+4. Probability of drawing a Club 
+
+There are 13 Clubs in total. 
+P(Club) = 13 / 52 = 1 / 4 
+ 
+5. Probability of drawing a black King 
+
+There are 2 black Kings: King of Spades and King of Clubs 
+P(Black King) = 2 / 52 = 1 / 26 
+
+6. Probability of drawing a card less than 5 
+
+Cards less than 5 are: A, 2, 3, 4 → that’s 4 cards per suit 
+4 suits × 4 cards = 16 cards 
+P(Card less than 5) = 16 / 52 = 4 / 13 
+ 
+  Combined/Compound Events 
+7. Probability of drawing a red Queen or a black 7 
+
+Red Queens = Q♥ and Q♦ → 2 cards 
+Black 7s = 7♠ and 7♣ → 2 cards 
+
+No overlap 
+So total = 2 + 2 = 4 cards 
+P(Red Queen or Black 7) = 4 / 52 = 1 / 13 
+ 
+8. Probability of a Heart that is also a face card 
+
+Face cards in Hearts = J♥, Q♥, K♥ → 3 cards 
+P(Heart and Face card) = 3 / 52 
+ 
+9. Probability of drawing a number card (2 to 10) 
+
+There are 9 number cards in each suit (2 to 10) 
+9 × 4 = 36 number cards 
+P(Number card) = 36 / 52 = 9 / 13 
+
+10. 
+Probability of NOT getting a face card 
+
+There are 12 face cards total 
+So non-face cards = 52 − 12 = 40 cards 
+P(Not a face card) = 40 / 52 = 10 / 13

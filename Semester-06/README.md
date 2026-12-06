@@ -4,16 +4,21 @@ The supplied sixth-semester archive contains 2,799 file entries and 412 unique b
 
 | Course / কোর্স | Selected | Published versions | Pending |
 | --- | ---: | ---: | ---: |
-| [CSE 2201 — Algorithms](CSE-2201-Algorithms/README.md) | 2 | 0 | 2 |
+| [CSE 2201 — Algorithms](CSE-2201-Algorithms/README.md) | 2 | 2 | 0 |
 | [CSE 2202 — Algorithm Lab](CSE-2202-Algorithm-Lab/README.md) | 1 | 1 | 0 |
-| [CSE 2203 — Computer Organization and Architecture](CSE-2203-Computer-Organization-and-Architecture/README.md) | 12 | 0 | 12 |
+| [CSE 2203 — Computer Organization and Architecture](CSE-2203-Computer-Organization-and-Architecture/README.md) | 12 | 7 | 5 |
 | [CSE 2200 — Design Project I](CSE-2200-Design-Project-I/README.md) | 53 | 0 | 53 |
 | [History (course code unverified)](Course-Unverified/History/README.md) | 6 | 0 | 6 |
-| [Statistics and Data Analysis (course code unverified)](Course-Unverified/Statistics-and-Data-Analysis/README.md) | 13 | 3 | 10 |
+| [Statistics and Data Analysis (course code unverified)](Course-Unverified/Statistics-and-Data-Analysis/README.md) | 13 | 6 | 7 |
 | [Other training and references](Course-Unverified/Other-Training-and-References/README.md) | 3 | 0 | 3 |
 | [Unclassified materials](Course-Unverified/Unclassified/README.md) | 3 | 0 | 3 |
-| Total | 93 | 4 | 89 |
+| Total | 93 | 16 | 77 |
 
 [Upload progress / আপলোডের অগ্রগতি](UPLOAD-PROGRESS.md)
 
 Teacher and group permission for Semester 03 does not automatically apply to this archive. Individual work is published after privacy review. No code or academic findings have been independently tested. / তৃতীয় সেমিস্টারের অনুমতি এই আর্কাইভে স্বয়ংক্রিয়ভাবে প্রযোজ্য নয়। ব্যক্তিগত তথ্য যাচাই করে প্রকাশ করা হয়েছে। কোড ও ফলাফল নতুন করে পরীক্ষা করা হয়নি।
+
+## Batch 02 / দ্বিতীয় ব্যাচ
+
+12 new public text versions. Total 16 of 93, remaining 77. / নতুন ১২টি টেক্সট সংস্করণ; মোট ৯৩টির ১৬টি, বাকি ৭৭টি।
+

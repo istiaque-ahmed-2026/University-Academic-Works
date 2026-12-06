@@ -1,0 +1,52 @@
+Public text extract of supplied Greedy-and-Dynamic-Programming.pdf
+Student study material or individual coursework; authorship not independently authenticated.
+Text retained as supplied; images, covers, embedded objects, metadata and formatting are omitted. PDF reading order may be imperfect. Historical statements and answers have not been independently verified.
+Editorial note: the source contains a budget example exceeding its stated budget. The discount-order analogy is not a proof of fractional-knapsack optimality.
+
+Example 1: Greedy Algorithm  
+Real-Life Scenario: 
+When a shopper browses deals on Daraz during a sale, they often choose 
+products based on the highest discount percentage. For example, they 
+might add to cart the item with 73% off before considering one with 62% or 
+26%, regardless of actual price or usefulness. 
+
+Algorithm Used: Greedy Algorithm – Fractional Knapsack 
+Explanation: In this case, the shopper is choosing between three 
+products on Daraz: the Lenovo Wireless Headsets (taka318 after 
+73% off), the 32-in-1 Screwdriver Set (taka151 after 62% off), and 
+the TF-T36 TWS Gaming Earbuds (taka1,899 after 27% off). The 
+shopper picks the Lenovo Headsets first because they have the 
+highest discount, then the Screwdriver Set, and finally the Gaming 
+Earbuds. 
+This is a good example of a Greedy Algorithm, where the shopper 
+always chooses the best deal at that moment (the highest 
+discount) without checking which full combination of items would 
+be best overall. It’s similar to the Fractional Knapsack Problem, 
+where items are picked based on their value compared to their 
+cost to get the most benefit within a limited budget. 
+
+EXAMPLE 2: DYNAMIC PROGRAMMING  
+Real-Life Scenario: 
+While browsing "Buy 1 Get 1 Free" offers on an online store, a 
+shopper tries to get the most value within a fixed budget. For 
+example, with TK. 500, they might choose two Rongdhonu 
+Fenugreek Powders (TK. 95 each) and one Panash Mustard 
+Honey (TK. 540) to maximize total items and savings. Since 
+choosing the best mix of products depends on price, offer, and 
+quantity, this reflects how Dynamic Programming (0/1 Knapsack) 
+helps in deciding the most rewarding combination without 
+exceeding the budget. 
+
+Algorithm Used: Dynamic Programming – 0/1 Knapsack  
+ 
+Explanation: 
+This image shows several products with “Buy 1 Get 1 Free” or 
+“Buy 2 Get 1 Free” offers, such as mosquito coils, fenugreek 
+powder, and Multani soil powder. With a limited budget (e.g., TK. 
+500), selecting the best combination of deals to maximize product 
+quantity and value becomes a classic 0/1 Knapsack problem. 
+Each product has a cost (like weight) and a benefit (free item or 
+savings). Dynamic Programming is used to compare many 
+combinations of items while keeping track of the best value 
+possible at each budget level. This helps shoppers get the most 
+for their money without overspending.
