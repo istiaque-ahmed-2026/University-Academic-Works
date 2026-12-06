@@ -18,3 +18,18 @@ Course or semester placement needs confirmation. / কোর্স বা সে
 **Publication status / প্রকাশের অবস্থা:** This is a catalog of the locally organized archive. The listed original files are not yet published on GitHub. Instructor materials and group work require permission; personal identifiers must be removed before public release.
 
 এটি স্থানীয়ভাবে সাজানো আর্কাইভের তালিকা। তালিকার মূল ফাইলগুলো এখনো GitHub-এ প্রকাশ করা হয়নি। শিক্ষকের উপকরণ ও গ্রুপের কাজে অনুমতি এবং ব্যক্তিগত তথ্য যাচাই প্রয়োজন।
+
+## Batch 4 — Public documents / প্রকাশযোগ্য ডকুমেন্ট
+
+Parking-lot stack, grade calculator, linear and binary search, insertion and selection sort, and linked-list sorting. / পার্কিং লট স্ট্যাক, গ্রেড ক্যালকুলেটর, সার্চিং, সর্টিং ও লিংকড লিস্ট।
+
+- [Assignment-02-Parking-Lot-Stack-Public.docx](Assignments/Assignment-02-Parking-Lot-Stack-Public.docx)
+- [Assignment-02-Parking-Lot-Stack-Public.pdf](Assignments/Assignment-02-Parking-Lot-Stack-Public.pdf)
+- [Data-Structures-Code-and-Output-Public.docx](Assignments/Data-Structures-Code-and-Output-Public.docx)
+- [Data-Structures-Code-and-Output-Public.pdf](Assignments/Data-Structures-Code-and-Output-Public.pdf)
+- [Linear-Search-and-Algorithms-Public.docx](Assignments/Linear-Search-and-Algorithms-Public.docx)
+- [Linear-Search-and-Algorithms-Public.pdf](Assignments/Linear-Search-and-Algorithms-Public.pdf)
+- [Linked-List-Selection-Sort-Public.docx](Assignments/Linked-List-Selection-Sort-Public.docx)
+- [Linked-List-Selection-Sort-Public.pdf](Assignments/Linked-List-Selection-Sort-Public.pdf)
+
+Public copies preserve answer text and code screenshots; private cover details, terminal output screenshots and question prompts where applicable are omitted. PDF copies were regenerated from the reviewed DOCX versions. Original solutions were not independently execution-tested. / উত্তর ও কোডের স্ক্রিনশট সংরক্ষিত; ব্যক্তিগত কভার, টার্মিনাল আউটপুট এবং প্রযোজ্য ক্ষেত্রে প্রশ্ন বাদ দেওয়া হয়েছে। PDF প্রকাশযোগ্য DOCX থেকে তৈরি। কোড নতুন করে চালিয়ে যাচাই করা হয়নি।
