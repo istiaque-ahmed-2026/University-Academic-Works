@@ -26,3 +26,10 @@ Provisional third-semester placement based on the supplied archive. / প্র�
 These two DOCX files are text-only public copies of the student's original answers and code. Personal cover details and output screenshots are omitted. Original files remain in the private archive; the historical solutions have not been corrected or execution-tested.
 
 দুটি DOCX মূল উত্তর ও কোডের টেক্সটভিত্তিক প্রকাশযোগ্য কপি। ব্যক্তিগত কভার তথ্য ও আউটপুট স্ক্রিনশট বাদ দেওয়া হয়েছে। মূল ফাইল ব্যক্তিগত আর্কাইভে অক্ষত আছে; পুরোনো সমাধান সংশোধন বা কোড চালিয়ে পরীক্ষা করা হয়নি।
+
+## Batch 2 / দ্বিতীয় ব্যাচ
+
+- [Assignment 01](Lab-Exercises/Assignment-01-Public-Text-Copy.docx): arithmetic operations, quotient/remainder and mathematical functions / গাণিতিক অপারেশন, ভাগফল-ভাগশেষ ও ফাংশন।
+- [Assignment 04](Lab-Exercises/Assignment-04-Public-Text-Copy.docx): recursion, factorial, Fibonacci, powers and series / রিকার্শন, ফ্যাক্টোরিয়াল, ফিবোনাচ্চি, পাওয়ার ও সিরিজ।
+
+Public text copies preserve the available answers and code, excluding cover information, images and output screenshots. Assignment 01 contains corrupt image data in the source; its text was recovered. Assignment 04 includes an incomplete original solution. Neither was corrected or execution-tested. / মূল উত্তর ও কোডের টেক্সট রাখা হয়েছে; কভার, ছবি ও স্ক্রিনশট বাদ। Assignment 01-এর মূল ছবির ডেটা নষ্ট; টেক্সট উদ্ধার করা হয়েছে। Assignment 04-এ একটি অসম্পূর্ণ মূল সমাধান আছে। সমাধান সংশোধন বা চালিয়ে পরীক্ষা করা হয়নি।
