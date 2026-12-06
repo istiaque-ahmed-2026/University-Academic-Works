@@ -9,6 +9,7 @@ A course-based index of academic work and study materials from university course
 | Semester | Contents / বিষয়বস্তু |
 | --- | --- |
 | [Semester 03](Semester-03/README.md) | Third-semester archive and separately flagged course materials / তৃতীয় সেমিস্টারের কাজ ও যাচাই প্রয়োজন এমন উপকরণ |
+| [Semester 06](Semester-06/README.md) | Sixth-semester coursework and CraftCycle source review / ষষ্ঠ সেমিস্টারের কাজ ও CraftCycle সোর্স পর্যালোচনা |
 
 ## Publication policy / প্রকাশের নীতি
 
@@ -45,3 +46,7 @@ Public text copies preserve the available answers and code, excluding cover info
 57 of 57 selected source files are represented: seven exact originals and 50 public copies or reconstructions. Zero source items remain without a public version. See the [detailed upload ledger](Semester-03/UPLOAD-PROGRESS.md). / ৫৭টির মধ্যে ৫৭টির সংস্করণ প্রকাশিত: সাতটি হুবহু মূল ফাইল, ৫০টি প্রকাশযোগ্য কপি বা পুনর্নির্মাণ। প্রকাশযোগ্য সংস্করণ বাকি নেই।
 
 Batch 8 completed following the owner's confirmation of instructor and group permission. Original archive remains separate; term-unverified classification remains provisional. / মালিকের অনুমতি-সংক্রান্ত নিশ্চিতকরণের পর শেষ ব্যাচ সম্পন্ন। মূল আর্কাইভ আলাদা ও অনিশ্চিত সেমিস্টারের শ্রেণিবিন্যাস আপাতত অপরিবর্তিত।
+
+## Semester 06 progress / ষষ্ঠ সেমিস্টার
+
+[Semester 06 upload ledger](Semester-06/UPLOAD-PROGRESS.md) — 4 of 93 curated items represented (Batch 01). Semester 03 counts remain separate. / ৯৩টির ৪টির প্রকাশযোগ্য সংস্করণ যুক্ত হয়েছে; তৃতীয় সেমিস্টারের হিসাব আলাদা।

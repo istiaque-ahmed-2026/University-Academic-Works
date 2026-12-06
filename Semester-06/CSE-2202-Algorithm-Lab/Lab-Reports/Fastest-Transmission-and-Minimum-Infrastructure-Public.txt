@@ -1,0 +1,111 @@
+CSE 2202 — Algorithm Lab
+Public text extract from the supplied open-ended report. Cover, metadata and output images omitted. The referenced implementation and CSV were not identified in this archive. Historical result claims preserved, not independently tested.
+
+Fastest Data Transmission
+Analysis & Design : 
+Problem model:
+Input: A network of locations (nodes) connected by links (edges) with non-negative latency weights (e.g., milliseconds). Graph can be large and sparse.
+Goal A, Fastest Transmission: Find a minimum-latency path from a given source to a destination; optionally all-pairs from a fixed source.
+Representation:
+Use an adjacency list: vector<vector<pair<int, long long>>> adj; where pair = (neighbor, latency).
+Prioritize sparse efficiency: memory Θ(V + E); iteration cost proportional to incident edges.
+
+Chosen algorithm for Goal A: Dijkstra (with a min-heap)
+Paradigm: Greedy + optimal substructure (shortest-path tree).
+Data structures
+dist[v] (64-bit) initialized to INF
+parent[v] to reconstruct path
+Min-heap / priority queue of (dist, node) (supports decrease-key via push + lazy delete)
+Logic (high level)
+Set dist[src]=0, push (0, src) to heap.
+Pop (d, u). If d != dist[u], skip (stale entry).
+For each edge (u → v, w ≥ 0), relax:
+If dist[v] > d + w, set dist[v] = d + w; parent[v]=u; push(dist[v], v).
+Stop early when u == dst is popped (destination’s distance is finalized).
+Reconstruct path via parent.
+Alternative algorithms for Goal A:
+BellmanFord: Only if negative edges existed 
+Complexity: O(VE)  much slower; mainly a correctness baseline or for teaching.
+Chosen algorithm’s Time Complexity: 
+Using adjacency list and binary heap: O((V + E) log V).
+
+Implementation:
+code and cvs file is given
+Output:
+
+Justification:
+Fastest data transmission : Dijkstra
+Non-negative latencies - Dijkstra’s greedy label setting is optimal.
+Time complexity O((V+E) log V) with a min-heap; supports early exit once the destination is finalized.
+Findings and Discussion:
+Fastest Data Transmission (Shortest Path)
+We applied two algorithms to compute the fastest route between nodes: Dijkstra’s algorithm and Bellman–Ford.
+Results:
+Dijkstra found a minimum latency of 14 ms along the path 0 → 1 → 2 → 4.
+Bellman–Ford also found a minimum latency of 14 ms, but returned a slightly different path 0 → 1 → 2 → 3 → 4. Both are valid because multiple routes can yield the same total latency.
+Performance:
+Dijkstra executed much faster due to its use of a priority queue (min-heap) and adjacency list representation.
+Bellman–Ford, while correct, was much slower because it must relax every edge repeatedly (V–1 times). For our small dataset, this difference is minor, but on larger networks the slowdown would be dramatic.
+Discussion:
+Latencies in real networks are non-negative, which makes Dijkstra the natural choice. Bellman–Ford is only needed in scenarios where negative edges exist (e.g., special reweighting schemes), which are irrelevant to our network transmission model. Thus, Dijkstra is the superior algorithm for fastest data transmission.
+
+
+
+
+
+
+Minimum Network Infrastructure
+Analysis & Design
+Problem model:
+Input: A network of locations (nodes) connected by links (edges) with associated costs (e.g., cable length, construction cost).
+Goal B, Minimum Infrastructure: Connect all locations with the minimum total cost of infrastructure (spanning all nodes).
+Representation:
+Use an adjacency list: vector<vector<pair<int, long long>>> adj; where each pair = (neighbor, cost).
+For sparse graphs, adjacency lists provide memory efficiency: Θ(V + E).
+Chosen algorithm for Goal B: Prim’s algorithm (with a min-heap)
+Paradigm: Greedy + cut property of MSTs.
+Data structures:
+inMST[v] (boolean) to track if a node is already included in the tree.
+key[v] to store the minimum edge cost connecting v to the tree.
+Min-heap / priority queue of (edge_cost, node) to pick the next cheapest edge crossing the cut.
+Logic (high level):
+Start from an arbitrary node (e.g., node 0).
+Push (0, start) into the heap.
+While heap is not empty:
+Pop (w, u) with minimum cost. If u is already in the MST, skip.
+Add u to the MST, add w to total cost.
+For each neighbor (v, c), if v not in MST and c < key[v], update key[v] and push (c, v) into the heap.
+Stop when all nodes are included.
+The set of selected edges forms the MST.
+Alternative algorithms for Goal B:
+Kruskal’s algorithm: Sort all edges, add them greedily if they connect different components (using Union Find). Complexity O(E log E).
+Discussion: Kruskal is also valid, but Prim’s algorithm is convenient when the graph is stored as adjacency lists, and it grows the MST incrementally.
+Chosen algorithm’s Time Complexity:
+With adjacency list and binary heap: O(E log V).
+Space: O(V + E).
+Implementation:
+code and cvs file is given
+Output:
+
+Justification:
+Minimum network infrastructure → Prim’s algorithm
+Directly models the problem of connecting all nodes at minimum cost.
+Efficient on sparse graphs due to adjacency list representation.
+Guarantees optimality by the cut property of MSTs.
+Time complexity O(E log V) is efficient even for large networks.
+
+Findings and Discussion
+Minimum Network Infrastructure (MST)
+Results:
+Prim’s algorithm returned a spanning tree with total cost 3600 units.
+All nodes were connected, ensuring full network coverage.
+Kruskal’s algorithm, tested as an alternative, produced the same total cost, confirming correctness.
+Performance:
+Both Prim’s and Kruskal’s ran in negligible time on the small dataset.
+For adjacency-list graphs, Prim’s algorithm integrates naturally and avoids a full sort of all edges.
+Kruskal requires edge sorting (O(E log E)), which can be more expensive for very large edge sets.
+Discussion:
+MST algorithms are the natural choice for minimizing infrastructure cost because they optimize global connectivity, not just a single path. Among them:
+Prim’s algorithm is often preferred for dense graphs or when adjacency lists are available.
+Kruskal’s algorithm is simple and efficient on sparse graphs with easily sortable edges.
+On our network, both produced the same optimal result, but Prim’s integrates smoothly with adjacency list data and scales well.

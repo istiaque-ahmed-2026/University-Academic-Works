@@ -1,0 +1,13 @@
+# Unclassified materials
+
+শনাক্ত করা বাকি
+
+Three images/scanned materials remain in private review; their course, ownership and privacy have not been established.
+
+তিনটি ছবি বা স্ক্যান ব্যক্তিগত পর্যালোচনায়; কোর্স, মালিকানা ও গোপনীয়তা নিশ্চিত নয়।
+
+Selected source files: 3; published versions: 0; pending: 3. / নির্বাচিত 3, প্রকাশযোগ্য সংস্করণ 0, বাকি 3।
+
+No original or public file version uploaded yet. / এখনো কোনো ফাইলের প্রকাশযোগ্য সংস্করণ আপলোড হয়নি।
+
+Course placement is based on the archive and document headings. Teacher/group work and external resources are not claimed as personal work. Files pending publication remain in the private review archive. / প্রদত্ত আর্কাইভ ও নথির শিরোনাম অনুসারে কোর্স সাজানো হয়েছে। শিক্ষক, দলীয় ও বাইরের কাজ নিজের কাজ হিসেবে দাবি করা হয়নি।

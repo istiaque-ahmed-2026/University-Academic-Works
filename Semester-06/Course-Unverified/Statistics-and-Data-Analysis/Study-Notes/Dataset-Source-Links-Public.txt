@@ -1,0 +1,20 @@
+Dataset source links: supplied study notes (links and licenses not independently verified)
+Public text copy; document metadata omitted.
+
+1.Data Science, AI & ML Job Salaries in 2025
+Dataset link:
+https://www.kaggle.com/datasets/adilshamim8/salaries-for-data-science-jobs 
+2. AI Impact on Job Market: (2024–2030)
+https://www.kaggle.com/datasets/sahilislam007/ai-impact-on-job-market-20242030 
+3. Global Student Migration & Higher Education Trends
+https://www.kaggle.com/datasets/atharvasoundankar/global-student-migration-and-higher-education-trends 
+4. Global AI Job Market & Salary Trends 2025
+https://www.kaggle.com/datasets/bismasajjad/global-ai-job-market-and-salary-trends-2025 
+5. student-performance-data
+https://www.kaggle.com/datasets/muhammadazam121/student-performance-data 
+6. Student Habits vs Academic Performance
+https://www.kaggle.com/datasets/jayaantanaath/student-habits-vs-academic-performance 
+7. Bangladeshi Universities Dataset
+https://www.kaggle.com/datasets/joyshil0599/bangladeshi-universities-dataset 
+8. Student Study Habits
+https://www.kaggle.com/datasets/prekshad2166/student-study-habits

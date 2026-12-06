@@ -1,0 +1,34 @@
+Statistics and probability: supplied study notes
+Public text copy; document metadata omitted.
+
+Percentiles are position measures used in educational and health-related fields to indicate
+the position of an individual in a group.
+
+A boxplot is a graph that shows how data is spread out. It has:
+A line from the smallest value to the first quartile (Q1).
+A line from the third quartile (Q3) to the largest value.
+A box drawn between Q1 and Q3.
+A line inside the box that marks the median (Q2).
+
+A scatter plot is a graph that shows points made up of pairs of numbers (x,y).
+x is the independent variable (goes on the horizontal axis).
+y is the dependent variable (goes on the vertical axis).
+
+A correlation coefficient is a number that shows how strong the relationship is between two variables.
+It tells us whether the variables move together (positive), move in opposite directions (negative), or have little to no connection.
+
+Regression analysis is used to understand and model the relationship between a
+dependent variable and one or more independent variables, allowing for prediction
+and understanding of how changes in independent variables affect the dependent
+variable.
+
+A probability experiment is an activity or process that happens by chance and produces specific results, called outcomes.
+An outcome is just the result of one trial of that experiment.
+
+A sample space is the list of all possible outcomes of a probability experiment.
+
+A tree diagram is a chart made of branching lines that start from one point and split into different outcomes.
+It helps show all possible results of a probability experiment.
+
+The complement of an event E means all the outcomes that are not part of E.
+It is written as E bar .
