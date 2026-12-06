@@ -1,8 +1,8 @@
 # Upload Progress / আপলোডের অগ্রগতি
 
-57 selected source files (75 extracted, 18 excluded). Thirty-nine source items are represented on GitHub: two exact C originals and thirty-seven privacy-reviewed public copies (including results extracts and regenerated PDF copies). 18 source items have no uploaded version. 55 original files are not uploaded byte-for-byte, including thirty-seven represented by public copies. README files are excluded from these counts.
+57 selected source files (75 extracted, 18 excluded). Forty-eight source items are represented on GitHub: seven exact originals and forty-one privacy-reviewed public copies (including individual excerpts, results extracts and regenerated PDF copies). Nine source items have no uploaded version. Fifty original files are not uploaded byte-for-byte, including forty-one represented by public copies. README files are excluded from these counts.
 
-৭৫টি থেকে ১৮টি বাদ দিয়ে ৫৭টি মূল ফাইল বাছাই করা হয়েছে। GitHub-এ ৩৯টির সংস্করণ আছে: দুটি হুবহু মূল C ফাইল ও ৩৭টি প্রকাশযোগ্য কপি (ফলাফলভিত্তিক অংশ ও নতুন করে তৈরি PDF-সহ)। ১৮টির কোনো সংস্করণ আপলোড হয়নি। ৩৭টি প্রকাশযোগ্য কপিসহ মোট ৫৫টি মূল ফাইল হুবহু আপলোড হয়নি। README এই হিসাবে নেই।
+৭৫টি থেকে ১৮টি বাদ দিয়ে ৫৭টি মূল ফাইল বাছাই করা হয়েছে। GitHub-এ ৪৮টির সংস্করণ আছে: সাতটি হুবহু মূল ফাইল ও ৪১টি প্রকাশযোগ্য কপি (নির্বাচিত অংশ ও নতুন করে তৈরি PDF-সহ)। নয়টির কোনো সংস্করণ আপলোড হয়নি। ৪১টি প্রকাশযোগ্য কপিসহ মোট ৫০টি মূল ফাইল হুবহু আপলোড হয়নি। README এই হিসাবে নেই।
 
 | Course / কোর্স | Selected | Published originals | Public copies | No uploaded version |
 | --- | ---: | ---: | ---: | ---: |
@@ -10,12 +10,12 @@
 | EEE 1101 Electrical Circuits I | 2 | 0 | 2 | 0 |
 | EEE 1102 Electrical Circuit I Lab | 5 | 0 | 5 | 0 |
 | UCC 1101 (mislabeled source; relocated to unverified) | 0 | 0 | 0 | 0 |
-| CSE 1301 Data Structures | 11 | 0 | 8 | 3 |
+| CSE 1301 Data Structures | 11 | 2 | 8 | 1 |
 | CSE 1302 Data Structures Lab | 3 | 1 | 2 | 0 |
 | EEE 1302 Electronic Circuits I Lab | 17 | 0 | 13 | 4 |
-| GEF 1201 Academic English II | 9 | 0 | 0 | 9 |
-| Course unverified | 4 | 1 | 1 | 2 |
-| Total | 57 | 2 | 37 | 18 |
+| GEF 1201 Academic English II | 9 | 3 | 2 | 4 |
+| Course unverified | 4 | 1 | 3 | 0 |
+| Total | 57 | 7 | 41 | 9 |
 
 ## Published / প্রকাশিত
 
@@ -70,4 +70,32 @@ Original archive remains separate. Personal identifiers, other students' informa
 - [Final-Lab-Assignment-Public-Results.pdf](EEE-1102-Electrical-Circuits-I-Lab/Lab-Reports/Final-Lab-Assignment-Public-Results.pdf) (results extract)
 - [KVL-Lab-Report-Course-Unverified-Public-Results.docx](Term-Unverified/Course-Unverified/Lab-Reports/KVL-Lab-Report-Course-Unverified-Public-Results.docx) (results extract)
 
-Remaining 18: three Data Structures learning materials, four Electronic Circuits instructor materials, nine Academic English II materials, two unverified lab photographs. Publication rights, authorship or privacy review remains pending. / অবশিষ্ট ১৮টি উপকরণে প্রকাশের অনুমতি, লেখকত্ব বা গোপনীয়তা যাচাই প্রয়োজন।
+Batch 5 checkpoint: 18 items were pending before Batch 6. / পঞ্চম ব্যাচ শেষে ১৮টি বাকি ছিল।
+
+## Batch 6 / ষষ্ঠ ব্যাচ
+
+- [Insertion-Sort-Iterations.docx](Term-Unverified/CSE-1301-Data-Structures/Study-Materials/Insertion-Sort-Iterations.docx) (original)
+- [Searching-and-Sorting.pdf](Term-Unverified/CSE-1301-Data-Structures/Study-Materials/Searching-and-Sorting.pdf) (original)
+- [Essay-Writing-Examples.docx](Term-Unverified/GEF-1201-Academic-English-II/Study-Materials/Essay-Writing-Examples.docx) (original)
+- [Media-Bias-and-Public-Opinion.pdf](Term-Unverified/GEF-1201-Academic-English-II/Study-Materials/Media-Bias-and-Public-Opinion.pdf) (original)
+- [Virtual-Reality-Writing.pdf](Term-Unverified/GEF-1201-Academic-English-II/Study-Materials/Virtual-Reality-Writing.pdf) (original)
+- [Summary-Writing-Practice-Public.docx](Term-Unverified/GEF-1201-Academic-English-II/Study-Materials/Summary-Writing-Practice-Public.docx) (public extract)
+- [Virtual-Reality-Presentation-My-Section-Public.pdf](Term-Unverified/GEF-1201-Academic-English-II/Group-Presentations/Virtual-Reality-Presentation-My-Section-Public.pdf) (individual speaking-section extract)
+- [Lab-Photo-1-Public.jpg](Term-Unverified/Course-Unverified/Lab-Photos/Lab-Photo-1-Public.jpg) (cropped public copy)
+- [Lab-Photo-2-Public.jpg](Term-Unverified/Course-Unverified/Lab-Photos/Lab-Photo-2-Public.jpg) (resized public copy)
+
+## Remaining 9 / বাকি ৯টি
+
+| Course | Original source file | Reason not published |
+| --- | --- | --- |
+| CSE 1301 | Course-Outline.pdf | Instructor material; personal contact information; sharing rights not confirmed |
+| EEE 1302 | Experiment-01-Diode-Handout.pdf | Instructor material; sharing rights not confirmed |
+| EEE 1302 | Experiment-02-Zener-Handout.docx | Instructor material; sharing rights not confirmed |
+| EEE 1302 | Experiment-02-Zener-Handout.pdf | Instructor material; sharing rights not confirmed |
+| EEE 1302 | Lab-Report-Template.docx | Instructor material; sharing rights not confirmed |
+| GEF 1201 | Virtual-Reality-in-Education.pptx | Group deck; student identifiers and unverified group/image rights |
+| GEF 1201 | AI-and-Human-Creativity.docx | Another group's reference work; ownership unverified |
+| GEF 1201 | AI-and-Human-Creativity.pdf | Another group's reference work; ownership unverified |
+| GEF 1201 | AI-and-Human-Creativity.pptx | Another group's reference work; ownership unverified |
+
+The five instructor resources and four group/reference files remain in the original private archive. Descriptions are not counted as file uploads. / পাঁচটি শিক্ষকের উপকরণ ও চারটি দলীয় বা রেফারেন্স ফাইল মূল ব্যক্তিগত আর্কাইভে আছে। কোর্স README-তে বিবরণ আছে; এগুলো আপলোড হিসেবে গণনা করা হয়নি।

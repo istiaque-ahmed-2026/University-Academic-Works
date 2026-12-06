@@ -33,3 +33,10 @@ Parking-lot stack, grade calculator, linear and binary search, insertion and sel
 - [Linked-List-Selection-Sort-Public.pdf](Assignments/Linked-List-Selection-Sort-Public.pdf)
 
 Public copies preserve answer text and code screenshots; private cover details, terminal output screenshots and question prompts where applicable are omitted. PDF copies were regenerated from the reviewed DOCX versions. Original solutions were not independently execution-tested. / উত্তর ও কোডের স্ক্রিনশট সংরক্ষিত; ব্যক্তিগত কভার, টার্মিনাল আউটপুট এবং প্রযোজ্য ক্ষেত্রে প্রশ্ন বাদ দেওয়া হয়েছে। PDF প্রকাশযোগ্য DOCX থেকে তৈরি। কোড নতুন করে চালিয়ে যাচাই করা হয়নি।
+
+## Batch 6 — Study notes / পড়ার নোট
+
+- [Insertion-Sort-Iterations.docx](Study-Materials/Insertion-Sort-Iterations.docx) (original)
+- [Searching-and-Sorting.pdf](Study-Materials/Searching-and-Sorting.pdf) (original)
+
+The two notes are exact originals; document metadata identifies the student, but authorship was not independently authenticated. The insertion-sort note contains a historical comparison inconsistency; code was not execution-tested. The instructor course outline covers arrays, linked lists, stacks, queues, graphs and trees; its full file remains unpublished. / দুটি নোট মূল অবস্থায় রাখা হয়েছে। লেখকত্ব স্বাধীনভাবে যাচাই করা হয়নি। ইনসার্শন সর্ট নোটে তুলনার অসংগতি আছে, কোড চালিয়ে যাচাই করা হয়নি। শিক্ষকের কোর্স আউটলাইনের মূল ফাইল প্রকাশ হয়নি।

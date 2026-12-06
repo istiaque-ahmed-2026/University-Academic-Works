@@ -39,3 +39,7 @@ These two DOCX files are text-only public copies of the student's original answe
 Public text copies preserve the available answers and code, excluding cover information, images and output screenshots. Assignment 01 contains corrupt image data in the source; its text was recovered. Assignment 04 includes an incomplete original solution. Neither was corrected or execution-tested. / মূল উত্তর ও কোডের টেক্সট রাখা হয়েছে; কভার, ছবি ও স্ক্রিনশট বাদ। Assignment 01-এর মূল ছবির ডেটা নষ্ট; টেক্সট উদ্ধার করা হয়েছে। Assignment 04-এ একটি অসম্পূর্ণ মূল সমাধান আছে। সমাধান সংশোধন বা চালিয়ে পরীক্ষা করা হয়নি।
 
 [Upload progress / আপলোডের অগ্রগতি](Semester-03/UPLOAD-PROGRESS.md)
+
+## Current upload status / বর্তমান অগ্রগতি
+
+48 of 57 selected source files are represented: seven exact originals and 41 public copies. Nine remain withheld pending instructor/group publication rights and privacy review. See the [detailed upload ledger](Semester-03/UPLOAD-PROGRESS.md). / ৫৭টির মধ্যে ৪৮টির সংস্করণ প্রকাশিত: সাতটি মূল ফাইল, ৪১টি প্রকাশযোগ্য কপি। নয়টি উপকরণের প্রকাশের অনুমতি ও গোপনীয়তা যাচাই বাকি।

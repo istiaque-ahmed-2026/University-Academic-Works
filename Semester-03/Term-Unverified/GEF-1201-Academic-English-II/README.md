@@ -16,3 +16,13 @@ Course or semester placement needs confirmation. / কোর্স বা সে
 **Publication status / প্রকাশের অবস্থা:** This is a catalog of the locally organized archive. The listed original files are not yet published on GitHub. Instructor materials and group work require permission; personal identifiers must be removed before public release.
 
 এটি স্থানীয়ভাবে সাজানো আর্কাইভের তালিকা। তালিকার মূল ফাইলগুলো এখনো GitHub-এ প্রকাশ করা হয়নি। শিক্ষকের উপকরণ ও গ্রুপের কাজে অনুমতি এবং ব্যক্তিগত তথ্য যাচাই প্রয়োজন।
+
+## Batch 6 — Writing and speaking practice / লেখালেখি ও উপস্থাপনা অনুশীলন
+
+- [Essay-Writing-Examples.docx](Study-Materials/Essay-Writing-Examples.docx) (original)
+- [Media-Bias-and-Public-Opinion.pdf](Study-Materials/Media-Bias-and-Public-Opinion.pdf) (original)
+- [Virtual-Reality-Writing.pdf](Study-Materials/Virtual-Reality-Writing.pdf) (original)
+- [Summary-Writing-Practice-Public.docx](Study-Materials/Summary-Writing-Practice-Public.docx) (public extract)
+- [Virtual-Reality-Presentation-My-Section-Public.pdf](Group-Presentations/Virtual-Reality-Presentation-My-Section-Public.pdf) (individual speaking-section extract)
+
+Three writing documents are exact originals, with student document metadata but independently unverified authorship. Historical claims are not independently fact-checked. The summary extract omits the external article and compiled examples. The VR script includes only Person 3, explicitly marked as the student's own role. Other speakers and identifying information are excluded. The full group deck and three reference-presentation files remain unpublished because group/third-party rights are not confirmed. / তিনটি লেখার মূল ফাইল অপরিবর্তিত। সারাংশ অনুশীলনে বাইরের মূল নিবন্ধ ও সংকলিত উদাহরণ বাদ। VR স্ক্রিপ্টে শুধু নিজের হিসেবে চিহ্নিত তৃতীয় বক্তার অংশ আছে। অন্য বক্তাদের তথ্য বাদ। দলীয় স্লাইড ও তিনটি রেফারেন্স ফাইলের প্রকাশের অনুমতি নিশ্চিত নয়।

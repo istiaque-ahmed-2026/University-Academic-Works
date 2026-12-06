@@ -43,4 +43,8 @@ Public text copies preserve the available answers and code, excluding cover info
 
 [Upload progress / আপলোডের অগ্রগতি](UPLOAD-PROGRESS.md)
 
-Batch 5: 19 public results extracts published. One source labeled as a Bangla assignment contains a KVL lab report; it is cataloged as course-unverified. Current total: 39 of 57 represented; 18 pending. / পঞ্চম ব্যাচে ১৯টি ফলাফলভিত্তিক কপি প্রকাশিত। বাংলা অ্যাসাইনমেন্ট নামে থাকা KVL রিপোর্টটি কোর্স যাচাইয়ের তালিকায় রাখা হয়েছে। মোট ৫৭টির ৩৯টির সংস্করণ প্রকাশিত, ১৮টি বাকি।
+Batch 5: 19 public results extracts published. One source labeled as a Bangla assignment contains a KVL lab report; it is cataloged as course-unverified. Batch 5 checkpoint: 39 of 57 represented; 18 pending. / পঞ্চম ব্যাচে ১৯টি ফলাফলভিত্তিক কপি প্রকাশিত। বাংলা অ্যাসাইনমেন্ট নামে থাকা KVL রিপোর্টটি কোর্স যাচাইয়ের তালিকায় রাখা হয়েছে। পঞ্চম ব্যাচ শেষে ৫৭টির ৩৯টির সংস্করণ প্রকাশিত, ১৮টি বাকি ছিল।
+
+## Current upload status / বর্তমান অগ্রগতি
+
+48 of 57 selected source files are represented: seven exact originals and 41 public copies. Nine remain withheld pending instructor/group publication rights and privacy review. See the [detailed upload ledger](UPLOAD-PROGRESS.md). / ৫৭টির মধ্যে ৪৮টির সংস্করণ প্রকাশিত: সাতটি মূল ফাইল, ৪১টি প্রকাশযোগ্য কপি। নয়টি উপকরণের প্রকাশের অনুমতি ও গোপনীয়তা যাচাই বাকি।
