@@ -44,3 +44,11 @@ The two notes are exact originals; document metadata identifies the student, but
 ## Batch 7 / সপ্তম ব্যাচ
 
 [Reference descriptions / রেফারেন্সের বিবরণ](Teacher-Provided-Materials/README.md) — newly written descriptions only; the original third-party files remain unpublished. / নতুন করে লেখা বিবরণ, অন্যের মূল ফাইল প্রকাশ করা হয়নি।
+
+## Batch 8 — Final publication / শেষ ব্যাচ
+
+Instructor-provided course outline. Contact details, precise class and exam schedule, and active links were removed. / শিক্ষকের কোর্স আউটলাইন; যোগাযোগের তথ্য, নির্দিষ্ট সময়সূচি ও সক্রিয় লিংক বাদ দেওয়া হয়েছে।
+
+- [Course-Outline-Public.pdf](Teacher-Provided-Materials/Course-Outline-Public.pdf)
+
+[Attribution and publication details](Teacher-Provided-Materials/README.md). Earlier pending notes are historical checkpoints superseded by Batch 8. / আগের বাকি থাকার বিবরণ ঐতিহাসিক; প্রকাশযোগ্য ফাইল এখন যুক্ত হয়েছে।

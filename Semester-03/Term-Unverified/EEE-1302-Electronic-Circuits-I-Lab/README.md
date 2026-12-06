@@ -46,3 +46,14 @@ The semiconductor diode handout (PDF), Zener diode handout (DOCX and PDF), and l
 ## Batch 7 / সপ্তম ব্যাচ
 
 [Reference descriptions / রেফারেন্সের বিবরণ](Teacher-Provided-Materials/README.md) — newly written descriptions only; the original third-party files remain unpublished. / নতুন করে লেখা বিবরণ, অন্যের মূল ফাইল প্রকাশ করা হয়নি।
+
+## Batch 8 — Final publication / শেষ ব্যাচ
+
+Instructor-provided diode and Zener diode handouts and lab-report template, with personal metadata and active links removed where present. Historical materials for supervised coursework. / শিক্ষকের দেওয়া ডায়োড ও জেনার ডায়োড হ্যান্ডআউট এবং ল্যাব রিপোর্ট টেমপ্লেট; প্রযোজ্য মেটাডেটা ও লিংক বাদ দেওয়া হয়েছে।
+
+- [Experiment-01-Diode-Handout-Public.pdf](Teacher-Provided-Materials/Experiment-01-Diode-Handout-Public.pdf)
+- [Experiment-02-Zener-Handout-Public.docx](Teacher-Provided-Materials/Experiment-02-Zener-Handout-Public.docx)
+- [Experiment-02-Zener-Handout-Public.pdf](Teacher-Provided-Materials/Experiment-02-Zener-Handout-Public.pdf)
+- [Lab-Report-Template-Public.docx](Teacher-Provided-Materials/Lab-Report-Template-Public.docx)
+
+[Attribution and publication details](Teacher-Provided-Materials/README.md). Earlier pending notes are historical checkpoints superseded by Batch 8. / আগের বাকি থাকার বিবরণ ঐতিহাসিক; প্রকাশযোগ্য ফাইল এখন যুক্ত হয়েছে।

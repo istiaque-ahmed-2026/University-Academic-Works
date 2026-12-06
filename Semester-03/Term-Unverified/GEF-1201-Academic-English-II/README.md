@@ -32,3 +32,13 @@ Three writing documents are exact originals, with student document metadata but 
 [Reference descriptions / রেফারেন্সের বিবরণ](Reference-Presentations/README.md) — newly written descriptions only; the original third-party files remain unpublished. / নতুন করে লেখা বিবরণ, অন্যের মূল ফাইল প্রকাশ করা হয়নি।
 
 [Virtual Reality — Practical Skills (PPTX)](Group-Presentations/Virtual-Reality-Practical-Skills-Individual-Extract.pptx) is a newly designed single-slide reconstruction of the student's own speaking topic, matched to the practical-skills section of the original deck and the individual speaking script. It is not the full original presentation. Original imagery, group identifiers and other members' contributions are omitted. / নিজের বক্তৃতার বিষয় থেকে নতুনভাবে তৈরি একটি স্লাইড; মূল পূর্ণ প্রেজেন্টেশন নয়। অন্য সদস্যদের অংশ, পরিচয় ও মূল ছবি বাদ দেওয়া হয়েছে।
+
+## Batch 8 — Final publication / শেষ ব্যাচ
+
+Reference presentation by the separate group The Flowers. Group credit retained; member names and personal metadata removed. This is another group's work, not the repository owner's original work. / অন্য দল The Flowers-এর কাজ; দলের ক্রেডিট রাখা হয়েছে, সদস্যদের নাম ও ব্যক্তিগত মেটাডেটা সরানো হয়েছে।
+
+- [AI-and-Human-Creativity-Public.docx](Reference-Presentations/AI-and-Human-Creativity-Public.docx)
+- [AI-and-Human-Creativity-Public.pdf](Reference-Presentations/AI-and-Human-Creativity-Public.pdf)
+- [AI-and-Human-Creativity-Public.pptx](Reference-Presentations/AI-and-Human-Creativity-Public.pptx)
+
+[Attribution and publication details](Reference-Presentations/README.md). Earlier pending notes are historical checkpoints superseded by Batch 8. / আগের বাকি থাকার বিবরণ ঐতিহাসিক; প্রকাশযোগ্য ফাইল এখন যুক্ত হয়েছে।

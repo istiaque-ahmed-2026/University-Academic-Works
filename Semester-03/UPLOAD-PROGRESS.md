@@ -1,8 +1,8 @@
 # Upload Progress / আপলোডের অগ্রগতি
 
-57 selected source files (75 extracted, 18 excluded). Forty-nine source items are represented on GitHub: seven exact originals and forty-two public copies or reconstructions. Eight source items have no uploaded version. Fifty original files are not uploaded byte-for-byte, including forty-two represented by public versions. README files are excluded from these counts.
+57 selected source files (75 extracted, 18 excluded). All 57 source items are represented on GitHub: seven exact originals and fifty public copies or reconstructions. Zero source items have no uploaded version. Fifty originals are not uploaded byte-for-byte; they are represented by public versions. README files are excluded from these counts.
 
-৭৫টি থেকে ১৮টি বাদ দিয়ে ৫৭টি মূল ফাইল বাছাই করা হয়েছে। GitHub-এ ৪৯টির সংস্করণ আছে: সাতটি হুবহু মূল ফাইল ও ৪২টি প্রকাশযোগ্য কপি বা পুনর্নির্মাণ। আটটির কোনো সংস্করণ আপলোড হয়নি। ৪২টি প্রকাশযোগ্য সংস্করণসহ মোট ৫০টি মূল ফাইল হুবহু আপলোড হয়নি। README এই হিসাবে নেই।
+৭৫টি থেকে ১৮টি বাদ দিয়ে ৫৭টি মূল ফাইল বাছাই করা হয়েছে। GitHub-এ ৫৭টির সংস্করণ আছে: সাতটি হুবহু মূল ফাইল ও ৫০টি প্রকাশযোগ্য কপি বা পুনর্নির্মাণ। প্রকাশযোগ্য সংস্করণ বাকি নেই। ৫০টি মূল ফাইল হুবহু আপলোড হয়নি; সেগুলোর প্রকাশযোগ্য সংস্করণ রয়েছে। README এই হিসাবে নেই।
 
 | Course / কোর্স | Selected | Published originals | Public copies | No uploaded version |
 | --- | ---: | ---: | ---: | ---: |
@@ -10,12 +10,12 @@
 | EEE 1101 Electrical Circuits I | 2 | 0 | 2 | 0 |
 | EEE 1102 Electrical Circuit I Lab | 5 | 0 | 5 | 0 |
 | UCC 1101 (mislabeled source; relocated to unverified) | 0 | 0 | 0 | 0 |
-| CSE 1301 Data Structures | 11 | 2 | 8 | 1 |
+| CSE 1301 Data Structures | 11 | 2 | 9 | 0 |
 | CSE 1302 Data Structures Lab | 3 | 1 | 2 | 0 |
-| EEE 1302 Electronic Circuits I Lab | 17 | 0 | 13 | 4 |
-| GEF 1201 Academic English II | 9 | 3 | 3 | 3 |
+| EEE 1302 Electronic Circuits I Lab | 17 | 0 | 17 | 0 |
+| GEF 1201 Academic English II | 9 | 3 | 6 | 0 |
 | Course unverified | 4 | 1 | 3 | 0 |
-| Total | 57 | 7 | 42 | 8 |
+| Total | 57 | 7 | 50 | 0 |
 
 ## Published / প্রকাশিত
 
@@ -84,7 +84,7 @@ Batch 5 checkpoint: 18 items were pending before Batch 6. / পঞ্চম ব�
 - [Lab-Photo-1-Public.jpg](Term-Unverified/Course-Unverified/Lab-Photos/Lab-Photo-1-Public.jpg) (cropped public copy)
 - [Lab-Photo-2-Public.jpg](Term-Unverified/Course-Unverified/Lab-Photos/Lab-Photo-2-Public.jpg) (resized public copy)
 
-## Remaining 8 / বাকি ৮টি
+## Batch 7 checkpoint — formerly pending 8 / সপ্তম ব্যাচের ঐতিহাসিক হিসাব
 
 | Course | Original source file | Reason not published |
 | --- | --- | --- |
@@ -107,4 +107,23 @@ The five instructor resources and three other-group reference files remain unpub
 - [Reference descriptions](Term-Unverified/EEE-1302-Electronic-Circuits-I-Lab/Teacher-Provided-Materials/README.md) (documentation only)
 - [Reference descriptions](Term-Unverified/GEF-1201-Academic-English-II/Reference-Presentations/README.md) (documentation only)
 
-All 57 selected items have now been reviewed and cataloged. 49 have a file version; 8 have descriptions only. No automatic retries can establish third-party permission. / ৫৭টি নির্বাচিত উপকরণ যাচাই ও তালিকাভুক্ত করা হয়েছে। ৪৯টির ফাইল সংস্করণ আছে; আটটির শুধু বিবরণ রয়েছে।
+At the end of Batch 7, 49 had a file version and 8 had descriptions only. No automatic retries can establish third-party permission. / সপ্তম ব্যাচ শেষে ৪৯টির ফাইল সংস্করণ ছিল; আটটির শুধু বিবরণ ছিল।
+
+## Batch 8 / অষ্টম ও শেষ ব্যাচ
+
+- [Course-Outline-Public.pdf](Term-Unverified/CSE-1301-Data-Structures/Teacher-Provided-Materials/Course-Outline-Public.pdf) (privacy-reviewed public version)
+- [Experiment-01-Diode-Handout-Public.pdf](Term-Unverified/EEE-1302-Electronic-Circuits-I-Lab/Teacher-Provided-Materials/Experiment-01-Diode-Handout-Public.pdf) (privacy-reviewed public version)
+- [Experiment-02-Zener-Handout-Public.docx](Term-Unverified/EEE-1302-Electronic-Circuits-I-Lab/Teacher-Provided-Materials/Experiment-02-Zener-Handout-Public.docx) (privacy-reviewed public version)
+- [Experiment-02-Zener-Handout-Public.pdf](Term-Unverified/EEE-1302-Electronic-Circuits-I-Lab/Teacher-Provided-Materials/Experiment-02-Zener-Handout-Public.pdf) (privacy-reviewed public version)
+- [Lab-Report-Template-Public.docx](Term-Unverified/EEE-1302-Electronic-Circuits-I-Lab/Teacher-Provided-Materials/Lab-Report-Template-Public.docx) (privacy-reviewed public version)
+- [AI-and-Human-Creativity-Public.docx](Term-Unverified/GEF-1201-Academic-English-II/Reference-Presentations/AI-and-Human-Creativity-Public.docx) (privacy-reviewed public version)
+- [AI-and-Human-Creativity-Public.pdf](Term-Unverified/GEF-1201-Academic-English-II/Reference-Presentations/AI-and-Human-Creativity-Public.pdf) (privacy-reviewed public version)
+- [AI-and-Human-Creativity-Public.pptx](Term-Unverified/GEF-1201-Academic-English-II/Reference-Presentations/AI-and-Human-Creativity-Public.pptx) (privacy-reviewed public version)
+
+The repository owner reports receiving permission from the relevant teachers and group. This was not independently verified. No general reuse license is granted. These are public copies, not byte-identical originals. / মালিক সংশ্লিষ্ট শিক্ষক ও দলের অনুমতি পাওয়ার কথা জানিয়েছেন; স্বাধীনভাবে যাচাই করা হয়নি। এগুলো প্রকাশযোগ্য কপি, হুবহু মূল ফাইল নয়।
+
+Original VR group deck remains represented only by its individual reconstruction. No new code execution or factual validation was performed. Original archive remains unchanged. / VR-এর পূর্ণ দলীয় স্লাইডের পরিবর্তে নিজের অংশের পুনর্নির্মাণ আছে। কোড বা তথ্যের যথার্থতা নতুন করে পরীক্ষা করা হয়নি। মূল আর্কাইভ অপরিবর্তিত।
+
+**Final: 57/57 selected source items represented; 0 pending versions. Seven exact originals, fifty public copies. Eighteen previously excluded files remain excluded.**
+
+**চূড়ান্ত: ৫৭/৫৭ নির্বাচিত ফাইলের সংস্করণ প্রকাশিত; বাকি ০। সাতটি হুবহু মূল ও ৫০টি প্রকাশযোগ্য সংস্করণ। বাদ দেওয়া ১৮টি বাদই রয়েছে।**

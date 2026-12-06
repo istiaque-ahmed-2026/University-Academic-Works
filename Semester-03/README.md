@@ -47,4 +47,6 @@ Batch 5: 19 public results extracts published. One source labeled as a Bangla as
 
 ## Current upload status / বর্তমান অগ্রগতি
 
-49 of 57 selected source files are represented: seven exact originals and 42 public copies or reconstructions. Eight remain withheld pending third-party publication rights. See the [detailed upload ledger](UPLOAD-PROGRESS.md). / ৫৭টির মধ্যে ৪৯টির সংস্করণ প্রকাশিত: সাতটি মূল ফাইল, ৪২টি প্রকাশযোগ্য কপি বা পুনর্নির্মাণ। আটটির মূল ফাইল প্রকাশের অনুমতি নিশ্চিত নয়।
+57 of 57 selected source files are represented: seven exact originals and 50 public copies or reconstructions. Zero source items remain without a public version. See the [detailed upload ledger](UPLOAD-PROGRESS.md). / ৫৭টির মধ্যে ৫৭টির সংস্করণ প্রকাশিত: সাতটি হুবহু মূল ফাইল, ৫০টি প্রকাশযোগ্য কপি বা পুনর্নির্মাণ। প্রকাশযোগ্য সংস্করণ বাকি নেই।
+
+Batch 8 completed following the owner's confirmation of instructor and group permission. Original archive remains separate; term-unverified classification remains provisional. / মালিকের অনুমতি-সংক্রান্ত নিশ্চিতকরণের পর শেষ ব্যাচ সম্পন্ন। মূল আর্কাইভ আলাদা ও অনিশ্চিত সেমিস্টারের শ্রেণিবিন্যাস আপাতত অপরিবর্তিত।
