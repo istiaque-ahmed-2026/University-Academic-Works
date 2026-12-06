@@ -1,0 +1,22 @@
+# Semester 03 / তৃতীয় সেমিস্টার
+
+The archive contains work associated with Semester 03 and material from potentially different terms. Four course folders have been provisionally placed in Semester 03; other material is separately indexed pending term verification.
+
+তৃতীয় সেমিস্টারের আর্কাইভে সম্ভাব্য অন্য সেমিস্টারের ফাইলও পাওয়া গেছে। চারটি কোর্সের উপকরণ আপাতত তৃতীয় সেমিস্টারে রাখা হয়েছে; বাকিগুলো সেমিস্টার যাচাইয়ের জন্য আলাদা।
+
+| Course | বাংলা | Source files |
+| --- | --- | --- |
+| [CSE 1201 — Structured Programming](CSE-1201-Structured-Programming/README.md) | স্ট্রাকচার্ড প্রোগ্রামিং | 6 |
+| [EEE 1101 — Electrical Circuits I](EEE-1101-Electrical-Circuits-I/README.md) | ইলেকট্রিক্যাল সার্কিটস I | 2 |
+| [EEE 1102 / ETE 102 — Electrical Circuit I Lab](EEE-1102-Electrical-Circuits-I-Lab/README.md) | ইলেকট্রিক্যাল সার্কিট ল্যাব I | 5 |
+| [UCC 1101 — Bangla Bhasha O Sahitya](UCC-1101-Bangla-Bhasha-O-Sahitya/README.md) | বাংলা ভাষা ও সাহিত্য | 1 |
+
+[Term-unverified materials (43 files) / সেমিস্টার যাচাই প্রয়োজন](Term-Unverified/README.md)
+
+75 extracted files; 57 retained in the private organized archive; 18 excluded (9 administrative/routine files, 4 exact duplicates, and 5 other unsuitable items). Editable and PDF versions count as separate files.
+
+৭৫টি ফাইলের মধ্যে ৫৭টি রাখা হয়েছে এবং ১৮টি বাদ দেওয়া হয়েছে। DOCX/PDF সংস্করণ পৃথক ফাইল হিসেবে গণনা করা হয়েছে।
+
+**Publication status / প্রকাশের অবস্থা:** This is a catalog of the locally organized archive. The listed original files are not yet published on GitHub. Instructor materials and group work require permission; personal identifiers must be removed before public release.
+
+এটি স্থানীয়ভাবে সাজানো আর্কাইভের তালিকা। তালিকার মূল ফাইলগুলো এখনো GitHub-এ প্রকাশ করা হয়নি। শিক্ষকের উপকরণ ও গ্রুপের কাজে অনুমতি এবং ব্যক্তিগত তথ্য যাচাই প্রয়োজন।
