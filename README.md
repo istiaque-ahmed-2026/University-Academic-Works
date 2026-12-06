@@ -21,3 +21,12 @@ Class schedules, exam routines, exact duplicates and unrelated items are exclude
 ## Published source code / প্রকাশিত সোর্স কোড
 
 Two C files are available in the term-unverified course folders. / সেমিস্টার যাচাইয়ের ফোল্ডারে দুটি C ফাইল প্রকাশিত হয়েছে।
+
+## Public lab document copies / প্রকাশযোগ্য ল্যাব ডকুমেন্ট
+
+- [Lab Task 02](Semester-03/CSE-1201-Structured-Programming/Lab-Exercises/Lab-Task-02-Public-Text-Copy.docx): loops, arrays and algorithms / লুপ, অ্যারে ও অ্যালগরিদম।
+- [Lab Task 03](Semester-03/CSE-1201-Structured-Programming/Lab-Exercises/Lab-Task-03-Public-Text-Copy.docx): conditionals and Fibonacci / কন্ডিশনাল ও ফিবোনাচ্চি।
+
+These two DOCX files are text-only public copies of the student's original answers and code. Personal cover details and output screenshots are omitted. Original files remain in the private archive; the historical solutions have not been corrected or execution-tested.
+
+দুটি DOCX মূল উত্তর ও কোডের টেক্সটভিত্তিক প্রকাশযোগ্য কপি। ব্যক্তিগত কভার তথ্য ও আউটপুট স্ক্রিনশট বাদ দেওয়া হয়েছে। মূল ফাইল ব্যক্তিগত আর্কাইভে অক্ষত আছে; পুরোনো সমাধান সংশোধন বা কোড চালিয়ে পরীক্ষা করা হয়নি।

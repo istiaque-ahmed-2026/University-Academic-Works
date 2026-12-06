@@ -17,3 +17,12 @@ Provisional third-semester placement based on the supplied archive. / প্র�
 **Publication status / প্রকাশের অবস্থা:** This is a catalog of the locally organized archive. The listed original files are not yet published on GitHub. Instructor materials and group work require permission; personal identifiers must be removed before public release.
 
 এটি স্থানীয়ভাবে সাজানো আর্কাইভের তালিকা। তালিকার মূল ফাইলগুলো এখনো GitHub-এ প্রকাশ করা হয়নি। শিক্ষকের উপকরণ ও গ্রুপের কাজে অনুমতি এবং ব্যক্তিগত তথ্য যাচাই প্রয়োজন।
+
+## Public lab document copies / প্রকাশযোগ্য ল্যাব ডকুমেন্ট
+
+- [Lab Task 02](Lab-Exercises/Lab-Task-02-Public-Text-Copy.docx): loops, arrays and algorithms / লুপ, অ্যারে ও অ্যালগরিদম।
+- [Lab Task 03](Lab-Exercises/Lab-Task-03-Public-Text-Copy.docx): conditionals and Fibonacci / কন্ডিশনাল ও ফিবোনাচ্চি।
+
+These two DOCX files are text-only public copies of the student's original answers and code. Personal cover details and output screenshots are omitted. Original files remain in the private archive; the historical solutions have not been corrected or execution-tested.
+
+দুটি DOCX মূল উত্তর ও কোডের টেক্সটভিত্তিক প্রকাশযোগ্য কপি। ব্যক্তিগত কভার তথ্য ও আউটপুট স্ক্রিনশট বাদ দেওয়া হয়েছে। মূল ফাইল ব্যক্তিগত আর্কাইভে অক্ষত আছে; পুরোনো সমাধান সংশোধন বা কোড চালিয়ে পরীক্ষা করা হয়নি।
