@@ -33,3 +33,12 @@ These two DOCX files are text-only public copies of the student's original answe
 - [Assignment 04](Lab-Exercises/Assignment-04-Public-Text-Copy.docx): recursion, factorial, Fibonacci, powers and series / রিকার্শন, ফ্যাক্টোরিয়াল, ফিবোনাচ্চি, পাওয়ার ও সিরিজ।
 
 Public text copies preserve the available answers and code, excluding cover information, images and output screenshots. Assignment 01 contains corrupt image data in the source; its text was recovered. Assignment 04 includes an incomplete original solution. Neither was corrected or execution-tested. / মূল উত্তর ও কোডের টেক্সট রাখা হয়েছে; কভার, ছবি ও স্ক্রিনশট বাদ। Assignment 01-এর মূল ছবির ডেটা নষ্ট; টেক্সট উদ্ধার করা হয়েছে। Assignment 04-এ একটি অসম্পূর্ণ মূল সমাধান আছে। সমাধান সংশোধন বা চালিয়ে পরীক্ষা করা হয়নি।
+
+## Final Assignment — Public copies / ফাইনাল অ্যাসাইনমেন্ট
+
+- [CSE1201-Final-Assignment-Public.docx](Assignments/CSE1201-Final-Assignment-Public.docx)
+- [CSE1201-Final-Assignment-Public.pdf](Assignments/CSE1201-Final-Assignment-Public.pdf)
+
+Contains the historical student's C programming answers (variables, structures, increment operators, second-largest element, hourglass sums, matrix output and student records). Personal cover, question wording and question images omitted. / মূল সি প্রোগ্রামিং উত্তর রাখা হয়েছে; ব্যক্তিগত কভার ও প্রশ্নের অংশ বাদ দেওয়া হয়েছে।
+
+Both formats are public copies, with original answers preserved and no independent correctness testing. / উভয় ফরম্যাট প্রকাশযোগ্য কপি; সমাধান সংশোধন বা স্বাধীনভাবে যাচাই করা হয়নি।
