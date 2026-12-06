@@ -17,3 +17,7 @@ This public repository contains the bilingual index. Original documents in the p
 এই পাবলিক রিপোজিটরিতে বাংলা ও ইংরেজি ইনডেক্স রয়েছে। ব্যক্তিগতভাবে সাজানো মূল নথিতে শিক্ষার্থী আইডি, সহপাঠীর তথ্য বা শিক্ষকের দেওয়া উপকরণ থাকতে পারে। অনুমতি ও ব্যক্তিগত তথ্য যাচাই না হওয়া পর্যন্ত সেগুলো প্রকাশ করা হয়নি। শিক্ষকের উপকরণ আলাদা করে উল্লেখ করা হয়েছে; নিজের কাজ হিসেবে দাবি করা হয়নি।
 
 Class schedules, exam routines, exact duplicates and unrelated items are excluded. / ক্লাস রুটিন, পরীক্ষার রুটিন, হুবহু ডুপ্লিকেট ও অপ্রাসঙ্গিক ফাইল বাদ দেওয়া হয়েছে।
+
+## Published source code / প্রকাশিত সোর্স কোড
+
+Two C files are available in the term-unverified course folders. / সেমিস্টার যাচাইয়ের ফোল্ডারে দুটি C ফাইল প্রকাশিত হয়েছে।

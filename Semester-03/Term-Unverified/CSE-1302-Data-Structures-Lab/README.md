@@ -9,8 +9,10 @@ Course or semester placement needs confirmation. / কোর্স বা সে
 | Category | Material | বাংলা |
 | --- | --- | --- |
 | Lab reports | Open-ended employee management task (DOCX/PDF) | কর্মী ব্যবস্থাপনার ওপেন এন্ডেড ল্যাব টাস্ক |
-| Source code | Employee-Management.c | সি ভাষায় কর্মী রেকর্ড ব্যবস্থাপনা |
+| Source code | [Employee-Management.c](Source-Code/Employee-Management.c) | সি ভাষায় কর্মী রেকর্ড ব্যবস্থাপনা |
 
-**Publication status / প্রকাশের অবস্থা:** This is a catalog of the locally organized archive. The listed original files are not yet published on GitHub. Instructor materials and group work require permission; personal identifiers must be removed before public release.
+**Publication status / প্রকাশের অবস্থা:** This is a catalog of the locally organized archive. The linked C source is published and verified byte-for-byte. Remaining original files are not yet published on GitHub. Instructor materials and group work require permission; personal identifiers must be removed before public release.
 
-এটি স্থানীয়ভাবে সাজানো আর্কাইভের তালিকা। তালিকার মূল ফাইলগুলো এখনো GitHub-এ প্রকাশ করা হয়নি। শিক্ষকের উপকরণ ও গ্রুপের কাজে অনুমতি এবং ব্যক্তিগত তথ্য যাচাই প্রয়োজন।
+এটি স্থানীয়ভাবে সাজানো আর্কাইভের তালিকা। লিংক করা C সোর্স প্রকাশিত ও মূল ফাইলের সঙ্গে যাচাইকৃত। বাকি মূল ফাইলগুলো এখনো GitHub-এ প্রকাশ করা হয়নি। শিক্ষকের উপকরণ ও গ্রুপের কাজে অনুমতি এবং ব্যক্তিগত তথ্য যাচাই প্রয়োজন।
+
+Historical coursework; use synthetic records only, not real employee data. / পুরোনো কোর্সের কাজ; শুধু কাল্পনিক তথ্য দিয়ে পরীক্ষা করুন।
