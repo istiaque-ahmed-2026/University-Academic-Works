@@ -1,0 +1,7 @@
+Source in supplied private review archive: Gantt-Chart-Editable.docx
+Publication type: newly written study/reference summary; not original or redacted original file.
+Attribution: original source belongs to its respective student, group or instructor. No redistribution license is asserted. Personal cover information, original images and private records are omitted. Historical claims and functionality are not independently validated.
+
+The editable Gantt document is credited to the student in the role of team lead. The draft sequences development into tool setup and design, account functionality, product upload and discovery, cart and checkout, administrative features, testing, and final UI/documentation work. The draft repeats a cart/checkout block and has some blank task cells in the editable table. These are historical planning artifacts rather than evidence that every milestone was achieved. Personal cover details and embedded chart images are omitted.
+
+বাংলা: টিম লিডের পরিকল্পনায় সেটআপ, অ্যাকাউন্ট, পণ্য ব্যবস্থাপনা, কার্ট, অ্যাডমিন অংশ, পরীক্ষা ও ডকুমেন্টেশন ছিল। খসড়া টেবিলের পুনরাবৃত্তি ও খালি ঘর মূল নথির বৈশিষ্ট্য।

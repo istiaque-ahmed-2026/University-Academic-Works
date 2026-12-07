@@ -1,0 +1,7 @@
+Source in supplied private review archive: Weekly-Plan.pdf
+Publication type: newly written study/reference summary; not original or redacted original file.
+Attribution: original source belongs to its respective student, group or instructor. No redistribution license is asserted. Personal cover information, original images and private records are omitted. Historical claims and functionality are not independently validated.
+
+Seven-week plan and intended deliverables: (1) select tools and organize the project; (2) develop connected registration and login screens; (3) implement account checking and file-based persistence; (4) build product display and discovery; (5) add shopping-cart and order-summary functions; (6) develop admin and seller views; (7) test, resolve defects and finish the user guide. This is a plan, not a test report. Historical deadlines are omitted.
+
+বাংলা: সাত সপ্তাহের পরিকল্পনায় টুল নির্বাচন থেকে শুরু করে অ্যাকাউন্ট, পণ্য, কার্ট, অ্যাডমিন ও পরীক্ষা পর্যন্ত সম্ভাব্য ডেলিভারেবল ছিল।

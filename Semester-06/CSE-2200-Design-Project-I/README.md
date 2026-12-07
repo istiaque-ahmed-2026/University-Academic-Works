@@ -6,8 +6,22 @@ CraftCycle group report (DOCX/PDF), presentation, ten planning files, sample rep
 
 CraftCycle গ্রুপ রিপোর্ট, প্রেজেন্টেশন, দশটি পরিকল্পনা নথি, নমুনা রিপোর্ট ও সর্বশেষ নম্বরযুক্ত Java Swing সংস্করণ ২০ থেকে ৩৯টি ফাইল। পুরোনো সংস্করণ, compiled class, অ্যাকাউন্ট ডেটা ও স্থানীয় ব্যক্তিগত সেটিং বাদ। গ্রুপের অনুমতি, ছবি ও সোর্সের গোপনীয়তা যাচাই বাকি; কোড চালিয়ে পরীক্ষা হয়নি।
 
-Selected source files: 53; published versions: 0; pending: 53. / নির্বাচিত 53, প্রকাশযোগ্য সংস্করণ 0, বাকি 53।
+Selected source files: 53; published versions: 7; pending: 46. / নির্বাচিত 53, প্রকাশযোগ্য সংস্করণ 7, বাকি 46।
 
-No original or public file version uploaded yet. / এখনো কোনো ফাইলের প্রকাশযোগ্য সংস্করণ আপলোড হয়নি।
+
 
 Course placement is based on the archive and document headings. Teacher/group work and external resources are not claimed as personal work. Files pending publication remain in the private review archive. / প্রদত্ত আর্কাইভ ও নথির শিরোনাম অনুসারে কোর্স সাজানো হয়েছে। শিক্ষক, দলীয় ও বাইরের কাজ নিজের কাজ হিসেবে দাবি করা হয়নি।
+
+## Batch 04 / চতুর্থ ব্যাচ
+
+Seven summaries: two requirements formats, two Gantt formats, weekly plan, group report and group presentation. The requirements and Gantt documents identify the student as team lead; the report and slides are collective work. Full Java source and assets remain pending permission and security review. / সাতটি পরিকল্পনা ও দলীয় কাজের সারাংশ। সোর্স ও ছবি এখনো প্রকাশ করা হয়নি।
+
+- [Project-Requirements-Editable-Summary.txt](Project-Planning/Project-Requirements-Editable-Summary.txt) — source: Project-Requirements-Editable.docx (new summary)
+- [Project-Requirements-PDF-Summary.txt](Project-Planning/Project-Requirements-PDF-Summary.txt) — source: Project-Requirements.pdf (new summary)
+- [Gantt-Chart-Editable-Summary.txt](Project-Planning/Gantt-Chart-Editable-Summary.txt) — source: Gantt-Chart-Editable.docx (new summary)
+- [Gantt-Chart-Report-Summary.txt](Project-Planning/Gantt-Chart-Report-Summary.txt) — source: Gantt-Chart-Report.pdf (new summary)
+- [Weekly-Plan-Summary.txt](Project-Planning/Weekly-Plan-Summary.txt) — source: Weekly-Plan.pdf (new summary)
+- [CraftCycle-Group-Report-Overview.txt](Group-Project/CraftCycle-Group-Report-Overview.txt) — source: CraftCycle.docx (new summary)
+- [CraftCycle-Presentation-Overview.txt](Group-Project/CraftCycle-Presentation-Overview.txt) — source: Crafts And handmade Goods.pptx (new summary)
+
+Batch 04 publishes newly written summaries only. Counts represent selected source items with a corresponding public note, not original documents uploaded. Group and instructor material is not claimed as personal work; full source files, dataset records and project assets remain unpublished. / চতুর্থ ব্যাচে শুধু নতুন করে লেখা সারাংশ প্রকাশিত হয়েছে। এই সংখ্যা উৎস ফাইলের সঙ্গে সম্পর্কিত প্রকাশযোগ্য নোটের হিসাব, মূল নথি আপলোডের হিসাব নয়। দলীয় ও শিক্ষকের কাজ নিজের কাজ হিসেবে দাবি করা হয়নি।

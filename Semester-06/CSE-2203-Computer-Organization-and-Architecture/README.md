@@ -6,7 +6,7 @@ Six study-note documents, one computer-performance assignment, five lecture-slid
 
 ছয়টি পড়ার নোট, একটি কম্পিউটার পারফরম্যান্স অ্যাসাইনমেন্ট ও পাঁচটি লেকচার ফাইল। শিক্ষকের উপকরণ আলাদা রাখা হয়েছে।
 
-Selected source files: 12; published versions: 7; pending: 5. / নির্বাচিত 12, প্রকাশযোগ্য সংস্করণ 7, বাকি 5।
+Selected source files: 12; published versions: 10; pending: 2. / নির্বাচিত 12, প্রকাশযোগ্য সংস্করণ 10, বাকি 2।
 
 
 
@@ -25,3 +25,13 @@ Computer performance assignment and six lecture-note source versions covering CP
 - [Architecture-Before-Mid-FS-PDF-Text.txt](Study-Notes/Architecture-Before-Mid-FS-PDF-Text.txt)
 
 Public text extracts from the supplied documents, not identical DOCX or PDF originals. Covers, images, embedded objects and metadata are omitted; PDF reading order may be imperfect. The original academic content has not been independently tested or fact-checked. / প্রদত্ত নথির প্রকাশযোগ্য টেক্সট সংস্করণ, মূল DOCX বা PDF নয়। কভার, ছবি, এমবেডেড উপকরণ ও মেটাডেটা বাদ দেওয়া হয়েছে; PDF থেকে টেক্সটের ক্রমে অসংগতি থাকতে পারে। মূল শিক্ষাগত তথ্য স্বাধীনভাবে যাচাই করা হয়নি।
+
+## Batch 04 / চতুর্থ ব্যাচ
+
+Three independent lecture study notes. Two additional Lecture 19 ODP files have identical content.xml but different whole-file hashes; both remain pending, and no duplicate note was counted for them. / তিনটি স্বতন্ত্র লেকচার নোট। Lecture 19-এর দুই ODP-তে পাঠ্যবস্তু একই হলেও পুরো ফাইলের hash ভিন্ন; সেগুলো বাকি।
+
+- [Lecture-01-Independent-Study-Note.txt](Teacher-Provided-Materials/Lecture-01-Independent-Study-Note.txt) — source: Lecture 1_Computer Organization and Architecture.pptx (new summary)
+- [Lecture-12-Independent-Study-Note.txt](Teacher-Provided-Materials/Lecture-12-Independent-Study-Note.txt) — source: Lecture 12_Power Wall_Multiprocessor_Pitfalls in Parallelism_Amdahl's Law.pptx (new summary)
+- [Lecture-19-Independent-Study-Note.txt](Teacher-Provided-Materials/Lecture-19-Independent-Study-Note.txt) — source: Lecture 19_Instruction Format.pdf (new summary)
+
+Batch 04 publishes newly written summaries only. Counts represent selected source items with a corresponding public note, not original documents uploaded. Group and instructor material is not claimed as personal work; full source files, dataset records and project assets remain unpublished. / চতুর্থ ব্যাচে শুধু নতুন করে লেখা সারাংশ প্রকাশিত হয়েছে। এই সংখ্যা উৎস ফাইলের সঙ্গে সম্পর্কিত প্রকাশযোগ্য নোটের হিসাব, মূল নথি আপলোডের হিসাব নয়। দলীয় ও শিক্ষকের কাজ নিজের কাজ হিসেবে দাবি করা হয়নি।

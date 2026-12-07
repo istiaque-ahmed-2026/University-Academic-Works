@@ -1,0 +1,7 @@
+Source in supplied private review archive: Lecture 1_Computer Organization and Architecture.pptx
+Publication type: newly written study/reference summary; not original or redacted original file.
+Attribution: original source belongs to its respective student, group or instructor. No redistribution license is asserted. Personal cover information, original images and private records are omitted. Historical claims and functionality are not independently validated.
+
+Instructor reference topic: the relationship between computer architecture and organization. Architecture describes the machine's programmer-visible capabilities, while organization describes how hardware realizes those capabilities. For example, an instruction set can offer multiplication while an implementation chooses a dedicated unit or another computational strategy. Structure concerns how parts connect; function concerns the operations they perform. A study exercise is to distinguish an instruction's specified behavior from the circuit or datapath implementing it.
+
+বাংলা: Architecture মূলত প্রোগ্রামারের কাছে দৃশ্যমান সক্ষমতা; Organization হলো হার্ডওয়্যারের বাস্তবায়ন। মূল শিক্ষকের স্লাইড নয়।

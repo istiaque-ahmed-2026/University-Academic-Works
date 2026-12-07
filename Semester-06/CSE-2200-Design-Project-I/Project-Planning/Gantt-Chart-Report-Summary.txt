@@ -1,0 +1,7 @@
+Source in supplied private review archive: Gantt-Chart-Report.pdf
+Publication type: newly written study/reference summary; not original or redacted original file.
+Attribution: original source belongs to its respective student, group or instructor. No redistribution license is asserted. Personal cover information, original images and private records are omitted. Historical claims and functionality are not independently validated.
+
+The PDF presents a reworked schedule in seven phases: tools and setup, login design, product upload/display, cart and checkout, admin panel, testing/debugging, and final polish/user guide. The chart shows a longer planned login phase than the other phases. It is the visual-report version of the editable Gantt planning document, not a separate project. The chart is not reproduced, and completion dates and milestone achievement have not been independently established.
+
+বাংলা: সাত ধাপের Gantt Chart রিপোর্টের সারাংশ। এটি একই প্রকল্প পরিকল্পনার PDF রূপ; কাজ সম্পন্ন হওয়ার প্রমাণ নয়।

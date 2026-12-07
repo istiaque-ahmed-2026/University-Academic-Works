@@ -1,0 +1,7 @@
+Source in supplied private review archive: AI + Prompt Engineer_ Module-1_Hands-on-1.pdf
+Publication type: newly written study/reference summary; not original or redacted original file.
+Attribution: original source belongs to its respective student, group or instructor. No redistribution license is asserted. Personal cover information, original images and private records are omitted. Historical claims and functionality are not independently validated.
+
+Training reference topic: no-code supervised image classification with Google Teachable Machine. The handout uses two visual classes to introduce labeled examples, training, testing and generalization. Performance can change when backgrounds, illumination or camera angles differ from training samples. A safer new exercise uses pictures of ordinary objects (for example, pens and notebooks) instead of personal face images. Test on images not used for training, record errors and consider whether the dataset is sufficiently varied. A classifier of visible facial expressions cannot reliably establish a person's internal emotional state. This is a newly written learning note; no training handout, face images or original screenshots are redistributed.
+
+বাংলা: লেবেলযুক্ত ছবি দিয়ে ক্লাসিফিকেশন, নতুন ছবিতে পরীক্ষা ও ডেটার বৈচিত্র্য। ব্যক্তিগত ছবি ছাড়া সাধারণ বস্তু দিয়ে অনুশীলনের উদাহরণ।

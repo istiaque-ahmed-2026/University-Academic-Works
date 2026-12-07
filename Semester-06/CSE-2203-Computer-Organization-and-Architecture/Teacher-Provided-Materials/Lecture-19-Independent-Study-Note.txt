@@ -1,0 +1,7 @@
+Source in supplied private review archive: Lecture 19_Instruction Format.pdf
+Publication type: newly written study/reference summary; not original or redacted original file.
+Attribution: original source belongs to its respective student, group or instructor. No redistribution license is asserted. Personal cover information, original images and private records are omitted. Historical claims and functionality are not independently validated.
+
+Instructor reference topic: machine instruction encoding. An instruction typically contains operation and operand fields; some designs also include fields for addressing modes. The lecture uses a classroom 16-bit model with one mode bit, three opcode bits and twelve operand bits. It illustrates mapping simple programs and assembly-like operations to binary fields. The example encoding is a teaching model, not a general specification of x86 or another production ISA. A fresh practice question is how many distinct opcodes a three-bit field can encode (eight). The source has two additional ODP versions with matching content.xml but differing full-file hashes; they remain unpublished and are not counted here.
+
+বাংলা: নির্দেশনার opcode, addressing mode ও operand ক্ষেত্রের ধারণা। উদাহরণটি শিক্ষামূলক মডেল, বাস্তব ISA-এর পূর্ণ স্পেসিফিকেশন নয়।

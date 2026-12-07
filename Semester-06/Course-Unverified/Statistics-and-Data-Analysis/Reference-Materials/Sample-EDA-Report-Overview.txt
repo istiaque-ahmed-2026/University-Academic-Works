@@ -1,0 +1,7 @@
+Source in supplied private review archive: Sample project.pdf
+Publication type: newly written study/reference summary; not original or redacted original file.
+Attribution: original source belongs to its respective student, group or instructor. No redistribution license is asserted. Personal cover information, original images and private records are omitted. Historical claims and functionality are not independently validated.
+
+Reference report from another student group, on exploratory analysis of sleep-related lifestyle data. The report illustrates the structure of a coursework EDA paper: introductory motivation, data description, analysis using Python, visual exploration and discussion. It mentions univariate, bivariate and multivariate methods and plots such as histograms, scatter plots and heatmaps. The note is intended only as an academic-report organization reference. It does not reproduce the original report, individual health records, health recommendations, member information, charts or conclusions. No claim of authorship or independent validation is made.
+
+বাংলা: অন্য দলের EDA রিপোর্টের কাঠামো ও বিশ্লেষণ পদ্ধতির পরিচিতি। মূল প্রতিবেদন, ব্যক্তিগত স্বাস্থ্যতথ্য ও দলের সদস্যদের পরিচয় প্রকাশ করা হয়নি।

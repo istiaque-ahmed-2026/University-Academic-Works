@@ -1,0 +1,7 @@
+Source in supplied private review archive: Project-Requirements-Editable.docx
+Publication type: newly written study/reference summary; not original or redacted original file.
+Attribution: original source belongs to its respective student, group or instructor. No redistribution license is asserted. Personal cover information, original images and private records are omitted. Historical claims and functionality are not independently validated.
+
+The requirements document credits the student as team lead. It proposes a marketplace for handmade goods and used products, intended for artisans, small sellers, students and buyers interested in reuse. Planned functions cover buyer/seller/admin accounts, product listings with category, condition and price, search and filtering, cart, checkout and order confirmation, seller profiles, and moderation. The document describes an initial online survey with 26 responses; the figures have not been independently verified. The initial requirements describe a website, whereas the supplied implementation is a Java Swing desktop project. These are historical plans, not demonstrated functionality.
+
+বাংলা: হাতে তৈরি ও ব্যবহৃত পণ্যের বাজার, পৃথক ব্যবহারকারী ভূমিকা, পণ্য তালিকা, অনুসন্ধান, কার্ট, চেকআউট এবং ব্যবস্থাপনা ছিল পরিকল্পনার অংশ। প্রাথমিক জরিপের ফল স্বাধীনভাবে যাচাই করা হয়নি।

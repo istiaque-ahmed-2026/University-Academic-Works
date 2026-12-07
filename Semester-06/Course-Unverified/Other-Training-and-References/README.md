@@ -6,8 +6,17 @@ Two AI/prompt-engineering training handouts and an IEEE paper template. Kept as 
 
 AI ও Prompt Engineering-এর দুটি হ্যান্ডআউট এবং IEEE পেপার টেমপ্লেট। নিজের কাজ নয়; প্রকাশের অনুমতি যাচাই বাকি।
 
-Selected source files: 3; published versions: 0; pending: 3. / নির্বাচিত 3, প্রকাশযোগ্য সংস্করণ 0, বাকি 3।
+Selected source files: 3; published versions: 2; pending: 1. / নির্বাচিত 3, প্রকাশযোগ্য সংস্করণ 2, বাকি 1।
 
-No original or public file version uploaded yet. / এখনো কোনো ফাইলের প্রকাশযোগ্য সংস্করণ আপলোড হয়নি।
+
 
 Course placement is based on the archive and document headings. Teacher/group work and external resources are not claimed as personal work. Files pending publication remain in the private review archive. / প্রদত্ত আর্কাইভ ও নথির শিরোনাম অনুসারে কোর্স সাজানো হয়েছে। শিক্ষক, দলীয় ও বাইরের কাজ নিজের কাজ হিসেবে দাবি করা হয়নি।
+
+## Batch 04 / চতুর্থ ব্যাচ
+
+Two independent training study notes. The IEEE template remains pending; the original handouts are not republished. / দুটি স্বতন্ত্র প্রশিক্ষণ নোট। IEEE টেমপ্লেট বাকি।
+
+- [Module-01-Image-Classification-Study-Note.txt](Reference-Materials/Module-01-Image-Classification-Study-Note.txt) — source: AI + Prompt Engineer_ Module-1_Hands-on-1.pdf (new summary)
+- [Module-02-Prompt-Engineering-Study-Note.txt](Reference-Materials/Module-02-Prompt-Engineering-Study-Note.txt) — source: AI + Prompt Engineer_ Module-2_Hands-on-1.pdf (new summary)
+
+Batch 04 publishes newly written summaries only. Counts represent selected source items with a corresponding public note, not original documents uploaded. Group and instructor material is not claimed as personal work; full source files, dataset records and project assets remain unpublished. / চতুর্থ ব্যাচে শুধু নতুন করে লেখা সারাংশ প্রকাশিত হয়েছে। এই সংখ্যা উৎস ফাইলের সঙ্গে সম্পর্কিত প্রকাশযোগ্য নোটের হিসাব, মূল নথি আপলোডের হিসাব নয়। দলীয় ও শিক্ষকের কাজ নিজের কাজ হিসেবে দাবি করা হয়নি।

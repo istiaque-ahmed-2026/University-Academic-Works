@@ -1,0 +1,7 @@
+Source in supplied private review archive: AI + Prompt Engineer_ Module-2_Hands-on-1.pdf
+Publication type: newly written study/reference summary; not original or redacted original file.
+Attribution: original source belongs to its respective student, group or instructor. No redistribution license is asserted. Personal cover information, original images and private records are omitted. Historical claims and functionality are not independently validated.
+
+Training reference topic: structuring prompts for writing tasks. The handout discusses giving direction, specifying output format, showing examples, evaluating output quality and splitting a complex task into stages. A new practice exercise is to ask for a brief explanation of a queue data structure for a beginner, request one example and a short comparison with a stack, then check the answer for correctness and revise unclear parts. Examples should clarify the requested result rather than replace verification. No original sample prompts, screenshots or handout pages are reproduced.
+
+বাংলা: স্পষ্ট নির্দেশনা, ফরম্যাট, উদাহরণ, উত্তর যাচাই এবং জটিল কাজ ভাগ করার স্বতন্ত্র অনুশীলন নোট।

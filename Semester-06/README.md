@@ -6,13 +6,13 @@ The supplied sixth-semester archive contains 2,799 file entries and 412 unique b
 | --- | ---: | ---: | ---: |
 | [CSE 2201 — Algorithms](CSE-2201-Algorithms/README.md) | 2 | 2 | 0 |
 | [CSE 2202 — Algorithm Lab](CSE-2202-Algorithm-Lab/README.md) | 1 | 1 | 0 |
-| [CSE 2203 — Computer Organization and Architecture](CSE-2203-Computer-Organization-and-Architecture/README.md) | 12 | 7 | 5 |
-| [CSE 2200 — Design Project I](CSE-2200-Design-Project-I/README.md) | 53 | 0 | 53 |
+| [CSE 2203 — Computer Organization and Architecture](CSE-2203-Computer-Organization-and-Architecture/README.md) | 12 | 10 | 2 |
+| [CSE 2200 — Design Project I](CSE-2200-Design-Project-I/README.md) | 53 | 7 | 46 |
 | [History (course code unverified)](Course-Unverified/History/README.md) | 6 | 6 | 0 |
-| [Statistics and Data Analysis (course code unverified)](Course-Unverified/Statistics-and-Data-Analysis/README.md) | 13 | 7 | 6 |
-| [Other training and references](Course-Unverified/Other-Training-and-References/README.md) | 3 | 0 | 3 |
+| [Statistics and Data Analysis (course code unverified)](Course-Unverified/Statistics-and-Data-Analysis/README.md) | 13 | 9 | 4 |
+| [Other training and references](Course-Unverified/Other-Training-and-References/README.md) | 3 | 2 | 1 |
 | [Unclassified materials](Course-Unverified/Unclassified/README.md) | 3 | 0 | 3 |
-| Total | 93 | 23 | 70 |
+| Total | 93 | 37 | 56 |
 
 [Upload progress / আপলোডের অগ্রগতি](UPLOAD-PROGRESS.md)
 
@@ -30,3 +30,11 @@ Seven newly uploaded public files: three text extracts and four condensed summar
 Three text extracts and four newly written condensed study/reference summaries, each mapped to one selected source file. These are not the original DOCX, PDF or PPTX files. The two Liberation War source formats contain the same seven topics and their summaries intentionally overlap. Personal metadata, images, detailed conflict descriptions and unverified quotations are omitted as applicable. Historical and salary claims were not independently verified. / তিনটি টেক্সট কপি এবং চারটি নতুন সংক্ষিপ্ত শিক্ষামূলক বা রেফারেন্স সংস্করণ, প্রতিটি একটি নির্বাচিত মূল ফাইলের সঙ্গে সম্পর্কিত। মূল DOCX, PDF বা PPTX নয়। মুক্তিযুদ্ধের দুই ফরম্যাটের সাতটি বিষয় একই; সারাংশেও মিল রয়েছে। প্রযোজ্য ক্ষেত্রে ব্যক্তিগত মেটাডেটা, ছবি, সংঘাতের বিস্তারিত বর্ণনা ও যাচাই না করা উদ্ধৃতি বাদ। ইতিহাস ও বেতনসংক্রান্ত দাবি স্বাধীনভাবে যাচাই করা হয়নি।
 
 CraftCycle group code and reports, teacher materials, external datasets and other references are not yet published; rights or privacy review is pending. / CraftCycle দলীয় কোড ও রিপোর্ট, শিক্ষকের উপকরণ, বাইরের ডেটাসেট এবং অন্যান্য রেফারেন্সের প্রকাশের অনুমতি বা গোপনীয়তা যাচাই বাকি।
+
+## Batch 04 / চতুর্থ ব্যাচ
+
+14 new reference or study summaries; 37 of 93 items now represented, 56 without a corresponding public version. / নতুন ১৪টি স্টাডি বা রেফারেন্স সারাংশ; মোট ৩৭/৯৩, বাকি ৫৬।
+
+Batch 04 publishes newly written summaries only. Counts represent selected source items with a corresponding public note, not original documents uploaded. Group and instructor material is not claimed as personal work; full source files, dataset records and project assets remain unpublished. / চতুর্থ ব্যাচে শুধু নতুন করে লেখা সারাংশ প্রকাশিত হয়েছে। এই সংখ্যা উৎস ফাইলের সঙ্গে সম্পর্কিত প্রকাশযোগ্য নোটের হিসাব, মূল নথি আপলোডের হিসাব নয়। দলীয় ও শিক্ষকের কাজ নিজের কাজ হিসেবে দাবি করা হয়নি।
+
+Remaining: Design Project I 46 (including 39 Java project files); Architecture 2 (alternate ODPs); Statistics 4 (two report variants and two CSVs); training reference 1 (IEEE template); unclassified 3. Full teacher/group documents and datasets require appropriate rights, and unclassified items need review. / বাকি: Design Project I ৪৬, Architecture ২, Statistics ৪, প্রশিক্ষণ রেফারেন্স ১ ও কোর্স অনিশ্চিত ৩।

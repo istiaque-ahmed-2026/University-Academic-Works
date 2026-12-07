@@ -2,7 +2,7 @@
 
 The supplied sixth-semester archive contains 2,799 file entries and 412 unique byte hashes (2,387 repeated entries). The curated private review set contains 93 files; 2,706 entries are outside the selection, including repeated/older project snapshots, compiled code, account data, routine, certificate and nested backups. This is selection accounting, not a claim that each excluded file is an exact duplicate. Original archive remains unchanged. / আর্কাইভে ২,৭৯৯টি ফাইল এন্ট্রি, ৪১২টি পৃথক hash; ২,৩৮৭টি পুনরাবৃত্তি। ব্যক্তিগত পর্যালোচনার জন্য ৯৩টি রাখা হয়েছে। পুরোনো সংস্করণ, compiled file, অ্যাকাউন্ট ডেটা, রুটিন, সার্টিফিকেট ও অন্যান্য বাদসহ ২,৭০৬টি নির্বাচনের বাইরে। সব বাদ দেওয়া ফাইল ডুপ্লিকেট নয়। মূল আর্কাইভ অপরিবর্তিত।
 
-**Current: 23 / 93 source items represented. 70 pending. 0 byte-identical original uploads; 23 public versions, including four condensed summaries.**
+**Current: 37 / 93 source items represented. 56 pending. Zero byte-identical originals; 37 public versions, including 18 newly written condensed summaries.**
 
 Batch 01 checkpoint: 4 published, 89 pending.
 
@@ -10,13 +10,13 @@ Batch 01 checkpoint: 4 published, 89 pending.
 | --- | ---: | ---: | ---: |
 | [CSE 2201 — Algorithms](CSE-2201-Algorithms/README.md) | 2 | 2 | 0 |
 | [CSE 2202 — Algorithm Lab](CSE-2202-Algorithm-Lab/README.md) | 1 | 1 | 0 |
-| [CSE 2203 — Computer Organization and Architecture](CSE-2203-Computer-Organization-and-Architecture/README.md) | 12 | 7 | 5 |
-| [CSE 2200 — Design Project I](CSE-2200-Design-Project-I/README.md) | 53 | 0 | 53 |
+| [CSE 2203 — Computer Organization and Architecture](CSE-2203-Computer-Organization-and-Architecture/README.md) | 12 | 10 | 2 |
+| [CSE 2200 — Design Project I](CSE-2200-Design-Project-I/README.md) | 53 | 7 | 46 |
 | [History (course code unverified)](Course-Unverified/History/README.md) | 6 | 6 | 0 |
-| [Statistics and Data Analysis (course code unverified)](Course-Unverified/Statistics-and-Data-Analysis/README.md) | 13 | 7 | 6 |
-| [Other training and references](Course-Unverified/Other-Training-and-References/README.md) | 3 | 0 | 3 |
+| [Statistics and Data Analysis (course code unverified)](Course-Unverified/Statistics-and-Data-Analysis/README.md) | 13 | 9 | 4 |
+| [Other training and references](Course-Unverified/Other-Training-and-References/README.md) | 3 | 2 | 1 |
 | [Unclassified materials](Course-Unverified/Unclassified/README.md) | 3 | 0 | 3 |
-| Total | 93 | 23 | 70 |
+| Total | 93 | 37 | 56 |
 
 ## Batch 01 / প্রথম ব্যাচ
 
@@ -61,3 +61,26 @@ CraftCycle group code and reports, teacher materials, external datasets and othe
 - [Liberation-War-History-PDF-Public-Summary.txt](Course-Unverified/History/Study-Notes/Liberation-War-History-PDF-Public-Summary.txt) (study summary, alternate source format)
 - [Bengali-Women-in-Language-Movement-Slide-Text.txt](Course-Unverified/History/Presentations/Bengali-Women-in-Language-Movement-Slide-Text.txt) (slide text extract)
 - [AI-Job-Salary-Report-Public-Summary.txt](Course-Unverified/Statistics-and-Data-Analysis/Study-Notes/AI-Job-Salary-Report-Public-Summary.txt) (reference summary, ownership unverified)
+
+## Batch 04 / চতুর্থ ব্যাচ
+
+14 new reference or study summaries; 37 of 93 items now represented, 56 without a corresponding public version. / নতুন ১৪টি স্টাডি বা রেফারেন্স সারাংশ; মোট ৩৭/৯৩, বাকি ৫৬।
+
+Batch 04 publishes newly written summaries only. Counts represent selected source items with a corresponding public note, not original documents uploaded. Group and instructor material is not claimed as personal work; full source files, dataset records and project assets remain unpublished. / চতুর্থ ব্যাচে শুধু নতুন করে লেখা সারাংশ প্রকাশিত হয়েছে। এই সংখ্যা উৎস ফাইলের সঙ্গে সম্পর্কিত প্রকাশযোগ্য নোটের হিসাব, মূল নথি আপলোডের হিসাব নয়। দলীয় ও শিক্ষকের কাজ নিজের কাজ হিসেবে দাবি করা হয়নি।
+
+Remaining: Design Project I 46 (including 39 Java project files); Architecture 2 (alternate ODPs); Statistics 4 (two report variants and two CSVs); training reference 1 (IEEE template); unclassified 3. Full teacher/group documents and datasets require appropriate rights, and unclassified items need review. / বাকি: Design Project I ৪৬, Architecture ২, Statistics ৪, প্রশিক্ষণ রেফারেন্স ১ ও কোর্স অনিশ্চিত ৩।
+
+- [Project-Requirements-Editable-Summary.txt](CSE-2200-Design-Project-I/Project-Planning/Project-Requirements-Editable-Summary.txt) — Project-Requirements-Editable.docx (new summary)
+- [Project-Requirements-PDF-Summary.txt](CSE-2200-Design-Project-I/Project-Planning/Project-Requirements-PDF-Summary.txt) — Project-Requirements.pdf (new summary)
+- [Gantt-Chart-Editable-Summary.txt](CSE-2200-Design-Project-I/Project-Planning/Gantt-Chart-Editable-Summary.txt) — Gantt-Chart-Editable.docx (new summary)
+- [Gantt-Chart-Report-Summary.txt](CSE-2200-Design-Project-I/Project-Planning/Gantt-Chart-Report-Summary.txt) — Gantt-Chart-Report.pdf (new summary)
+- [Weekly-Plan-Summary.txt](CSE-2200-Design-Project-I/Project-Planning/Weekly-Plan-Summary.txt) — Weekly-Plan.pdf (new summary)
+- [CraftCycle-Group-Report-Overview.txt](CSE-2200-Design-Project-I/Group-Project/CraftCycle-Group-Report-Overview.txt) — CraftCycle.docx (new summary)
+- [CraftCycle-Presentation-Overview.txt](CSE-2200-Design-Project-I/Group-Project/CraftCycle-Presentation-Overview.txt) — Crafts And handmade Goods.pptx (new summary)
+- [Lecture-01-Independent-Study-Note.txt](CSE-2203-Computer-Organization-and-Architecture/Teacher-Provided-Materials/Lecture-01-Independent-Study-Note.txt) — Lecture 1_Computer Organization and Architecture.pptx (new summary)
+- [Lecture-12-Independent-Study-Note.txt](CSE-2203-Computer-Organization-and-Architecture/Teacher-Provided-Materials/Lecture-12-Independent-Study-Note.txt) — Lecture 12_Power Wall_Multiprocessor_Pitfalls in Parallelism_Amdahl's Law.pptx (new summary)
+- [Lecture-19-Independent-Study-Note.txt](CSE-2203-Computer-Organization-and-Architecture/Teacher-Provided-Materials/Lecture-19-Independent-Study-Note.txt) — Lecture 19_Instruction Format.pdf (new summary)
+- [Salary-Patterns-Group-Report-Overview.txt](Course-Unverified/Statistics-and-Data-Analysis/Group-Project/Salary-Patterns-Group-Report-Overview.txt) — Group 3.docx (new summary)
+- [Sample-EDA-Report-Overview.txt](Course-Unverified/Statistics-and-Data-Analysis/Reference-Materials/Sample-EDA-Report-Overview.txt) — Sample project.pdf (new summary)
+- [Module-01-Image-Classification-Study-Note.txt](Course-Unverified/Other-Training-and-References/Reference-Materials/Module-01-Image-Classification-Study-Note.txt) — AI + Prompt Engineer_ Module-1_Hands-on-1.pdf (new summary)
+- [Module-02-Prompt-Engineering-Study-Note.txt](Course-Unverified/Other-Training-and-References/Reference-Materials/Module-02-Prompt-Engineering-Study-Note.txt) — AI + Prompt Engineer_ Module-2_Hands-on-1.pdf (new summary)

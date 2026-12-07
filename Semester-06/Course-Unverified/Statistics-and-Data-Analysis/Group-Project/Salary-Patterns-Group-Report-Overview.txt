@@ -1,0 +1,7 @@
+Source in supplied private review archive: Group 3.docx
+Publication type: newly written study/reference summary; not original or redacted original file.
+Attribution: original source belongs to its respective student, group or instructor. No redistribution license is asserted. Personal cover information, original images and private records are omitted. Historical claims and functionality are not independently validated.
+
+Group report: Investigating Salary Patterns Through Exploratory Data Analysis. It studies AI and data-science compensation by job title, experience, employer size, location and work arrangement. It describes an eleven-attribute dataset and exploratory charts, with comparisons of salary distributions and averages. Its contribution section credits the repository owner with charts and visual comparisons of salary ranges and job titles. The report's findings are historical group interpretations, not independently reproduced results; aggregate salary shares should not be confused with average individual pay. The report and its PDF variants, member details, citations and data are not redistributed. No source dataset license or claim of sole authorship is asserted.
+
+বাংলা: দলীয় বেতন বিশ্লেষণ রিপোর্টের সংক্ষিপ্ত পরিচিতি। অবদান অংশে চার্ট ও চাকরির পদভিত্তিক ভিজুয়াল তুলনার দায়িত্ব উল্লেখ আছে; ফল স্বাধীনভাবে যাচাই করা হয়নি।

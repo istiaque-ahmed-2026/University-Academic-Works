@@ -1,0 +1,7 @@
+Source in supplied private review archive: Project-Requirements.pdf
+Publication type: newly written study/reference summary; not original or redacted original file.
+Attribution: original source belongs to its respective student, group or instructor. No redistribution license is asserted. Personal cover information, original images and private records are omitted. Historical claims and functionality are not independently validated.
+
+PDF version of the initial requirements. The document frames affordability, reuse and opportunities for small-scale artisans as the main design goals. It reports a 26-response online questionnaire on purchasing habits, platform preferences, payment preferences and desired features. Its proposed workflow is listing a product, browsing/filtering it, adding it to a cart and confirming an order. Account management and moderation are planned separately for administrators. The survey screenshots, respondent-level information and personal cover details are not included. This version overlaps with the editable requirements document; it does not show a functioning payment service.
+
+বাংলা: প্রাথমিক প্রয়োজন নির্ধারণের PDF সংস্করণ। জরিপ ও প্রস্তাবিত কেনাবেচার ধাপের সংক্ষিপ্ত পরিচিতি; মূল ছবি ও ব্যক্তিগত তথ্য বাদ।

@@ -1,0 +1,7 @@
+Source in supplied private review archive: CraftCycle.docx
+Publication type: newly written study/reference summary; not original or redacted original file.
+Attribution: original source belongs to its respective student, group or instructor. No redistribution license is asserted. Personal cover information, original images and private records are omitted. Historical claims and functionality are not independently validated.
+
+This group coursework report presents CraftCycle as a marketplace concept centered on crafts, used goods and circular consumption. It discusses requirement collection, literature, functional and non-functional specifications, use-case/activity/class diagrams, development methodology, project management and intended social contribution. The reported actors are guest, buyer, seller and administrator. The report describes a later survey/interview activity involving 85 participants, whereas the earlier requirements report describes 26 responses; these are source-reported figures, not independently reconciled. Performance and security targets are proposals and have not been load-tested or verified. The archived source is a Java Swing desktop implementation although the report also describes a mobile concept. This overview credits the group collectively and does not reproduce their report or personal details.
+
+বাংলা: CraftCycle দলীয় প্রকল্পের প্রয়োজন বিশ্লেষণ, নকশা, পদ্ধতি ও সামাজিক লক্ষ্য নিয়ে সংক্ষিপ্ত পরিচিতি। পরিকল্পিত সক্ষমতা বাস্তবে পরীক্ষা করা হয়নি।

@@ -1,0 +1,7 @@
+Source in supplied private review archive: Lecture 12_Power Wall_Multiprocessor_Pitfalls in Parallelism_Amdahl's Law.pptx
+Publication type: newly written study/reference summary; not original or redacted original file.
+Attribution: original source belongs to its respective student, group or instructor. No redistribution license is asserted. Personal cover information, original images and private records are omitted. Historical claims and functionality are not independently validated.
+
+Instructor reference topic: power limits and parallel computation. Dynamic switching power is proportional to capacitance, squared supply voltage and frequency, so higher clock rates may increase power and cooling demand. Shared-memory processors coordinate through accessible memory; distributed-memory systems exchange messages. Overheads, uneven workloads and contention limit scaling. Amdahl's law models ideal speedup as 1/((1-p)+p/n), where p is the parallelizable fraction and n the processor count. In a new illustrative example, p=0.6 and n=3 yield a speedup of about 1.67, before overhead. This is a fresh study note, not the slide deck or its illustrations.
+
+বাংলা: পাওয়ার ওয়াল, মাল্টিপ্রসেসর, প্যারালাল কাজের সীমা ও Amdahl's Law নিয়ে স্বতন্ত্র নোট।

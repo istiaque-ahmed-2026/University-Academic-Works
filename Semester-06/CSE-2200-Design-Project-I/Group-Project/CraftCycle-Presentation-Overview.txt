@@ -1,0 +1,7 @@
+Source in supplied private review archive: Crafts And handmade Goods.pptx
+Publication type: newly written study/reference summary; not original or redacted original file.
+Attribution: original source belongs to its respective student, group or instructor. No redistribution license is asserted. Personal cover information, original images and private records are omitted. Historical claims and functionality are not independently validated.
+
+The presentation describes a Java and Swing marketplace project for craft and second-hand goods. It organizes the work around survey, interface design, development, testing and delivery. The slides highlight object-oriented concepts and Swing widgets/listeners, a scrollable product catalog, search, cart totals, registration, seller onboarding and help. Payment options are mentioned by the slides, but real payment processing is not verified. The group's original slides, screenshots, members' names and identifiers are withheld. The presentation's description of a mobile app is inconsistent with Swing's desktop interface; this note does not resolve that inconsistency.
+
+বাংলা: দলীয় উপস্থাপনায় Java OOP, Swing UI, পণ্য তালিকা, অনুসন্ধান, কার্ট ও ব্যবহারকারী নিবন্ধনের কথা আছে। বাস্তব পেমেন্ট সেবা যাচাই হয়নি।

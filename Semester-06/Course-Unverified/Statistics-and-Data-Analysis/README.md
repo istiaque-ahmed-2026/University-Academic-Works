@@ -6,7 +6,7 @@ Study notes, dataset links, AI salary report, group EDA report versions, two ext
 
 পড়ার নোট, ডেটাসেট লিংক, AI চাকরির বেতন রিপোর্ট, দলীয় EDA, দুটি বাইরের CSV ডেটাসেট, নমুনা রিপোর্ট ও notebook। প্রকাশযোগ্য notebook থেকে আউটপুট ও অ্যাকাউন্ট মেটাডেটা বাদ। ডেটাসেট লাইসেন্স ও ফলাফল স্বাধীনভাবে যাচাই হয়নি।
 
-Selected source files: 13; published versions: 7; pending: 6. / নির্বাচিত 13, প্রকাশযোগ্য সংস্করণ 7, বাকি 6।
+Selected source files: 13; published versions: 9; pending: 4. / নির্বাচিত 13, প্রকাশযোগ্য সংস্করণ 9, বাকি 4।
 
 - [AI-Job-Trends-EDA-Public.ipynb](Notebook/AI-Job-Trends-EDA-Public.ipynb)
 - [Dataset-Source-Links-Public.txt](Study-Notes/Dataset-Source-Links-Public.txt)
@@ -31,3 +31,12 @@ Salary report reference summary. The original report has a placeholder author fi
 - [AI-Job-Salary-Report-Public-Summary.txt](Study-Notes/AI-Job-Salary-Report-Public-Summary.txt) (reference summary, ownership unverified)
 
 Three text extracts and four newly written condensed study/reference summaries, each mapped to one selected source file. These are not the original DOCX, PDF or PPTX files. The two Liberation War source formats contain the same seven topics and their summaries intentionally overlap. Personal metadata, images, detailed conflict descriptions and unverified quotations are omitted as applicable. Historical and salary claims were not independently verified. / তিনটি টেক্সট কপি এবং চারটি নতুন সংক্ষিপ্ত শিক্ষামূলক বা রেফারেন্স সংস্করণ, প্রতিটি একটি নির্বাচিত মূল ফাইলের সঙ্গে সম্পর্কিত। মূল DOCX, PDF বা PPTX নয়। মুক্তিযুদ্ধের দুই ফরম্যাটের সাতটি বিষয় একই; সারাংশেও মিল রয়েছে। প্রযোজ্য ক্ষেত্রে ব্যক্তিগত মেটাডেটা, ছবি, সংঘাতের বিস্তারিত বর্ণনা ও যাচাই না করা উদ্ধৃতি বাদ। ইতিহাস ও বেতনসংক্রান্ত দাবি স্বাধীনভাবে যাচাই করা হয়নি।
+
+## Batch 04 / চতুর্থ ব্যাচ
+
+Group salary report and a separate group's sample EDA report are represented by reference summaries; full reports and dataset CSVs remain unpublished. Two other group report formats remain pending. / বেতন বিশ্লেষণের দলীয় রিপোর্ট ও নমুনা EDA রিপোর্টের দুটি সারাংশ। বাকি দুই রিপোর্ট ও দুটি CSV প্রকাশ হয়নি।
+
+- [Salary-Patterns-Group-Report-Overview.txt](Group-Project/Salary-Patterns-Group-Report-Overview.txt) — source: Group 3.docx (new summary)
+- [Sample-EDA-Report-Overview.txt](Reference-Materials/Sample-EDA-Report-Overview.txt) — source: Sample project.pdf (new summary)
+
+Batch 04 publishes newly written summaries only. Counts represent selected source items with a corresponding public note, not original documents uploaded. Group and instructor material is not claimed as personal work; full source files, dataset records and project assets remain unpublished. / চতুর্থ ব্যাচে শুধু নতুন করে লেখা সারাংশ প্রকাশিত হয়েছে। এই সংখ্যা উৎস ফাইলের সঙ্গে সম্পর্কিত প্রকাশযোগ্য নোটের হিসাব, মূল নথি আপলোডের হিসাব নয়। দলীয় ও শিক্ষকের কাজ নিজের কাজ হিসেবে দাবি করা হয়নি।
