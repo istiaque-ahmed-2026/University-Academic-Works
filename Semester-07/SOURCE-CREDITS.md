@@ -192,3 +192,14 @@ Five redundant source variants excluded; see ledger for comparisons. No original
 ## Batch 08 / অষ্টম ব্যাচ
 
 Semaphore-enhanced-v2.wav (30244222e925): author, speaker consent, music and redistribution rights not established; audio integrity and metadata rechecked, spoken content not reliably reviewed. Withheld, no original audio or transcript published. [Final disposition](BATCH-08-FINAL-REVIEW.md). Final 149 represented, 76 excluded, 2 link-only, 1 withheld, 0 unassigned.
+
+## Batch 09
+
+Four annotated publisher slide images (Database System Concepts, 7th edition; Silberschatz, Korth, Sudarshan; annotation author unverified) and two external CSVs (candidate source links in Batch 07) are now represented by independent study/quality notes. No publisher slide artwork, raw data or original content republished. [Inventory and decisions](BATCH-09-REMAINING-FILES-PLAN.md).
+
+- [Serial order: fixed transfer first](CSE-2301-Database-Management-System/Study-Notes/Annotated-Transaction-Schedules/01-Serial-Fixed-Then-Proportional.md) (8e28785a2f08)
+- [Serial order: proportional transfer first](CSE-2301-Database-Management-System/Study-Notes/Annotated-Transaction-Schedules/02-Serial-Proportional-Then-Fixed.md) (ef079a68a08d)
+- [An equivalent interleaved schedule](CSE-2301-Database-Management-System/Study-Notes/Annotated-Transaction-Schedules/03-Equivalent-Interleaving.md) (c864e3357930)
+- [Lost updates and the balance invariant](CSE-2301-Database-Management-System/Study-Notes/Annotated-Transaction-Schedules/04-Lost-Update-Annotation-Review.md) (1c031f480892)
+- [Food waste dataset: dictionary and quality audit](Course-Unverified/Statistics-and-Data-Analysis/Dataset-Review/Food-Waste-Country-Data-Quality.md) (563a4c78cd10)
+- [Global air pollution dataset: dictionary and quality audit](Course-Unverified/Statistics-and-Data-Analysis/Dataset-Review/Global-Air-Pollution-Data-Quality.md) (e1fc6e682edb)

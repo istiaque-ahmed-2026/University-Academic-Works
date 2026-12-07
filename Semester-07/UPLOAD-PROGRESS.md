@@ -351,3 +351,16 @@ Publication coverage: 149/228 = 65.35%; disposition coverage: 227/228 = 99.56%. 
 **Final recovered-set accounting: 149/228 represented (65.35%), 76 excluded, 2 link-only, 1 rights/content-withheld, 0 unassigned; 228/228 dispositions (100%).** Not uploaded: 79. Exact original uploads: 0. Full ZIP tail unknown; audio content review remains incomplete. Historical batch totals above are unchanged. Support reports are not counted as source representations.
 
 বাংলা: ১৪৯টি প্রকাশযোগ্য সংস্করণ, ৭৬টি বাদ, দুটি শুধু লিংক, একটি অডিও স্থগিত। সিদ্ধান্ত বাকি শূন্য; অডিওর পূর্ণ বিষয়বস্তু ও অধিকার যাচাই অসম্পূর্ণ।
+
+## Batch 09 — remaining-file plan and additional publication
+
+[Complete 79-item remaining-file inventory and action plan](BATCH-09-REMAINING-FILES-PLAN.md). Owner authorized continuation without repeated approval. Reopened actual ZIP and matched 263 complete entries, 228 unique hashes and 35 duplicates; tail incomplete. Re-inspected four annotated slides and parsed two CSVs. Published six independent source-specific notes (four annotation reviews with fresh examples; two dataset quality audits). The two raw CSVs are still linked, not uploaded; their source items now have public representations. Four previously excluded images now represented by independent notes. Original rights not independently established. No exact original uploaded.
+
+**Current: 155/228 represented (67.98%); 72 excluded; 1 audio withheld; 0 link-only without a summary; 0 unassigned.** 73 sources remain without a public representation. All 228 have a disposition. Previous checkpoints are historical. Missing archive tail remains unknown.
+
+- [Serial order: fixed transfer first](CSE-2301-Database-Management-System/Study-Notes/Annotated-Transaction-Schedules/01-Serial-Fixed-Then-Proportional.md) (8e28785a2f08)
+- [Serial order: proportional transfer first](CSE-2301-Database-Management-System/Study-Notes/Annotated-Transaction-Schedules/02-Serial-Proportional-Then-Fixed.md) (ef079a68a08d)
+- [An equivalent interleaved schedule](CSE-2301-Database-Management-System/Study-Notes/Annotated-Transaction-Schedules/03-Equivalent-Interleaving.md) (c864e3357930)
+- [Lost updates and the balance invariant](CSE-2301-Database-Management-System/Study-Notes/Annotated-Transaction-Schedules/04-Lost-Update-Annotation-Review.md) (1c031f480892)
+- [Food waste dataset: dictionary and quality audit](Course-Unverified/Statistics-and-Data-Analysis/Dataset-Review/Food-Waste-Country-Data-Quality.md) (563a4c78cd10)
+- [Global air pollution dataset: dictionary and quality audit](Course-Unverified/Statistics-and-Data-Analysis/Dataset-Review/Global-Air-Pollution-Data-Quality.md) (e1fc6e682edb)

@@ -1,6 +1,6 @@
 # Semester 07 / সপ্তম সেমিস্টার
 
-Curated public academic study archive. Batch 01 covers a verified recoverable portion of the supplied incomplete ZIP. Current count (Batch 08 final recovered-set disposition): 228 unique recovered items, 149 public study summaries/reviews, 76 excluded, 2 link-only, 1 withheld for unverified audio content/rights, 0 unassigned. 35 duplicate entries excluded from unique denominator. Full archive count is unknown.
+Curated public academic study archive. Batch 01 covers a verified recoverable portion of the supplied incomplete ZIP. Current count (Batch 09): 228 unique recovered items, 155 independent public summaries/reviews, 72 excluded, 1 audio withheld, 0 unassigned. Both original CSVs remain link-only but are represented by quality audits. 35 duplicate entries excluded from unique denominator. Full archive count is unknown.
 
 ## Course sections
 
@@ -189,3 +189,14 @@ Seven image-based independent notes, 49 exclusions, two source-link-only CSVs an
 ## Batch 08 — final recovered-set disposition
 
 [Final review](BATCH-08-FINAL-REVIEW.md) | [Upload ledger](UPLOAD-PROGRESS.md) | [Source credits](SOURCE-CREDITS.md). 149/228 represented (65.35%); 228/228 dispositions assigned (100%). No exact original uploads. 76 excluded, 2 link-only, 1 audio withheld. Full archive count remains unknown; original audio content and rights not verified. All prior batch counts are historical checkpoints.
+
+## Batch 09 — remaining-source publication plan
+
+[Complete inventory and plan for 79 previously unrepresented sources](BATCH-09-REMAINING-FILES-PLAN.md). Six additional independent notes published, bringing coverage to 155/228 (67.98%). 72 excluded, one audio withheld; complete ZIP tail still missing. The two CSV originals remain link-only.
+
+- [Serial order: fixed transfer first](CSE-2301-Database-Management-System/Study-Notes/Annotated-Transaction-Schedules/01-Serial-Fixed-Then-Proportional.md)
+- [Serial order: proportional transfer first](CSE-2301-Database-Management-System/Study-Notes/Annotated-Transaction-Schedules/02-Serial-Proportional-Then-Fixed.md)
+- [An equivalent interleaved schedule](CSE-2301-Database-Management-System/Study-Notes/Annotated-Transaction-Schedules/03-Equivalent-Interleaving.md)
+- [Lost updates and the balance invariant](CSE-2301-Database-Management-System/Study-Notes/Annotated-Transaction-Schedules/04-Lost-Update-Annotation-Review.md)
+- [Food waste dataset: dictionary and quality audit](Course-Unverified/Statistics-and-Data-Analysis/Dataset-Review/Food-Waste-Country-Data-Quality.md)
+- [Global air pollution dataset: dictionary and quality audit](Course-Unverified/Statistics-and-Data-Analysis/Dataset-Review/Global-Air-Pollution-Data-Quality.md)
