@@ -7,12 +7,12 @@ The supplied sixth-semester archive contains 2,799 file entries and 412 unique b
 | [CSE 2201 — Algorithms](CSE-2201-Algorithms/README.md) | 2 | 2 | 0 |
 | [CSE 2202 — Algorithm Lab](CSE-2202-Algorithm-Lab/README.md) | 1 | 1 | 0 |
 | [CSE 2203 — Computer Organization and Architecture](CSE-2203-Computer-Organization-and-Architecture/README.md) | 12 | 10 | 2 |
-| [CSE 2200 — Design Project I](CSE-2200-Design-Project-I/README.md) | 53 | 7 | 46 |
+| [CSE 2200 — Design Project I](CSE-2200-Design-Project-I/README.md) | 53 | 32 | 21 |
 | [History (course code unverified)](Course-Unverified/History/README.md) | 6 | 6 | 0 |
 | [Statistics and Data Analysis (course code unverified)](Course-Unverified/Statistics-and-Data-Analysis/README.md) | 13 | 9 | 4 |
 | [Other training and references](Course-Unverified/Other-Training-and-References/README.md) | 3 | 2 | 1 |
 | [Unclassified materials](Course-Unverified/Unclassified/README.md) | 3 | 0 | 3 |
-| Total | 93 | 37 | 56 |
+| Total | 93 | 62 | 31 |
 
 [Upload progress / আপলোডের অগ্রগতি](UPLOAD-PROGRESS.md)
 
@@ -38,3 +38,11 @@ CraftCycle group code and reports, teacher materials, external datasets and othe
 Batch 04 publishes newly written summaries only. Counts represent selected source items with a corresponding public note, not original documents uploaded. Group and instructor material is not claimed as personal work; full source files, dataset records and project assets remain unpublished. / চতুর্থ ব্যাচে শুধু নতুন করে লেখা সারাংশ প্রকাশিত হয়েছে। এই সংখ্যা উৎস ফাইলের সঙ্গে সম্পর্কিত প্রকাশযোগ্য নোটের হিসাব, মূল নথি আপলোডের হিসাব নয়। দলীয় ও শিক্ষকের কাজ নিজের কাজ হিসেবে দাবি করা হয়নি।
 
 Remaining: Design Project I 46 (including 39 Java project files); Architecture 2 (alternate ODPs); Statistics 4 (two report variants and two CSVs); training reference 1 (IEEE template); unclassified 3. Full teacher/group documents and datasets require appropriate rights, and unclassified items need review. / বাকি: Design Project I ৪৬, Architecture ২, Statistics ৪, প্রশিক্ষণ রেফারেন্স ১ ও কোর্স অনিশ্চিত ৩।
+
+## Batch 05 / পঞ্চম ব্যাচ
+
+25 reviewed project source/configuration files published (15 exact originals and 10 modified copies). Added source README and .gitignore as support documents, not counted toward the 93 selected files. Original images and real records withheld. Source permission reported by the owner; no independent verification. All 10 Java source files compiled with javac 21; GUI, original NetBeans build, login and checkout not tested. / ২৫টি সোর্স ও কনফিগারেশন ফাইল প্রকাশিত (১৫টি মূল ও ১০টি পরিবর্তিত)। সহায়ক README ও .gitignore মূল ৯৩টির হিসাবে নেই। ছবি ও বাস্তব রেকর্ড বাদ। দলের অনুমতি মালিক জানিয়েছেন। Java 21 দিয়ে ১০টি সোর্স কম্পাইল হয়েছে; GUI, NetBeans build, লগইন ও চেকআউট পরীক্ষা হয়নি।
+
+[CraftCycle source files](CSE-2200-Design-Project-I/CraftCycle-Source-Review/README.md)
+
+**62 / 93 represented; 31 pending.** Remaining: Design Project I 21 (14 images and seven other documents), Architecture 2, Statistics 4, training reference 1, unclassified 3. / ৯৩টির ৬২টি, বাকি ৩১টি।

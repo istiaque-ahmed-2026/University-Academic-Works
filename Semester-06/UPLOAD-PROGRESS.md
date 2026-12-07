@@ -2,7 +2,7 @@
 
 The supplied sixth-semester archive contains 2,799 file entries and 412 unique byte hashes (2,387 repeated entries). The curated private review set contains 93 files; 2,706 entries are outside the selection, including repeated/older project snapshots, compiled code, account data, routine, certificate and nested backups. This is selection accounting, not a claim that each excluded file is an exact duplicate. Original archive remains unchanged. / আর্কাইভে ২,৭৯৯টি ফাইল এন্ট্রি, ৪১২টি পৃথক hash; ২,৩৮৭টি পুনরাবৃত্তি। ব্যক্তিগত পর্যালোচনার জন্য ৯৩টি রাখা হয়েছে। পুরোনো সংস্করণ, compiled file, অ্যাকাউন্ট ডেটা, রুটিন, সার্টিফিকেট ও অন্যান্য বাদসহ ২,৭০৬টি নির্বাচনের বাইরে। সব বাদ দেওয়া ফাইল ডুপ্লিকেট নয়। মূল আর্কাইভ অপরিবর্তিত।
 
-**Current: 37 / 93 source items represented. 56 pending. Zero byte-identical originals; 37 public versions, including 18 newly written condensed summaries.**
+**Current: 62 / 93 source items represented. 31 pending. 15 byte-identical originals; 47 modified public versions (including 18 newly written condensed summaries).**
 
 Batch 01 checkpoint: 4 published, 89 pending.
 
@@ -11,12 +11,12 @@ Batch 01 checkpoint: 4 published, 89 pending.
 | [CSE 2201 — Algorithms](CSE-2201-Algorithms/README.md) | 2 | 2 | 0 |
 | [CSE 2202 — Algorithm Lab](CSE-2202-Algorithm-Lab/README.md) | 1 | 1 | 0 |
 | [CSE 2203 — Computer Organization and Architecture](CSE-2203-Computer-Organization-and-Architecture/README.md) | 12 | 10 | 2 |
-| [CSE 2200 — Design Project I](CSE-2200-Design-Project-I/README.md) | 53 | 7 | 46 |
+| [CSE 2200 — Design Project I](CSE-2200-Design-Project-I/README.md) | 53 | 32 | 21 |
 | [History (course code unverified)](Course-Unverified/History/README.md) | 6 | 6 | 0 |
 | [Statistics and Data Analysis (course code unverified)](Course-Unverified/Statistics-and-Data-Analysis/README.md) | 13 | 9 | 4 |
 | [Other training and references](Course-Unverified/Other-Training-and-References/README.md) | 3 | 2 | 1 |
 | [Unclassified materials](Course-Unverified/Unclassified/README.md) | 3 | 0 | 3 |
-| Total | 93 | 37 | 56 |
+| Total | 93 | 62 | 31 |
 
 ## Batch 01 / প্রথম ব্যাচ
 
@@ -84,3 +84,37 @@ Remaining: Design Project I 46 (including 39 Java project files); Architecture 2
 - [Sample-EDA-Report-Overview.txt](Course-Unverified/Statistics-and-Data-Analysis/Reference-Materials/Sample-EDA-Report-Overview.txt) — Sample project.pdf (new summary)
 - [Module-01-Image-Classification-Study-Note.txt](Course-Unverified/Other-Training-and-References/Reference-Materials/Module-01-Image-Classification-Study-Note.txt) — AI + Prompt Engineer_ Module-1_Hands-on-1.pdf (new summary)
 - [Module-02-Prompt-Engineering-Study-Note.txt](Course-Unverified/Other-Training-and-References/Reference-Materials/Module-02-Prompt-Engineering-Study-Note.txt) — AI + Prompt Engineer_ Module-2_Hands-on-1.pdf (new summary)
+
+## Batch 05 / পঞ্চম ব্যাচ
+
+25 reviewed project source/configuration files published (15 exact originals and 10 modified copies). Added source README and .gitignore as support documents, not counted toward the 93 selected files. Original images and real records withheld. Source permission reported by the owner; no independent verification. All 10 Java source files compiled with javac 21; GUI, original NetBeans build, login and checkout not tested. / ২৫টি সোর্স ও কনফিগারেশন ফাইল প্রকাশিত (১৫টি মূল ও ১০টি পরিবর্তিত)। সহায়ক README ও .gitignore মূল ৯৩টির হিসাবে নেই। ছবি ও বাস্তব রেকর্ড বাদ। দলের অনুমতি মালিক জানিয়েছেন। Java 21 দিয়ে ১০টি সোর্স কম্পাইল হয়েছে; GUI, NetBeans build, লগইন ও চেকআউট পরীক্ষা হয়নি।
+
+[CraftCycle source files](CSE-2200-Design-Project-I/CraftCycle-Source-Review/README.md)
+
+**62 / 93 represented; 31 pending.** Remaining: Design Project I 21 (14 images and seven other documents), Architecture 2, Statistics 4, training reference 1, unclassified 3. / ৯৩টির ৬২টি, বাকি ৩১টি।
+
+- [src/com/craftcycle/AdminLoginPage.form](CSE-2200-Design-Project-I/CraftCycle-Source-Review/src/com/craftcycle/AdminLoginPage.form) (exact original)
+- [src/com/craftcycle/AdminLoginPage.java](CSE-2200-Design-Project-I/CraftCycle-Source-Review/src/com/craftcycle/AdminLoginPage.java) (modified public copy)
+- [src/com/craftcycle/BecomeSellerPage.java](CSE-2200-Design-Project-I/CraftCycle-Source-Review/src/com/craftcycle/BecomeSellerPage.java) (exact original)
+- [src/com/craftcycle/BuyerLoginPage.form](CSE-2200-Design-Project-I/CraftCycle-Source-Review/src/com/craftcycle/BuyerLoginPage.form) (exact original)
+- [src/com/craftcycle/BuyerLoginPage.java](CSE-2200-Design-Project-I/CraftCycle-Source-Review/src/com/craftcycle/BuyerLoginPage.java) (modified public copy)
+- [src/com/craftcycle/HelpPage.form](CSE-2200-Design-Project-I/CraftCycle-Source-Review/src/com/craftcycle/HelpPage.form) (modified public copy)
+- [src/com/craftcycle/HelpPage.java](CSE-2200-Design-Project-I/CraftCycle-Source-Review/src/com/craftcycle/HelpPage.java) (modified public copy)
+- [src/com/craftcycle/LoginPage.form](CSE-2200-Design-Project-I/CraftCycle-Source-Review/src/com/craftcycle/LoginPage.form) (exact original)
+- [src/com/craftcycle/LoginPage.java](CSE-2200-Design-Project-I/CraftCycle-Source-Review/src/com/craftcycle/LoginPage.java) (modified public copy)
+- [src/com/craftcycle/MainUI.form](CSE-2200-Design-Project-I/CraftCycle-Source-Review/src/com/craftcycle/MainUI.form) (exact original)
+- [src/com/craftcycle/MainUI.java](CSE-2200-Design-Project-I/CraftCycle-Source-Review/src/com/craftcycle/MainUI.java) (modified public copy)
+- [src/com/craftcycle/ProductUploadPage.form](CSE-2200-Design-Project-I/CraftCycle-Source-Review/src/com/craftcycle/ProductUploadPage.form) (exact original)
+- [src/com/craftcycle/ProductUploadPage.java](CSE-2200-Design-Project-I/CraftCycle-Source-Review/src/com/craftcycle/ProductUploadPage.java) (modified public copy)
+- [src/com/craftcycle/SellerLoginPage.form](CSE-2200-Design-Project-I/CraftCycle-Source-Review/src/com/craftcycle/SellerLoginPage.form) (exact original)
+- [src/com/craftcycle/SellerLoginPage.java](CSE-2200-Design-Project-I/CraftCycle-Source-Review/src/com/craftcycle/SellerLoginPage.java) (modified public copy)
+- [src/com/craftcycle/SignupPage.form](CSE-2200-Design-Project-I/CraftCycle-Source-Review/src/com/craftcycle/SignupPage.form) (exact original)
+- [src/com/craftcycle/SignupPage.java](CSE-2200-Design-Project-I/CraftCycle-Source-Review/src/com/craftcycle/SignupPage.java) (modified public copy)
+- [src/com/craftcycle/cartpage.form](CSE-2200-Design-Project-I/CraftCycle-Source-Review/src/com/craftcycle/cartpage.form) (exact original)
+- [src/com/craftcycle/cartpage.java](CSE-2200-Design-Project-I/CraftCycle-Source-Review/src/com/craftcycle/cartpage.java) (modified public copy)
+- [build.xml](CSE-2200-Design-Project-I/CraftCycle-Source-Review/build.xml) (exact original)
+- [manifest.mf](CSE-2200-Design-Project-I/CraftCycle-Source-Review/manifest.mf) (exact original)
+- [nbproject/build-impl.xml](CSE-2200-Design-Project-I/CraftCycle-Source-Review/nbproject/build-impl.xml) (exact original)
+- [nbproject/genfiles.properties](CSE-2200-Design-Project-I/CraftCycle-Source-Review/nbproject/genfiles.properties) (exact original)
+- [nbproject/project.properties](CSE-2200-Design-Project-I/CraftCycle-Source-Review/nbproject/project.properties) (exact original)
+- [nbproject/project.xml](CSE-2200-Design-Project-I/CraftCycle-Source-Review/nbproject/project.xml) (exact original)

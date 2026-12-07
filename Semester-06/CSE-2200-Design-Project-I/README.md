@@ -6,7 +6,7 @@ CraftCycle group report (DOCX/PDF), presentation, ten planning files, sample rep
 
 CraftCycle গ্রুপ রিপোর্ট, প্রেজেন্টেশন, দশটি পরিকল্পনা নথি, নমুনা রিপোর্ট ও সর্বশেষ নম্বরযুক্ত Java Swing সংস্করণ ২০ থেকে ৩৯টি ফাইল। পুরোনো সংস্করণ, compiled class, অ্যাকাউন্ট ডেটা ও স্থানীয় ব্যক্তিগত সেটিং বাদ। গ্রুপের অনুমতি, ছবি ও সোর্সের গোপনীয়তা যাচাই বাকি; কোড চালিয়ে পরীক্ষা হয়নি।
 
-Selected source files: 53; published versions: 7; pending: 46. / নির্বাচিত 53, প্রকাশযোগ্য সংস্করণ 7, বাকি 46।
+Selected source files: 53; published versions: 32; pending: 21. / নির্বাচিত 53, প্রকাশযোগ্য সংস্করণ 32, বাকি 21।
 
 
 
@@ -25,3 +25,7 @@ Seven summaries: two requirements formats, two Gantt formats, weekly plan, group
 - [CraftCycle-Presentation-Overview.txt](Group-Project/CraftCycle-Presentation-Overview.txt) — source: Crafts And handmade Goods.pptx (new summary)
 
 Batch 04 publishes newly written summaries only. Counts represent selected source items with a corresponding public note, not original documents uploaded. Group and instructor material is not claimed as personal work; full source files, dataset records and project assets remain unpublished. / চতুর্থ ব্যাচে শুধু নতুন করে লেখা সারাংশ প্রকাশিত হয়েছে। এই সংখ্যা উৎস ফাইলের সঙ্গে সম্পর্কিত প্রকাশযোগ্য নোটের হিসাব, মূল নথি আপলোডের হিসাব নয়। দলীয় ও শিক্ষকের কাজ নিজের কাজ হিসেবে দাবি করা হয়নি।
+
+## Batch 05 / পঞ্চম ব্যাচ
+
+[CraftCycle source review](CraftCycle-Source-Review/README.md) — 25 Java, form and build/configuration files, 15 exact and 10 modified public copies. Compiled with javac 21; GUI and NetBeans build untested. Group source permission reported by owner. Fourteen images and seven other selected planning/report/reference documents remain pending. / ২৫টি সোর্স ও কনফিগারেশন ফাইল; ১৫টি হুবহু মূল ও ১০টি পরিবর্তিত। Java 21 কম্পাইল সফল; GUI ও NetBeans build পরীক্ষা হয়নি। ১৪টি ছবি ও সাতটি অন্যান্য নথি বাকি।
