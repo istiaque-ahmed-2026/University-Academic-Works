@@ -368,3 +368,7 @@ Publication coverage: 149/228 = 65.35%; disposition coverage: 227/228 = 99.56%. 
 ## Batch 10 — stage 1
 
 [73-item inventory and two-stage plan](BATCH-10-TWO-STAGE-PLAN.md). Three prior assessment exclusions now represented by independent learning guides; original questions and screenshots remain withheld. 158/228 represented (69.30%), 69 excluded, 1 audio withheld, 0 unassigned. Stage 2 awaits owner approval; no private backup performed. Missing ZIP tail still unknown.
+
+## Batch 11 — approved second stage
+
+[70-item reconciliation and private retention review](BATCH-11-PRIVATE-RETENTION-REVIEW.md). All 70 remaining source hashes matched the recovered archive. Four redundant C/PHP/CSS comparisons rechecked directly. A separate private backup destination was created and verified owner-only; no original bytes transferred. No additional eligible academic source representation identified. Current: 158/228 (69.30%), 69 excluded, 1 audio withheld, 0 unassigned. Missing ZIP tail remains unknown.

@@ -1,6 +1,6 @@
 # Semester 07 / সপ্তম সেমিস্টার
 
-Curated public academic study archive. Batch 01 covers a verified recoverable portion of the supplied incomplete ZIP. Current count (Batch 10 stage 1): 228 unique recovered items, 158 independent public summaries/reviews, 69 excluded, 1 audio withheld, 0 unassigned. Both original CSVs remain link-only but are represented by quality audits. 35 duplicate entries excluded from unique denominator. Full archive count is unknown.
+Curated public academic study archive. Batch 01 covers a verified recoverable portion of the supplied incomplete ZIP. Current count (Batch 11 stage 2): 228 unique recovered items, 158 independent public summaries/reviews, 69 excluded, 1 audio withheld, 0 unassigned. Both original CSVs remain link-only but are represented by quality audits. 35 duplicate entries excluded from unique denominator. Full archive count is unknown.
 
 ## Course sections
 
@@ -204,3 +204,7 @@ Seven image-based independent notes, 49 exclusions, two source-link-only CSVs an
 ## Batch 10
 
 Three independent study guides from old assessment topics; [two-stage plan](BATCH-10-TWO-STAGE-PLAN.md). 158/228 represented (69.30%). Stage 2 proposed, not approved or performed.
+
+## Batch 11 — second-stage review
+
+[Remaining 70-source reconciliation](BATCH-11-PRIVATE-RETENTION-REVIEW.md). All 70 matched the recovered ZIP. No additional source publication; owner-only backup destination verified but no original files transferred. Final current coverage: 158/228 (69.30%); 69 excluded, one audio withheld, zero unassigned. Earlier checkpoints are historical.

@@ -211,3 +211,7 @@ Four annotated publisher slide images (Database System Concepts, 7th edition; Si
 - Web Lab Section 02 Final Question - Make Up.pdf; CSE3120 Web Programming Lab, Section 02; original instructor not identified. (275df27ae05a): [Independent guide](Web-Programming/Study-Notes/Date-Input-and-Deterministic-Hashing.md).
 
 Original assessment rights unverified. Textbook credit: Walker, Halliday, Resnick, Fundamentals of Physics Extended, 10th edition, Wiley (2014), ISBN 978-1-118-23072-5; original not republished.
+
+## Batch 11
+
+No new original or independent source representation published. Prior third-party credits and source links remain intact. Audio rights remain unverified. [Second-stage retention review](BATCH-11-PRIVATE-RETENTION-REVIEW.md).
