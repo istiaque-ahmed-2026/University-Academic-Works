@@ -215,3 +215,29 @@ Original assessment rights unverified. Textbook credit: Walker, Halliday, Resnic
 ## Batch 11
 
 No new original or independent source representation published. Prior third-party credits and source links remain intact. Audio rights remain unverified. [Second-stage retention review](BATCH-11-PRIVATE-RETENTION-REVIEW.md).
+
+## Batch 14
+
+- New Microsoft PowerPoint Presentation.pptx (1dfa7ca13f80): HUM2112 group presentation submitted to Mst Sumi Khatun; team authorship acknowledged, individual student details omitted. [Independent overview](HUM-2112-Introduction-to-Photography/Group-Project/Fox-Talbot-Presentation-Overview.md).
+- New Microsoft Word Document (2).docx (e516cdeaee5b): Archived practice notes; author unverified. [Independent overview](CSE-2301-Database-Management-System/Study-Notes/Relational-Algebra-Editable-Practice-Overview.md).
+- New Microsoft Word Document (3).docx (a4604fe0ba79): Archived lecture study notes; instructor and course code not verified. [Independent overview](Operating-Systems/Study-Notes/Lectures-01-to-06-Foundation-Overview.md).
+- New Microsoft Word Document (6).docx (249df94237b3): HUM2112 section 04 final project, submitted to Mst Sumi Khatun; student and subjects not identified. [Independent overview](HUM-2112-Introduction-to-Photography/Final-Project/Portrait-Documentation-Method-Overview.md).
+- New Microsoft Word Document (9).pdf (a5d87a549a00): Archived one-page study note; author unverified. [Independent overview](Operating-Systems/Study-Notes/Multilevel-Queue-Scheduling-Concept-Overview.md).
+- New Microsoft Word Document.docx (55177970754e): Archived programming note; author unverified. [Independent overview](Operating-Systems-Lab/Study-Notes/Round-Robin-C-and-CPP-Comparison.md).
+- New Microsoft Word dwDocument (2).docx (36058e3fd475): Archived lab orientation note; author unverified. [Independent overview](Operating-Systems-Lab/Study-Notes/Linux-Terminal-Orientation.md).
+- New Microsoft Word fDocument (8).docx (f66b20d8a67b): Archived SQL practice note; author unverified. [Independent overview](CSE-2302-Database-Management-System-Lab/Study-Notes/Flight-Booking-SQL-Patterns.md).
+- New Microsoft Wordzde Document (3).docx (d13fc1c82ed2): Archived project idea document; authorship unverified. [Independent overview](CSE-2301-Database-Management-System/Group-Project/Ticket-and-Waste-Project-Requirements.md).
+- New Microsoftf Word Document (5).docx (e360a424214f): Archived lab explanations; author unverified. [Independent overview](Operating-Systems-Lab/Study-Notes/Task-01-Platform-API-Explanation-DOCX.md).
+- os Directory System.pdf (bf068fb670b8): Archived three-page study note; author unverified. [Independent overview](Operating-Systems/Study-Notes/Directory-System-Tradeoffs.md).
+- os final.....pdf (783f6233f296): Archived seven-page revision PDF; author unverified. [Independent overview](Operating-Systems/Study-Notes/IPC-Critical-Region-Final-Revision.md).
+- OS project/PDF C (identifier-bearing filename omitted) (3b0cc025387e): CSE2306 section 2 open-ended group lab project, submitted to Atanu Shuvam Roy. Team authorship and separate contribution roles acknowledged without publishing student identifiers. [Independent overview](Operating-Systems-Lab/Group-Project/Online-Ticket-Booking-Full-Report-Overview.md).
+- OS project/lab problems.pdf (444eb7801cdf): Archived group reflection; individual contributors and identifiers omitted. [Independent overview](Operating-Systems-Lab/Study-Notes/Linux-Lab-Troubleshooting-Reflection.md).
+- OS project/New Microsoft Word Document (5).docx (a7d47d0bc820): Archived project requirements draft; authorship unverified. [Independent overview](Operating-Systems-Lab/Group-Project/CLI-Ticket-Booking-Requirements-Review.md).
+- OS.docx (ecdc1ec25e3d): Archived editable study document; author unverified. [Independent overview](Operating-Systems/Study-Notes/IPC-Editable-Table-Review.md).
+- SQL NOTE 19-10-25.docx (5c0b151d7d3c): Archived notes organized by five lab days; source prompt acknowledges AI rewriting; authorship unverified. [Independent overview](CSE-2302-Database-Management-System-Lab/Study-Notes/SQL-Lab-Workflow-Editable-Overview.md).
+- SQL NOTE 19-10-25.pdf (bd5de930282b): Archived 37-page study compilation; author unverified. [Independent overview](CSE-2302-Database-Management-System-Lab/Study-Notes/SQL-Lab-Workflow-PDF-Overview.md).
+- theory.pdf (1ee4b0e718a1): Archived 13-page theory notes; author unverified. [Independent overview](CSE-2301-Database-Management-System/Study-Notes/Database-Theory-13-Page-Revision.md).
+- Transection.docx (4ea648c9c952): Archived transaction notes; author unverified. [Independent overview](CSE-2301-Database-Management-System/Study-Notes/ACID-Bank-Transfer-Concept-Review.md).
+- web development.docx (08da7c0cc431): CSE3120 Web Programming Lab section 2, submitted to Nasir Uddin Ahmed; student identity omitted. [Independent overview](Web-Programming/Group-Project/Ticket-Booking-Web-Lab-Report-Overview.md).
+
+Original permission unverified; seven exclusions in [review](BATCH-14-DOCUMENT-REVIEW.md). No originals or identifying student details published.

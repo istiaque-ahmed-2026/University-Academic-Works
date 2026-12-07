@@ -1,6 +1,6 @@
 # Semester 07 / সপ্তম সেমিস্টার
 
-Curated public academic study archive. Batch 01 covers a verified recoverable portion of the supplied incomplete ZIP. Current count (Batch 13): 269 unique top-level sources from the complete outer ZIP, 158 public independent representations, 21 non-public private backups, 49 previously excluded/withheld without backup, 41 newly recovered pending review. Both original CSVs remain link-only but are represented by quality audits. 35 duplicate entries excluded from unique denominator. Full outer ZIP count is now verified in Batch 13 (319 regular entries, 269 unique contents); nested archive contents are separate.
+Curated public academic study archive. Batch 01 covers a verified recoverable portion of the supplied incomplete ZIP. Current count (Batch 14): 269 unique top-level sources, 179 public independent representations, 21 non-public private backups, 56 excluded/withheld without backup, 13 newly recovered pending review. Both original CSVs remain link-only but are represented by quality audits. 50 duplicate entries excluded from the complete outer ZIP denominator. Full outer ZIP count is now verified in Batch 13 (319 regular entries, 269 unique contents); nested archive contents are separate.
 
 ## Course sections
 
@@ -216,3 +216,29 @@ Three independent study guides from old assessment topics; [two-stage plan](BATC
 ## Batch 13 — complete ZIP verified and additional private backup
 
 [Complete archive recovery, 41-source inventory and backup report](BATCH-13-COMPLETE-ARCHIVE-AND-PRIVATE-BACKUP.md). Complete outer ZIP now opens and passes full CRC test. 319 regular files, 269 unique SHA-256 contents, 50 repeats. Historical 228-source cohort: 158 public, 21 non-public privately backed up, 49 excluded/withheld and not transferred. Seven new exact originals backed up privately, size and hash verified by Drive readback. 41 newly recovered unique sources are pending screening. Expanded current total: 158 public representations (58.74% of 269), 21 private backup sources, 49 previously dispositioned without backup, 41 new pending. Public count unchanged; no private location exposed. Earlier truncation statements describe historical batches. New nested archive contents remain outside denominator.
+
+## Batch 14 — newly recovered document review
+
+[28-document review and source mapping](BATCH-14-DOCUMENT-REVIEW.md). Exact complete ZIP recovered and CRC checked; 319 regular entries, 269 unique SHA-256 contents, 50 repeats. 21 independent new notes (13 DOCX, 7 PDF, 1 PPTX); seven exclusions (six PDF and one DOCX). Group report variants combined under one technical overview; personal timetable withheld. Public 179/269 (66.54%); non-public privately backed up 21; excluded/withheld without backup 56; pending 13. Public or private coverage 200/269 (74.35%). No originals published, no new private backup. Embedded images not fully inspected; no code executed. Next: nine PHP, one CSS, two nested archives and one installer.
+
+- [Fox Talbot: negative-to-positive photography](HUM-2112-Introduction-to-Photography/Group-Project/Fox-Talbot-Presentation-Overview.md)
+- [Relational algebra: editable practice collection](CSE-2301-Database-Management-System/Study-Notes/Relational-Algebra-Editable-Practice-Overview.md)
+- [Operating systems foundations: lectures 1–6](Operating-Systems/Study-Notes/Lectures-01-to-06-Foundation-Overview.md)
+- [Final photography project: portrait documentation method](HUM-2112-Introduction-to-Photography/Final-Project/Portrait-Documentation-Method-Overview.md)
+- [Multilevel queue scheduling: priority example](Operating-Systems/Study-Notes/Multilevel-Queue-Scheduling-Concept-Overview.md)
+- [Round Robin: C and C++ implementation comparison](Operating-Systems-Lab/Study-Notes/Round-Robin-C-and-CPP-Comparison.md)
+- [Linux terminal orientation](Operating-Systems-Lab/Study-Notes/Linux-Terminal-Orientation.md)
+- [Flight booking SQL: query patterns](CSE-2302-Database-Management-System-Lab/Study-Notes/Flight-Booking-SQL-Patterns.md)
+- [Ticket and waste management: early requirements](CSE-2301-Database-Management-System/Group-Project/Ticket-and-Waste-Project-Requirements.md)
+- [Task 1: platform API explanation notes](Operating-Systems-Lab/Study-Notes/Task-01-Platform-API-Explanation-DOCX.md)
+- [Directory-system tradeoffs](Operating-Systems/Study-Notes/Directory-System-Tradeoffs.md)
+- [IPC and critical-region revision](Operating-Systems/Study-Notes/IPC-Critical-Region-Final-Revision.md)
+- [Online Ticket Booking System: full report overview](Operating-Systems-Lab/Group-Project/Online-Ticket-Booking-Full-Report-Overview.md)
+- [Linux lab troubleshooting reflection](Operating-Systems-Lab/Study-Notes/Linux-Lab-Troubleshooting-Reflection.md)
+- [CLI ticket booking: requirements review](Operating-Systems-Lab/Group-Project/CLI-Ticket-Booking-Requirements-Review.md)
+- [IPC: editable table and synchronization overview](Operating-Systems/Study-Notes/IPC-Editable-Table-Review.md)
+- [SQL lab workflow: editable reference](CSE-2302-Database-Management-System-Lab/Study-Notes/SQL-Lab-Workflow-Editable-Overview.md)
+- [SQL lab workflow: PDF reference and set membership](CSE-2302-Database-Management-System-Lab/Study-Notes/SQL-Lab-Workflow-PDF-Overview.md)
+- [Database theory: revision map](CSE-2301-Database-Management-System/Study-Notes/Database-Theory-13-Page-Revision.md)
+- [ACID properties: transfer concept review](CSE-2301-Database-Management-System/Study-Notes/ACID-Bank-Transfer-Concept-Review.md)
+- [Ticket Booking System: Web Programming Lab report](Web-Programming/Group-Project/Ticket-Booking-Web-Lab-Report-Overview.md)

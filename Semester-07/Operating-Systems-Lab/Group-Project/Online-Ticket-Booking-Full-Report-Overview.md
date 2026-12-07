@@ -1,0 +1,7 @@
+# Online Ticket Booking System: full report overview
+
+Source: OS project/PDF C (identifier-bearing filename omitted) (SHA-256 prefix: 3b0cc025387e). Attribution: CSE2306 section 2 open-ended group lab project, submitted to Atanu Shuvam Roy. Team authorship and separate contribution roles acknowledged without publishing student identifiers.
+
+Independent study or project overview grounded in the extracted document text. Original redistribution rights not independently verified; original documents, diagrams, records, credentials and identifying details are not republished. Embedded images not fully reviewed. No source programs or reported results executed or independently validated.
+
+The 18-page report describes a C++ CLI with booking, seat management, administrative operations, payment simulation and file logs. It frames FCFS, Round Robin and priority scheduling, semaphore coordination and buffered/unbuffered I/O as OS concepts to compare, and proposes throughput, response, fairness and latency measures. It describes modular source/header organization and Makefile integration, and credits course instruction, a transport booking website and AI coding assistance. Other report variants assign individual roles in booking, seat/workflow design and data/architecture; no individual claims or identities published. The report's performance and synchronization claims were not independently tested. This is a full-report review distinct from the earlier slide overview.
