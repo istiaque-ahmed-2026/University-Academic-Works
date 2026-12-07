@@ -343,3 +343,11 @@ Publication coverage: 142/228 = 62.28%; review coverage: 169/228 = 74.12%. All r
 Publication coverage: 149/228 = 65.35%; disposition coverage: 227/228 = 99.56%. 79 not uploaded in total. One pending WAV requires content, voice and rights evidence; incomplete ZIP tail unknown. New nested-design contents not included in denominator. No PDF/DOCX remain in recovered set.
 
 বাংলা: নতুন সাতটি স্বাধীন নোট, ৪৯টি বাদ, দুটির শুধু উৎস লিংক, একটি অডিওর পূর্ণ যাচাই বাকি। মোট ১৪৯টি প্রকাশিত, ৭৬টি বাদ, দুটি শুধু লিংক, একটি বাকি।
+
+## Batch 08 — final disposition of recoverable sources
+
+[Final review and reconciled eight-batch ledger](BATCH-08-FINAL-REVIEW.md). Original ZIP reopened and 263 complete entries passed size/CRC checks; 228 unique hashes, 35 duplicate entries, truncation inside the XAMPP installer. Audio SHA-256 matched the prior prefix and WAV format/duration verified. No reliable content transcription, speaker consent or redistribution evidence; audio withheld, not represented. No new source version uploaded.
+
+**Final recovered-set accounting: 149/228 represented (65.35%), 76 excluded, 2 link-only, 1 rights/content-withheld, 0 unassigned; 228/228 dispositions (100%).** Not uploaded: 79. Exact original uploads: 0. Full ZIP tail unknown; audio content review remains incomplete. Historical batch totals above are unchanged. Support reports are not counted as source representations.
+
+বাংলা: ১৪৯টি প্রকাশযোগ্য সংস্করণ, ৭৬টি বাদ, দুটি শুধু লিংক, একটি অডিও স্থগিত। সিদ্ধান্ত বাকি শূন্য; অডিওর পূর্ণ বিষয়বস্তু ও অধিকার যাচাই অসম্পূর্ণ।

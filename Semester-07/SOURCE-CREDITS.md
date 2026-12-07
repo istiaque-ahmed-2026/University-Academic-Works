@@ -188,3 +188,7 @@ Five redundant source variants excluded; see ledger for comparisons. No original
 - global air pollution dataset.csv (e1fc6e682edb): 23,463 data rows, 12 fields: country/city plus overall, CO, ozone, NO2 and PM2.5 AQI values/categories. Candidate publisher [Hasib Al Muzdadid on Kaggle](https://www.kaggle.com/datasets/hasibalmuzdadid/global-air-pollution-dataset). Direct page yielded no readable license text; [secondary project](https://github.com/Kumarimegha64/Global-Air-Pollution) reports matching dimensions. No exact archived byte or license match; no rows published.
 
 [Detailed image, nested archive and license dispositions](BATCH-07-REVIEW.md). No original images, archives, CSV rows, administrative records or audio published. Current 149 represented, 76 excluded, 2 link-only, 1 pending.
+
+## Batch 08 / অষ্টম ব্যাচ
+
+Semaphore-enhanced-v2.wav (30244222e925): author, speaker consent, music and redistribution rights not established; audio integrity and metadata rechecked, spoken content not reliably reviewed. Withheld, no original audio or transcript published. [Final disposition](BATCH-08-FINAL-REVIEW.md). Final 149 represented, 76 excluded, 2 link-only, 1 withheld, 0 unassigned.

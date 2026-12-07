@@ -1,6 +1,6 @@
 # Semester 07 / সপ্তম সেমিস্টার
 
-Curated public academic study archive. Batch 01 covers a verified recoverable portion of the supplied incomplete ZIP. Current count (Batch 07): 228 unique recovered items, 149 public study summaries/reviews, 76 excluded, 2 link-only, 1 awaiting review. 35 duplicate entries excluded from unique denominator. Full archive count is unknown.
+Curated public academic study archive. Batch 01 covers a verified recoverable portion of the supplied incomplete ZIP. Current count (Batch 08 final recovered-set disposition): 228 unique recovered items, 149 public study summaries/reviews, 76 excluded, 2 link-only, 1 withheld for unverified audio content/rights, 0 unassigned. 35 duplicate entries excluded from unique denominator. Full archive count is unknown.
 
 ## Course sections
 
@@ -185,3 +185,7 @@ Seven image-based independent notes, 49 exclusions, two source-link-only CSVs an
 - [Student CRUD: flow overview](Web-Programming/Source-Review/Student-CRUD-Flow-Overview.md)
 - [Race condition: shared-value trace](Operating-Systems/Study-Notes/Race-Condition-Trace-Overview.md)
 - [Mutual exclusion: handwritten solution overview](Operating-Systems/Study-Notes/Mutual-Exclusion-Handwritten-Photo-Overview.md)
+
+## Batch 08 — final recovered-set disposition
+
+[Final review](BATCH-08-FINAL-REVIEW.md) | [Upload ledger](UPLOAD-PROGRESS.md) | [Source credits](SOURCE-CREDITS.md). 149/228 represented (65.35%); 228/228 dispositions assigned (100%). No exact original uploads. 76 excluded, 2 link-only, 1 audio withheld. Full archive count remains unknown; original audio content and rights not verified. All prior batch counts are historical checkpoints.
