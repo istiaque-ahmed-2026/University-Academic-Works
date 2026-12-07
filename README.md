@@ -65,7 +65,7 @@ Batch 8 completed following the owner's confirmation of instructor and group per
 
 ## Semester 07
 
-[Semester 07 overview](Semester-07/README.md) | [Upload ledger](Semester-07/UPLOAD-PROGRESS.md). Batch 16: 189 of 269 unique top-level sources represented (70.26%), 22 non-public privately backed up, 58 excluded/withheld without backup, zero initial screening pending. Both raw CSVs remain link-only and have independent audits. Complete outer ZIP verified in Batch 13; nested archive contents remain separate.
+[Semester 07 overview](Semester-07/README.md) | [Upload ledger](Semester-07/UPLOAD-PROGRESS.md). Batch 17 final: 189 of 269 unique top-level sources represented (70.26%), 22 non-public privately backed up, 58 excluded/withheld without backup, zero initial screening pending. Both raw CSVs remain link-only and have independent audits. Complete outer ZIP verified in Batch 13; nested archive contents remain separate.
 
 [Semester 07 Batch 08 final review](Semester-07/BATCH-08-FINAL-REVIEW.md): 228/228 top-level publication dispositions assigned; the WAV is withheld because content and rights are unverified. Complete ZIP tail still unavailable. No new source versions published in Batch 08.
 
@@ -86,3 +86,5 @@ Batch 8 completed following the owner's confirmation of instructor and group per
 [Semester 07 Batch 15 nested project review](Semester-07/BATCH-15-NESTED-PROJECT-REVIEW.md): ten independent reviews, three exclusions, all top-level dispositions assigned; combined public or private coverage 210/269. Nested items counted separately.
 
 [Semester 07 Batch 16 private retention review](Semester-07/BATCH-16-PRIVATE-BACKUP-REVIEW.md): one additional outer and 13 nested originals privately backed up; outer public count unchanged; nested inventory separate.
+
+[Semester 07 Batch 17 final reconciliation](Semester-07/BATCH-17-FINAL-RECONCILIATION.md): complete archive and three private backup ZIPs verified; no new source upload; curated workflow closed. Nested retention counted separately.
