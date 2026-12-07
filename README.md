@@ -65,7 +65,7 @@ Batch 8 completed following the owner's confirmation of instructor and group per
 
 ## Semester 07
 
-[Semester 07 overview](Semester-07/README.md) | [Upload ledger](Semester-07/UPLOAD-PROGRESS.md). Batch 12: 158 of 228 recoverable unique items represented (69.30%), 69 excluded, 1 audio withheld, 0 unassigned. Both raw CSVs remain link-only and have independent audits. Supplied ZIP is incomplete; full archive count remains unknown.
+[Semester 07 overview](Semester-07/README.md) | [Upload ledger](Semester-07/UPLOAD-PROGRESS.md). Batch 13: 158 of 269 unique top-level sources represented (58.74%), 21 non-public privately backed up, 49 prior exclusions/withheld without backup, 41 new sources pending review. Both raw CSVs remain link-only and have independent audits. Complete outer ZIP verified in Batch 13; nested archive contents remain separate.
 
 [Semester 07 Batch 08 final review](Semester-07/BATCH-08-FINAL-REVIEW.md): 228/228 top-level publication dispositions assigned; the WAV is withheld because content and rights are unverified. Complete ZIP tail still unavailable. No new source versions published in Batch 08.
 
@@ -76,3 +76,7 @@ Batch 8 completed following the owner's confirmation of instructor and group per
 [Semester 07 Batch 11 second-stage review](Semester-07/BATCH-11-PRIVATE-RETENTION-REVIEW.md): 70 source hashes reconciled; no new source representation; private backup destination verified, no original transfer. ZIP tail remains missing.
 
 [Semester 07 Batch 12 backup review](Semester-07/BATCH-12-PRIVATE-BACKUP.md): 14 non-public source items privately backed up; 56 not transferred; public source count unchanged. No private Drive link published.
+
+## Batch 13 — complete ZIP verified and additional private backup
+
+[Complete archive recovery, 41-source inventory and backup report](Semester-07/BATCH-13-COMPLETE-ARCHIVE-AND-PRIVATE-BACKUP.md). Complete outer ZIP now opens and passes full CRC test. 319 regular files, 269 unique SHA-256 contents, 50 repeats. Historical 228-source cohort: 158 public, 21 non-public privately backed up, 49 excluded/withheld and not transferred. Seven new exact originals backed up privately, size and hash verified by Drive readback. 41 newly recovered unique sources are pending screening. Expanded current total: 158 public representations (58.74% of 269), 21 private backup sources, 49 previously dispositioned without backup, 41 new pending. Public count unchanged; no private location exposed. Earlier truncation statements describe historical batches. New nested archive contents remain outside denominator.

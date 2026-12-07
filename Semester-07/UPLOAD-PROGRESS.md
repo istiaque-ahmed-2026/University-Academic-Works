@@ -376,3 +376,7 @@ Publication coverage: 149/228 = 65.35%; disposition coverage: 227/228 = 99.56%. 
 ## Batch 12 — verified private backup
 
 [Private backup transfer report](BATCH-12-PRIVATE-BACKUP.md). Recovered counts reconfirmed (263 complete entries; 228 unique hashes; 35 repeats). 14 of the 70 unrepresented sources backed up in a verified owner-only Drive destination: four exact original images, ten metadata-stripped task title cards. ZIP size and SHA-256 matched Drive readback. Remaining 56 not transferred. No new academic source version published; public coverage remains 158/228 (69.30%); 69 excluded, one withheld audio. Backup counts are separate. Missing ZIP tail unresolved.
+
+## Batch 13 — complete ZIP verified and additional private backup
+
+[Complete archive recovery, 41-source inventory and backup report](BATCH-13-COMPLETE-ARCHIVE-AND-PRIVATE-BACKUP.md). Complete outer ZIP now opens and passes full CRC test. 319 regular files, 269 unique SHA-256 contents, 50 repeats. Historical 228-source cohort: 158 public, 21 non-public privately backed up, 49 excluded/withheld and not transferred. Seven new exact originals backed up privately, size and hash verified by Drive readback. 41 newly recovered unique sources are pending screening. Expanded current total: 158 public representations (58.74% of 269), 21 private backup sources, 49 previously dispositioned without backup, 41 new pending. Public count unchanged; no private location exposed. Earlier truncation statements describe historical batches. New nested archive contents remain outside denominator.
