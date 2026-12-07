@@ -120,3 +120,57 @@ The available incomplete ZIP in this session is 280,264,704 bytes. Recovered 263
 Publication coverage: 39/228 = 17.11%; review coverage: 55/228 = 24.12%. All 19 distinct recovered C files have now been reviewed (18 represented, one near duplicate excluded). The four TXT files have been reviewed (two represented and two generated output files excluded). All 16 new public versions are independent static review notes; the original rights remain unverified and original programs were not executed. The CRUD schema note omits default login values and records. Course placement: OS lab CSE2306, web programming course code remains unverified. Next batch: inspect remaining lecture slides and study documents first, then PHP/SQL projects and nested archives. 
 
 বাংলা: নতুন ১৬টি প্রকাশযোগ্য সারাংশ, তিনটি বাদ। মোট ৩৯টি প্রকাশিত, ১৬টি বাদ, ১৭৩টি বাকি। ZIP-এর অসম্পূর্ণ অংশ ও nested archive-এর ভেতরের ফাইল এই হিসাবে নেই।
+
+## Batch 04 — lecture slides and academic documents
+
+Re-inspected the available ZIP: 309,084,160 bytes; local header recovery gives 263 complete entries, verified by size and CRC, 228 distinct SHA-256 hashes and 35 repeats. The archive still truncates inside the XAMPP installer and lacks the complete central directory. Counts apply only to recovered files. Reviewed 25 distinct source items: 21 independent summaries (8 PPTX, 6 DOCX, 7 PDF), and four exclusions (one PPTX, three PDF). This count corrects for the alternate group deck; no original document is republished.
+
+| Source | SHA-256 prefix | Public version |
+| --- | --- | --- |
+| CSE2301_CHAPTER1_v1.pptx | 562bd3787a81 | [Chapter 1: database systems](CSE-2301-Database-Management-System/Teacher-Provided-Materials/Chapter-01-DBMS-Overview.md) |
+| CSE2301_CHAPTER2_p1.pptx | 1f0bcd47abb5 | [Chapter 2 part 1: relational model](CSE-2301-Database-Management-System/Teacher-Provided-Materials/Chapter-02-Part-01-Relational-Model.md) |
+| CSE2301_Chapter 2_Part 2.pptx | d4a7cd0ae4f7 | [Chapter 2 part 2: relational algebra](CSE-2301-Database-Management-System/Teacher-Provided-Materials/Chapter-02-Part-02-Relational-Algebra.md) |
+| CSE2301_Chapter 2_Part 3.pptx | 9528841e4a0d | [Chapter 2 part 3: set operations and equivalent queries](CSE-2301-Database-Management-System/Teacher-Provided-Materials/Chapter-02-Part-03-Set-Operations.md) |
+| CSE2301_ER Diagram.pptx | e4a86f8cbfa0 | [Entity-relationship modeling](CSE-2301-Database-Management-System/Teacher-Provided-Materials/ER-Model-Study-Note.md) |
+| ch17.pptx | b20b7de9a0d8 | [Chapter 17: transaction control](CSE-2301-Database-Management-System/Reference-Materials/Chapter-17-Transaction-Control.md) |
+| Online Ticket Booking presentation (identifier-bearing filename omitted) | d1112d79df18 | [Online Ticket Booking System: group presentation](Operating-Systems-Lab/Group-Project/Online-Ticket-Booking-Presentation-Overview.md) |
+| Martin Parr.photography (1).pptx | f4cf528cc03b | [Documentary photography presentation: Martin Parr](Course-Unverified/Photography/Group-Project/Martin-Parr-Presentation-Overview.md) |
+| 565yu56h4.docx | 2096a5218bd4 | [Transaction states and schedule reasoning](CSE-2301-Database-Management-System/Study-Notes/Transaction-State-and-Schedules-DOCX.md) |
+| Group No.02_ProjectReport.docx | 0bb3a55fc15e | [Smart Waste Collection and Recycling Tracking: editable group report](CSE-2301-Database-Management-System/Group-Project/Smart-Waste-Tracking-Editable-Report-Overview.md) |
+| DBMS LAB1 DOCX (identifier-bearing filename omitted; internal title Lab Report 02) | 924d10029356 | [Banking database lab: editable report](CSE-2302-Database-Management-System-Lab/Lab-Reports/Lab-02-Editable-Report-Overview.md) |
+| Lab_manual_Lab 5 Activity List (1).docx | 4ba114723575 | [Lab 5 activity guide: banking database](CSE-2302-Database-Management-System-Lab/Teacher-Provided-Materials/Lab-05-Banking-Activity-Guide.md) |
+| Lab_manual_Lab 5 Activity List.docx | 5fc3b34eeda3 | [Lab 5 worked study material](CSE-2302-Database-Management-System-Lab/Study-Notes/Lab-05-Banking-Worked-Study-Overview.md) |
+| ULAB_Street Photography .docx | 0238dfe2c4cd | [Street photography: observation and ethics](Course-Unverified/Photography/Teacher-Provided-Materials/Street-Photography-Study-Note.md) |
+| DBMS Practice + Quiz.pdf | 29a1eae35ccd | [Relational algebra practice and quiz study overview](CSE-2301-Database-Management-System/Study-Notes/Relational-Algebra-Practice-and-Quiz-Overview.md) |
+| DBMS Theory  Relational Algebra.pdf | aceb4cc36819 | [Relational algebra: PDF notes overview](CSE-2301-Database-Management-System/Study-Notes/Relational-Algebra-PDF-Overview.md) |
+| DMBS THEORY Practice.pdf | ea3f6121f9a9 | [Relational algebra: practice-only overview](CSE-2301-Database-Management-System/Study-Notes/Relational-Algebra-Practice-Overview.md) |
+| DMms theory 2.pdf | cacc3c040a0b | [Relational model and keys: PDF overview](CSE-2301-Database-Management-System/Study-Notes/Relational-Model-and-Keys-PDF-Overview.md) |
+| Current & Resistance.pdf | 3565b28bd20c | [Electric current, resistance and power](Course-Unverified/Physics/Study-Notes/Current-Resistance-and-Power.md) |
+| New Microsoft Word Document (5).pdf | 4138eba71974 | [OS Lab task 1: source explanations](Operating-Systems-Lab/Study-Notes/Lab-01-Source-Explanation-PDF-Overview.md) |
+| Specches.pdf | 93af40e2b7d7 | [Martin Parr presentation: speaker outline](Course-Unverified/Photography/Group-Project/Martin-Parr-Speech-Overview.md) |
+
+### Excluded in this batch
+
+| Source | SHA-256 prefix | Reason |
+| --- | --- | --- |
+| Online Ticket Booking presentation alternate (identifier-bearing filename omitted) | ea8002043e7f | 21-slide alternate; normalized extracted text matches d1112d79df18. Package differences are in three slide XML files and view settings; not byte-identical. No new substantive text. |
+| Assignment 2.pdf | 6280436d4c79 | PHY1301/0533-014-1301 Physics II instructor assignment sheet, Fall 2025; no student solution. Not republished; source rights not established. |
+| Web Lab Section 02 Final Question - Make Up.pdf | 275df27ae05a | CSE3120 Web Programming Lab final make-up question paper, no student solution. Assessment material not republished. |
+| Web Lab Section 02 Final Question.pdf | 0821eeb10b2d | CSE3120 Web Programming Lab final question paper, no student solution. Assessment material not republished. |
+
+| Status | Count |
+| --- | ---: |
+| Unique recovered sources | 228 |
+| Previously represented | 39 |
+| New public summaries | 21 |
+| Total represented | 60 |
+| Exact original uploads | 0 |
+| Previously excluded | 16 |
+| Newly excluded | 4 |
+| Total excluded | 20 |
+| Remaining awaiting review | 148 |
+| Reviewed | 80 |
+
+Publication coverage: 60/228 = 26.32%; review coverage: 80/228 = 35.09%. Selected lecture material includes five CSE2301 decks and one publisher transaction deck. Rights of lecturers, publishers, group members and photographers have not been independently established; public versions are newly written overviews, not copies. Original assessment questions and group identities/records omitted. Inspection relied on extracted text; image-only PDFs including File System, Memory Management and OS Note Parts 1 and 2 remain pending, as do other documents, projects, data and nested archives. CSE3120 is confirmed as Web Programming Lab by the exam headers; PHY1301/0533-014-1301 is Physics II per the assignment header, but the Current & Resistance file itself has no confirmed course code. No source execution or full visual/embedded-content review performed. 
+
+বাংলা: ২৫টি নতুন উৎসের মধ্যে ২১টির স্বাধীন সারাংশ প্রকাশ, চারটি বাদ। মোট ৬০টি প্রকাশিত, ২০টি বাদ, ১৪৮টি বাকি। অসম্পূর্ণ ZIP ও nested archive-এর ভেতরের ফাইল গণনায় নেই।

@@ -1,6 +1,6 @@
 # Semester 07 / সপ্তম সেমিস্টার
 
-Curated public academic study archive. Batch 01 covers a verified recoverable portion of the supplied incomplete ZIP. Current count (Batch 03): 228 unique recovered items, 39 public study summaries, 16 excluded, 173 awaiting review. 35 duplicate entries excluded from unique denominator. Full archive count is unknown.
+Curated public academic study archive. Batch 01 covers a verified recoverable portion of the supplied incomplete ZIP. Current count (Batch 04): 228 unique recovered items, 60 public study summaries, 20 excluded, 148 awaiting review. 35 duplicate entries excluded from unique denominator. Full archive count is unknown.
 
 ## Course sections
 
@@ -55,3 +55,29 @@ Remaining materials provisionally include Operating Systems theory, DBMS and web
 - [Three-level multilevel queue implementation](Operating-Systems-Lab/Source-Review/Task-04/Three-Level-MLQ-Source-Review.md)
 - [Combined scheduling and fork practice](Operating-Systems-Lab/Source-Review/Combined-Scheduling-Practice.md)
 - [CRUD lab database schema](Web-Programming/Database-Review/CRUD-Database-Schema.md)
+
+## Batch 04
+
+21 additional independent notes: eight PPTX, six DOCX and seven PDF sources. Four additional exclusions (one near-duplicate presentation and three original assessment sheets). Lecturer, textbook and group attribution is included, and original documents remain unpublished. [Current ledger](UPLOAD-PROGRESS.md) | [Source credits](SOURCE-CREDITS.md).
+
+- [Chapter 1: database systems](CSE-2301-Database-Management-System/Teacher-Provided-Materials/Chapter-01-DBMS-Overview.md)
+- [Chapter 2 part 1: relational model](CSE-2301-Database-Management-System/Teacher-Provided-Materials/Chapter-02-Part-01-Relational-Model.md)
+- [Chapter 2 part 2: relational algebra](CSE-2301-Database-Management-System/Teacher-Provided-Materials/Chapter-02-Part-02-Relational-Algebra.md)
+- [Chapter 2 part 3: set operations and equivalent queries](CSE-2301-Database-Management-System/Teacher-Provided-Materials/Chapter-02-Part-03-Set-Operations.md)
+- [Entity-relationship modeling](CSE-2301-Database-Management-System/Teacher-Provided-Materials/ER-Model-Study-Note.md)
+- [Chapter 17: transaction control](CSE-2301-Database-Management-System/Reference-Materials/Chapter-17-Transaction-Control.md)
+- [Online Ticket Booking System: group presentation](Operating-Systems-Lab/Group-Project/Online-Ticket-Booking-Presentation-Overview.md)
+- [Documentary photography presentation: Martin Parr](Course-Unverified/Photography/Group-Project/Martin-Parr-Presentation-Overview.md)
+- [Transaction states and schedule reasoning](CSE-2301-Database-Management-System/Study-Notes/Transaction-State-and-Schedules-DOCX.md)
+- [Smart Waste Collection and Recycling Tracking: editable group report](CSE-2301-Database-Management-System/Group-Project/Smart-Waste-Tracking-Editable-Report-Overview.md)
+- [Banking database lab: editable report](CSE-2302-Database-Management-System-Lab/Lab-Reports/Lab-02-Editable-Report-Overview.md)
+- [Lab 5 activity guide: banking database](CSE-2302-Database-Management-System-Lab/Teacher-Provided-Materials/Lab-05-Banking-Activity-Guide.md)
+- [Lab 5 worked study material](CSE-2302-Database-Management-System-Lab/Study-Notes/Lab-05-Banking-Worked-Study-Overview.md)
+- [Street photography: observation and ethics](Course-Unverified/Photography/Teacher-Provided-Materials/Street-Photography-Study-Note.md)
+- [Relational algebra practice and quiz study overview](CSE-2301-Database-Management-System/Study-Notes/Relational-Algebra-Practice-and-Quiz-Overview.md)
+- [Relational algebra: PDF notes overview](CSE-2301-Database-Management-System/Study-Notes/Relational-Algebra-PDF-Overview.md)
+- [Relational algebra: practice-only overview](CSE-2301-Database-Management-System/Study-Notes/Relational-Algebra-Practice-Overview.md)
+- [Relational model and keys: PDF overview](CSE-2301-Database-Management-System/Study-Notes/Relational-Model-and-Keys-PDF-Overview.md)
+- [Electric current, resistance and power](Course-Unverified/Physics/Study-Notes/Current-Resistance-and-Power.md)
+- [OS Lab task 1: source explanations](Operating-Systems-Lab/Study-Notes/Lab-01-Source-Explanation-PDF-Overview.md)
+- [Martin Parr presentation: speaker outline](Course-Unverified/Photography/Group-Project/Martin-Parr-Speech-Overview.md)
