@@ -65,4 +65,4 @@ Batch 8 completed following the owner's confirmation of instructor and group per
 
 ## Semester 07
 
-[Semester 07 overview](Semester-07/README.md) | [Upload ledger](Semester-07/UPLOAD-PROGRESS.md). Batch 04: 60 of 228 recoverable unique items represented (26.32%), 20 excluded, 148 pending review. Supplied ZIP is incomplete; full archive count remains unknown.
+[Semester 07 overview](Semester-07/README.md) | [Upload ledger](Semester-07/UPLOAD-PROGRESS.md). Batch 05: 77 of 228 recoverable unique items represented (33.77%), 22 excluded, 129 pending review. Supplied ZIP is incomplete; full archive count remains unknown.

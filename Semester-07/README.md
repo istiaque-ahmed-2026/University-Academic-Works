@@ -1,6 +1,6 @@
 # Semester 07 / সপ্তম সেমিস্টার
 
-Curated public academic study archive. Batch 01 covers a verified recoverable portion of the supplied incomplete ZIP. Current count (Batch 04): 228 unique recovered items, 60 public study summaries, 20 excluded, 148 awaiting review. 35 duplicate entries excluded from unique denominator. Full archive count is unknown.
+Curated public academic study archive. Batch 01 covers a verified recoverable portion of the supplied incomplete ZIP. Current count (Batch 05): 228 unique recovered items, 77 public study summaries, 22 excluded, 129 awaiting review. 35 duplicate entries excluded from unique denominator. Full archive count is unknown.
 
 ## Course sections
 
@@ -81,3 +81,25 @@ Remaining materials provisionally include Operating Systems theory, DBMS and web
 - [Electric current, resistance and power](Course-Unverified/Physics/Study-Notes/Current-Resistance-and-Power.md)
 - [OS Lab task 1: source explanations](Operating-Systems-Lab/Study-Notes/Lab-01-Source-Explanation-PDF-Overview.md)
 - [Martin Parr presentation: speaker outline](Course-Unverified/Photography/Group-Project/Martin-Parr-Speech-Overview.md)
+
+## Batch 05
+
+17 additional independent notes: five scanned/worked OS PDFs, one sample PDF, three DOCX, six SQL schema notes, one HTML and one CSS review. Two redundant SQL variants excluded. Credits and source mapping: [ledger](UPLOAD-PROGRESS.md) and [source credits](SOURCE-CREDITS.md).
+
+- [File system directories and readers-writers](Operating-Systems/Study-Notes/File-System-and-Readers-Writers.md)
+- [IPC and semaphore notes, part 1](Operating-Systems/Study-Notes/IPC-and-Semaphores-Handwritten-Overview.md)
+- [Critical regions and mutual exclusion, part 2](Operating-Systems/Study-Notes/Critical-Regions-and-Mutual-Exclusion.md)
+- [Memory management and allocation](Operating-Systems/Study-Notes/Memory-Management-Handwritten-Overview.md)
+- [Second chance page replacement: worked-trace overview](Operating-Systems/Study-Notes/Second-Chance-Page-Replacement.md)
+- [Banking database lab: additional report reference](CSE-2302-Database-Management-System-Lab/Lab-Reports/Banking-Database-Additional-Reference.md)
+- [Sleep health EDA: sample report PDF](Course-Unverified/Statistics-and-Data-Analysis/Reference-Materials/Sleep-Health-EDA-PDF-Overview.md)
+- [Sleep health EDA: editable sample report](Course-Unverified/Statistics-and-Data-Analysis/Reference-Materials/Sleep-Health-EDA-Editable-Overview.md)
+- [Food waste patterns across countries: reference report](Course-Unverified/Statistics-and-Data-Analysis/Reference-Materials/Food-Waste-EDA-Report-Overview.md)
+- [Waste management database: six-table schema](CSE-2301-Database-Management-System/Group-Project/Waste-Management-Database-Schema-Review.md)
+- [Smart waste tracking: five-table schema](CSE-2301-Database-Management-System/Group-Project/Smart-Waste-Database-Schema-Review.md)
+- [Ticket booking: expanded database schema](CSE-2301-Database-Management-System/Group-Project/Ticket-Booking-Expanded-Schema-Review.md)
+- [Ticket booking: basic database schema](CSE-2301-Database-Management-System/Group-Project/Ticket-Booking-Basic-Schema-Review.md)
+- [Session lab: login schema review](Web-Programming/Database-Review/Session-Login-Schema.md)
+- [Section 02: user table schema](Web-Programming/Database-Review/Section-02-User-Table.md)
+- [Shop page: HTML structure](Web-Programming/Source-Review/Shop-HTML-Overview.md)
+- [Shop page: CSS layout](Web-Programming/Source-Review/Shop-CSS-Overview.md)

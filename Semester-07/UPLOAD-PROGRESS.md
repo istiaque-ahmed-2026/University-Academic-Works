@@ -174,3 +174,51 @@ Re-inspected the available ZIP: 309,084,160 bytes; local header recovery gives 2
 Publication coverage: 60/228 = 26.32%; review coverage: 80/228 = 35.09%. Selected lecture material includes five CSE2301 decks and one publisher transaction deck. Rights of lecturers, publishers, group members and photographers have not been independently established; public versions are newly written overviews, not copies. Original assessment questions and group identities/records omitted. Inspection relied on extracted text; image-only PDFs including File System, Memory Management and OS Note Parts 1 and 2 remain pending, as do other documents, projects, data and nested archives. CSE3120 is confirmed as Web Programming Lab by the exam headers; PHY1301/0533-014-1301 is Physics II per the assignment header, but the Current & Resistance file itself has no confirmed course code. No source execution or full visual/embedded-content review performed. 
 
 বাংলা: ২৫টি নতুন উৎসের মধ্যে ২১টির স্বাধীন সারাংশ প্রকাশ, চারটি বাদ। মোট ৬০টি প্রকাশিত, ২০টি বাদ, ১৪৮টি বাকি। অসম্পূর্ণ ZIP ও nested archive-এর ভেতরের ফাইল গণনায় নেই।
+
+## Batch 05 — scanned notes, reports and project schema review
+
+Re-inspected the available ZIP (288,243,712 bytes): 263 complete entries passed size and CRC checks; 228 distinct SHA-256 hashes and 35 repeated entries. It still ends inside the XAMPP installer. Full archive and nested archive totals remain unknown. Reviewed 19 previously uncounted sources: six PDFs, three DOCX, eight SQL, one HTML and one CSS. Published 17 independent notes (six PDFs, three DOCX, six SQL, one HTML, one CSS); excluded two redundant SQL schema variants. The four fully image-based handwritten PDF documents were rendered and visually inspected across all 29 pages; the single-page second-chance trace was also rendered. No OCR used. The sample report is represented by its two source formats, not two distinct studies.
+
+| Source | SHA-256 prefix | Public version |
+| --- | --- | --- |
+| File System.pdf | 1e3dce7c975b | [File system directories and readers-writers](Operating-Systems/Study-Notes/File-System-and-Readers-Writers.md) |
+| Os Note Part 1.pdf | 3ad8c25e8a5e | [IPC and semaphore notes, part 1](Operating-Systems/Study-Notes/IPC-and-Semaphores-Handwritten-Overview.md) |
+| Os Note Part 2.pdf | d90d0a02f740 | [Critical regions and mutual exclusion, part 2](Operating-Systems/Study-Notes/Critical-Regions-and-Mutual-Exclusion.md) |
+| Memory Management.pdf | 517a298df3b6 | [Memory management and allocation](Operating-Systems/Study-Notes/Memory-Management-Handwritten-Overview.md) |
+| Untitled 22.pdf | 29dac160358e | [Second chance page replacement: worked-trace overview](Operating-Systems/Study-Notes/Second-Chance-Page-Replacement.md) |
+| Untitled document.docx | 246941d720dc | [Banking database lab: additional report reference](CSE-2302-Database-Management-System-Lab/Lab-Reports/Banking-Database-Additional-Reference.md) |
+| Sample project.pdf | 26d06fca32e7 | [Sleep health EDA: sample report PDF](Course-Unverified/Statistics-and-Data-Analysis/Reference-Materials/Sleep-Health-EDA-PDF-Overview.md) |
+| Sample project.docx | 360e0fd1d8f3 | [Sleep health EDA: editable sample report](Course-Unverified/Statistics-and-Data-Analysis/Reference-Materials/Sleep-Health-EDA-Editable-Overview.md) |
+| Statistics DOCX (identifier-bearing filename omitted) | 58d3db1fcb32 | [Food waste patterns across countries: reference report](Course-Unverified/Statistics-and-Data-Analysis/Reference-Materials/Food-Waste-EDA-Report-Overview.md) |
+| waste_management.sql | 72c1eb3e9c79 | [Waste management database: six-table schema](CSE-2301-Database-Management-System/Group-Project/Waste-Management-Database-Schema-Review.md) |
+| smart_waste_tracking/smart_waste_tracking (1).sql | c599f85caebc | [Smart waste tracking: five-table schema](CSE-2301-Database-Management-System/Group-Project/Smart-Waste-Database-Schema-Review.md) |
+| New folder/ticket_booking_system.sql | 0a6917359e1d | [Ticket booking: expanded database schema](CSE-2301-Database-Management-System/Group-Project/Ticket-Booking-Expanded-Schema-Review.md) |
+| DBMS 2/ticket_booking_system.sql | 8fcd3379df8a | [Ticket booking: basic database schema](CSE-2301-Database-Management-System/Group-Project/Ticket-Booking-Basic-Schema-Review.md) |
+| Session/Session/sessiondb.sql | 3ad6cf21a419 | [Session lab: login schema review](Web-Programming/Database-Review/Session-Login-Schema.md) |
+| section2.sql | 9e3acb4294ed | [Section 02: user table schema](Web-Programming/Database-Review/Section-02-User-Table.md) |
+| shop.html (identifier-bearing parent path omitted) | 064788fd60ef | [Shop page: HTML structure](Web-Programming/Source-Review/Shop-HTML-Overview.md) |
+| shop.css (identifier-bearing parent path omitted) | 4ffa11536cf7 | [Shop page: CSS layout](Web-Programming/Source-Review/Shop-CSS-Overview.md) |
+
+### New exclusions
+
+| Source | SHA-256 prefix | Reason |
+| --- | --- | --- |
+| New folder/ticket_booking_system (1).sql | 399c0a895ef2 | Same table definitions and key/foreign-key constraints as 0a6917359e1d; row/counter differences do not justify separate public copy. Not a byte-identical duplicate. |
+| DBMS/DBMS/ticket_booking_system.sql | 5167049b0f11 | Same table definitions and constraints as 0a6917359e1d; alternate dump metadata/records do not add needed schema content. Not a byte-identical duplicate. |
+
+| Status | Count |
+| --- | ---: |
+| Unique recovered sources | 228 |
+| Previously represented | 60 |
+| New independent summaries | 17 |
+| Total represented | 77 |
+| Exact original uploads | 0 |
+| Previously excluded | 20 |
+| Newly excluded | 2 |
+| Total excluded | 22 |
+| Remaining awaiting review | 129 |
+| Reviewed | 99 |
+
+Publication coverage: 77/228 = 33.77%; review coverage: 99/228 = 43.42%. Original redistribution rights remain unverified. Third-party student work credited as reference material without identifying information. SQL review is structural only: credential values, raw INSERT records, contacts and payment records omitted; no execution. HTML external commercial image URLs omitted; no browser test. Scanned notes represented by topic summaries, not verbatim answers. Next: remaining PHP, CSS, project assets, notebooks and nested archives; inspect licenses, credentials, records and duplication before publication. Nested archive internal files not yet added to the denominator.
+
+বাংলা: ১৯টি নতুন উৎসের ১৭টির স্বাধীন সারাংশ প্রকাশ, দুটি অপ্রয়োজনীয় SQL সংস্করণ বাদ। মোট ৭৭টি প্রকাশিত, ২২টি বাদ, ১২৯টি বাকি। অসম্পূর্ণ ZIP-এর শেষাংশ ও nested archive-এর অভ্যন্তরীণ ফাইল এই গণনায় নেই।

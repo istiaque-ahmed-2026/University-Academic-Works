@@ -81,3 +81,25 @@ Three unique items excluded: alternate FCFS source (only blank-line difference),
 - Specches.pdf (93af40e2b7d7): Archived group speech, individual speaker identifiers omitted. [Independent overview](Course-Unverified/Photography/Group-Project/Martin-Parr-Speech-Overview.md).
 
 Original permissions unverified; no original slide deck, textbook extracts, photographs, assessment questions or identifying group data republished. Four exclusions are documented in the ledger. Current: 60 represented, 20 excluded, 148 pending review.
+
+## Batch 05 / পঞ্চম ব্যাচ
+
+- File System.pdf (1e3dce7c975b): Handwritten notes, author unverified; two scanned pages visually reviewed. [Independent review](Operating-Systems/Study-Notes/File-System-and-Readers-Writers.md).
+- Os Note Part 1.pdf (3ad8c25e8a5e): Handwritten notes, author unverified; three scanned pages visually reviewed. [Independent review](Operating-Systems/Study-Notes/IPC-and-Semaphores-Handwritten-Overview.md).
+- Os Note Part 2.pdf (d90d0a02f740): Handwritten notes, author unverified; ten scanned pages visually reviewed. [Independent review](Operating-Systems/Study-Notes/Critical-Regions-and-Mutual-Exclusion.md).
+- Memory Management.pdf (517a298df3b6): Handwritten notes, author unverified; fourteen scanned pages visually reviewed. [Independent review](Operating-Systems/Study-Notes/Memory-Management-Handwritten-Overview.md).
+- Untitled 22.pdf (29dac160358e): Archived one-page worked exercise; author unverified; text and visual trace reviewed. [Independent review](Operating-Systems/Study-Notes/Second-Chance-Page-Replacement.md).
+- Untitled document.docx (246941d720dc): CSE2302 Lab Report 2, another student's submitted report; lecturer named Jannatul Ferdous Ruma; student identity omitted. [Independent review](CSE-2302-Database-Management-System-Lab/Lab-Reports/Banking-Database-Additional-Reference.md).
+- Sample project.pdf (26d06fca32e7): Sample report by a separate ULAB student group, not the repository owner's work; individual identities omitted. [Independent review](Course-Unverified/Statistics-and-Data-Analysis/Reference-Materials/Sleep-Health-EDA-PDF-Overview.md).
+- Sample project.docx (360e0fd1d8f3): Editable version of the separate student-group report; individual identities omitted. [Independent review](Course-Unverified/Statistics-and-Data-Analysis/Reference-Materials/Sleep-Health-EDA-Editable-Overview.md).
+- Statistics DOCX (identifier-bearing filename omitted) (58d3db1fcb32): Separate student's statistics report, original author acknowledged as a third party; individual identity omitted. [Independent review](Course-Unverified/Statistics-and-Data-Analysis/Reference-Materials/Food-Waste-EDA-Report-Overview.md).
+- waste_management.sql (72c1eb3e9c79): Archived project SQL dump; group/project authorship not independently verified. [Independent review](CSE-2301-Database-Management-System/Group-Project/Waste-Management-Database-Schema-Review.md).
+- smart_waste_tracking/smart_waste_tracking (1).sql (c599f85caebc): Archived project SQL dump; group/project authorship not independently verified. [Independent review](CSE-2301-Database-Management-System/Group-Project/Smart-Waste-Database-Schema-Review.md).
+- New folder/ticket_booking_system.sql (0a6917359e1d): Archived project SQL dump; project author and license unverified. [Independent review](CSE-2301-Database-Management-System/Group-Project/Ticket-Booking-Expanded-Schema-Review.md).
+- DBMS 2/ticket_booking_system.sql (8fcd3379df8a): Archived project SQL script; project author and license unverified. [Independent review](CSE-2301-Database-Management-System/Group-Project/Ticket-Booking-Basic-Schema-Review.md).
+- Session/Session/sessiondb.sql (3ad6cf21a419): Archived web lab SQL dump; original author unverified. [Independent review](Web-Programming/Database-Review/Session-Login-Schema.md).
+- section2.sql (9e3acb4294ed): Archived web lab SQL dump; original author unverified. [Independent review](Web-Programming/Database-Review/Section-02-User-Table.md).
+- shop.html (identifier-bearing parent path omitted) (064788fd60ef): Archived web lab submission; source comment acknowledges AI assistance, authorship/license not independently established. [Independent review](Web-Programming/Source-Review/Shop-HTML-Overview.md).
+- shop.css (identifier-bearing parent path omitted) (4ffa11536cf7): Archived companion stylesheet; original authorship/license not independently established. [Independent review](Web-Programming/Source-Review/Shop-CSS-Overview.md).
+
+Two alternate ticket-booking dumps excluded because their schema is represented already; original licenses and identities not independently verified. No raw data, credentials, original documents or commercial images published. Current: 77 represented, 22 excluded, 129 pending.
