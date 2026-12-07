@@ -44,3 +44,11 @@ The repository owner has reported instructor and group permission, but this does
 The repository owner confirms having obtained permission for the collected images and requests their public archival publication. This permission is owner-reported and not independently verified. These images are third-party or group resources, not claimed as the owner's original work. Existing visible watermarks and credits are retained; images were re-encoded to strip ancillary metadata. No general reuse license is granted by this repository. / রিপোজিটরি মালিক সংগৃহীত ছবির অনুমতি নেওয়ার কথা নিশ্চিত করেছেন। অনুমতি স্বাধীনভাবে যাচাই হয়নি। এগুলো নিজের কাজ হিসেবে দাবি করা হয়নি; দৃশ্যমান ওয়াটারমার্ক ও ক্রেডিট অক্ষত রেখে মেটাডেটা সরানো হয়েছে। এই রিপোজিটরি থেকে অন্যদের পুনর্ব্যবহারের সাধারণ লাইসেন্স দেওয়া হয়নি।
 
 [16 image copies and per-file attribution](BATCH-09-IMAGE-PUBLICATION.md). Earlier accounting is historical. Current 86/93; 4 excluded, 3 link-only, zero withheld images.
+
+## Batch 10 license evidence / লাইসেন্স প্রমাণ
+
+- AI job trends: [Sahil Islam007, candidate Kaggle dataset](https://www.kaggle.com/datasets/sahilislam007/ai-impact-on-job-market-20242030); direct license metadata unavailable. Separate notebook licensing cannot be applied to the CSV.
+- Salaries: [Adil Shamim, candidate Kaggle dataset](https://www.kaggle.com/datasets/adilshamim8/salaries-for-data-science-jobs). [Secondary index](https://nichedb.dev/i/752387518) lists Open Database / Database Contents for version 15; [possible upstream aijobs.net/foorilla repository](https://github.com/foorilla/ai-jobs-net-salaries) explicitly uses CC0 for its own data. Archived version and applicable rights remain unmatched.
+- IEEE: [official authoring tools and templates](https://conferences.ieeeauthorcenter.ieee.org/write-your-paper/authoring-tools-and-templates/); link only, archived copy's redistribution terms unconfirmed.
+
+No CSV rows or original template published. [Batch 10 final review](BATCH-10-FINAL-REVIEW.md) records the seven decisions. Final counts remain 86/93; 4 excluded, 3 link-only. / উৎসের নতুন প্রমাণ যুক্ত; মূল CSV বা টেমপ্লেট প্রকাশ হয়নি।

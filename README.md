@@ -49,9 +49,9 @@ Batch 8 completed following the owner's confirmation of instructor and group per
 
 ## Semester 06 progress / ষষ্ঠ সেমিস্টার
 
-[Semester 06 upload ledger](Semester-06/UPLOAD-PROGRESS.md) — 86 of 93 curated items represented (Batch 09). Semester 03 counts remain separate. / ৯৩টির ৮৬টির প্রকাশযোগ্য সংস্করণ যুক্ত হয়েছে; তৃতীয় সেমিস্টারের হিসাব আলাদা।
+[Semester 06 upload ledger](Semester-06/UPLOAD-PROGRESS.md) — 86 of 93 curated items represented (Batch 10 final review). Semester 03 counts remain separate. / ৯৩টির ৮৬টির প্রকাশযোগ্য সংস্করণ যুক্ত হয়েছে; তৃতীয় সেমিস্টারের হিসাব আলাদা।
 
-[Semester 06 final review](Semester-06/BATCH-07-FINAL-REVIEW.md): 70 published versions; 4 excluded, 3 link-only, 16 withheld; 93 reviewed, 0 unreviewed. / ৭০টি প্রকাশযোগ্য সংস্করণ; ৪টি বাদ, ৩টি শুধু লিংক, ১৬টি স্থগিত; ৯৩টির পর্যালোচনা শেষ।
+[Semester 06 Batch 07 historical review](Semester-06/BATCH-07-FINAL-REVIEW.md): 70 published versions; 4 excluded, 3 link-only, 16 withheld; 93 reviewed, 0 unreviewed. / ৭০টি প্রকাশযোগ্য সংস্করণ; ৪টি বাদ, ৩টি শুধু লিংক, ১৬টি স্থগিত; ৯৩টির পর্যালোচনা শেষ।
 
 ## Source credits / উৎস ও ক্রেডিট
 
@@ -60,3 +60,5 @@ Batch 8 completed following the owner's confirmation of instructor and group per
 ## Semester 06 current status / বর্তমান হিসাব
 
 86 of 93 reviewed items represented; 7 not uploaded (4 excluded, 3 link-only). [Batch 09 image credits](Semester-06/BATCH-09-IMAGE-PUBLICATION.md). Earlier totals are historical. / ৯৩টির ৮৬টির সংস্করণ প্রকাশিত, সাতটি আপলোড হয়নি।
+
+**Semester 06 Batch 10 final:** 86/93 public source versions (92.47%); 93/93 reviewed; 4 excluded, 3 link-only, 0 unreviewed. No new original/source version uploaded. [Final seven-item license and necessity review](Semester-06/BATCH-10-FINAL-REVIEW.md). / চূড়ান্ত পর্যালোচনা ১০০%; প্রকাশযোগ্য সংস্করণ ৯২.৪৭%।

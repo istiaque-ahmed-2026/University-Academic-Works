@@ -96,3 +96,7 @@ The repository owner confirms having obtained permission for the collected image
 | Total | 93 | 86 | 4 | 3 | 0 |
 
 [Image publication and source attribution](BATCH-09-IMAGE-PUBLICATION.md). Earlier 70/93 and withheld counts are historical checkpoints. Two external CSVs and the IEEE template remain link-only because exact redistribution rights remain unconfirmed; one blank workbook, two redundant lecture formats and one unrelated assessment scan remain excluded. / আগের ৭০/৯৩ হিসাব ঐতিহাসিক। দুই CSV ও IEEE টেমপ্লেট শুধু লিংক; একটি খালি ওয়ার্কবুক, দুটি পুনরাবৃত্ত লেকচার ফরম্যাট ও একটি অপ্রাসঙ্গিক পরীক্ষা বাদ।
+
+## Batch 10 / দশম ব্যাচ — Final publication review
+
+[Seven remaining items: necessity, license evidence and final accounting](BATCH-10-FINAL-REVIEW.md). All seven re-evaluated using prior inspection records and current public source checks; the original private archive was not available for new byte-level comparison. No new source versions published. **Final: 86/93 represented (92.47%), 15 exact originals, 71 adapted versions; 4 excluded, 3 link-only, 0 unreviewed, 0 withheld images.** Review completion: 93/93 (100%), distinct from upload coverage. / সাতটি ফাইলের উৎস ও প্রয়োজনীয়তা পুনঃপর্যালোচনা করা হয়েছে। নতুন মূল ফাইল প্রকাশ হয়নি। ৯৩টির ৮৬টি প্রকাশযোগ্য সংস্করণ (৯২.৪৭%); চারটি বাদ, তিনটির শুধু লিংক। সব নির্বাচিত ফাইলের পর্যালোচনা শেষ।
