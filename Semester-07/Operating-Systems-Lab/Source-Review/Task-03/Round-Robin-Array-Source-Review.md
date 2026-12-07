@@ -1,0 +1,5 @@
+# Round Robin by circular array scanning
+
+Source: Lab Task 1 - 4/Task 3/Round Robin.c (SHA-256 prefix: 5e65a7c4df65). Attribution: supplied Semester 07 archive, original author and redistribution license not independently verified. This is a newly written review of the inspected source, not a copy or a claim of original authorship. No source code, credentials or personal records reproduced. Static inspection only; no original program executed.
+
+The program scans from the index after the last dispatched process, runs one quantum or the remaining burst, and jumps to the nearest arrival during idle periods. It computes completion, turnaround and waiting and records a per-time-unit Gantt trace. Unlike an explicit FIFO ready queue, circular index scanning does not necessarily preserve the true arrival order. The 10,000-slot trace has no capacity check; initial idle time is skipped in the printed trace. Positive process count and quantum are checked, but arrival and burst inputs are not fully validated.

@@ -1,0 +1,5 @@
+# Combined scheduling and fork practice
+
+Source: codes op lab.txt (SHA-256 prefix: d4e7ed5dc81e). Attribution: supplied Semester 07 archive, original author and redistribution license not independently verified. This is a newly written review of the inspected source, not a copy or a claim of original authorship. No source code, credentials or personal records reproduced. Static inspection only; no original program executed.
+
+The text contains four separate C program listings: Round Robin, FCFS, non-preemptive SJF and a basic fork example. The scheduling exercises assume simultaneous arrivals and calculate waiting and turnaround from burst durations. SJF retains process identifiers during sorting; RR decrements remaining burst per quantum. The fork exercise distinguishes parent and child by the returned PID but does not wait for the child. Each listing has its own main function; they are not one compilable program. Input validation is incomplete, especially process count and RR quantum.

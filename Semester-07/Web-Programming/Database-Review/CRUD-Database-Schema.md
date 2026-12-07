@@ -1,0 +1,5 @@
+# CRUD lab database schema
+
+Source: CRUD/CRUD/Database Code.txt (SHA-256 prefix: 6d8c857b6038). Attribution: supplied Semester 07 archive, original author and redistribution license not independently verified. This is a newly written review of the inspected source, not a copy or a claim of original authorship. No source code, credentials or personal records reproduced. Static inspection only; no original program executed.
+
+The source defines an administrative account table and a student table in a web-lab database. Both use generated integer primary keys. The admin schema contains a unique email field and a password-hash field; the student schema stores names, student identifiers and contact fields. The source includes a default account with a predictable password, hashed using plain SHA-256. Neither credentials nor the INSERT statement are republished. Security review: real applications should use a dedicated password-hashing algorithm such as Argon2id, require a securely initialized account, and restrict access to student records. No database was created and no records were uploaded.

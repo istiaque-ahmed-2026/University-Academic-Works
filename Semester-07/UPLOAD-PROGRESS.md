@@ -72,3 +72,51 @@ Re-inspected the available ZIP on this run: 283,213,824 bytes (the earlier runti
 Publication coverage: 23/228 = 10.09%; review coverage: 36/228 = 15.79%. Newly published notes are paraphrased source summaries, not the original PDFs. No personal names, student IDs, email addresses, phone numbers, SQL records or original assessment content published. Source attributions are listed in [SOURCE-CREDITS.md](SOURCE-CREDITS.md). Course code CSE2301 is confirmed by the group report cover; CSE2306 by the OS lab handouts. No program or SQL execution verified. Next: inspect remaining PDF/DOCX/PPTX study resources and code, prioritize redacted or independent summaries; review nested archives separately.
 
 বাংলা: এই ব্যাচে ১৪টি প্রকাশযোগ্য সারাংশ যুক্ত। মোট ২৩টি প্রকাশিত, ১৩টি বাদ ও ১৯২টি পর্যালোচনা বাকি। ZIP-এর অসম্পূর্ণ অংশ এই হিসাবে নেই।
+
+## Batch 03 — static source review
+
+The available incomplete ZIP in this session is 280,264,704 bytes. Recovered 263 complete entries verified by size and CRC; 228 SHA-256-distinct entries, 35 repeated byte contents. It again ends during the XAMPP installer. The full archive denominator is unknown. Reviewed 15 remaining C files and four TXT files; 16 new independent summaries, three newly excluded. No raw original source code or credentials published.
+
+| Source | SHA-256 prefix | Public version |
+| --- | --- | --- |
+| Lab Task 1 - 4/Task 1/device_unix.c | 9c32780ec84b | [Unix terminal I/O](Operating-Systems-Lab/Source-Review/Task-01/Unix-Terminal-IO.md) |
+| Lab Task 1 - 4/Task 1/device_windows.c | 922cf400f1ce | [Windows console I/O](Operating-Systems-Lab/Source-Review/Task-01/Windows-Console-IO.md) |
+| Lab Task 1 - 4/Task 1/file_unix.c | ba5e977e79c1 | [Unix file I/O](Operating-Systems-Lab/Source-Review/Task-01/Unix-File-IO.md) |
+| Lab Task 1 - 4/Task 1/file_windows.c | 978e2e7f3bb4 | [Windows file I/O](Operating-Systems-Lab/Source-Review/Task-01/Windows-File-IO.md) |
+| Lab Task 1 - 4/Task 1/InLabEx1.c | e7ec066d8899 | [Fork: parent and child output](Operating-Systems-Lab/Source-Review/Task-01/Fork-Parent-Child-Output.md) |
+| Lab Task 1 - 4/Task 1/InLabEx2.c | 0da88d6cc52f | [Child processes for sum, average and maximum](Operating-Systems-Lab/Source-Review/Task-01/Child-Process-Aggregations.md) |
+| Lab Task 1 - 4/Task 1/process_unix.c | b2755a8cb58d | [Unix fork, exec and wait](Operating-Systems-Lab/Source-Review/Task-01/Unix-Fork-Exec-Wait.md) |
+| Lab Task 1 - 4/Task 1/process_unix_full.c | a023ac87c192 | [Unix process lifecycle](Operating-Systems-Lab/Source-Review/Task-01/Unix-Process-Lifecycle.md) |
+| Lab Task 1 - 4/Task 1/process_windows.c | d87a07eb54c0 | [Windows process lifecycle](Operating-Systems-Lab/Source-Review/Task-01/Windows-Process-Lifecycle.md) |
+| Lab Task 1 - 4/Task 3/Priority Scheduling.c | b37170fa4b72 | [Non-preemptive priority scheduling implementation](Operating-Systems-Lab/Source-Review/Task-03/Nonpreemptive-Priority-Source-Review.md) |
+| Lab Task 1 - 4/Task 3/Round Robin Queue.c | 7fe5f25b8d79 | [Round Robin with an explicit queue](Operating-Systems-Lab/Source-Review/Task-03/Round-Robin-Queue-Source-Review.md) |
+| Lab Task 1 - 4/Task 3/Round Robin.c | 5e65a7c4df65 | [Round Robin by circular array scanning](Operating-Systems-Lab/Source-Review/Task-03/Round-Robin-Array-Source-Review.md) |
+| Lab Task 1 - 4/Task 4/2 Q MLQ.c | 82b0c413ee84 | [Two-level multilevel queue implementation](Operating-Systems-Lab/Source-Review/Task-04/Two-Level-MLQ-Source-Review.md) |
+| Lab Task 1 - 4/Task 4/3 Q MLQ.c | 7894c72f626e | [Three-level multilevel queue implementation](Operating-Systems-Lab/Source-Review/Task-04/Three-Level-MLQ-Source-Review.md) |
+| codes op lab.txt | d4e7ed5dc81e | [Combined scheduling and fork practice](Operating-Systems-Lab/Source-Review/Combined-Scheduling-Practice.md) |
+| CRUD/CRUD/Database Code.txt | 6d8c857b6038 | [CRUD lab database schema](Web-Programming/Database-Review/CRUD-Database-Schema.md) |
+
+### Excluded in this batch
+
+| Source | SHA-256 prefix | Reason |
+| --- | --- | --- |
+| Lab Task 2/fcfs-arrival.c | 08ddb4c8ccc9 | Near duplicate of the Batch 01 FCFS arrival source (15ccb3b7515b); textual diff shows only one blank-line removal, so no new study material. |
+| Lab Task 1 - 4/Task 1/example_unix.txt | 433078f8ccdb | Generated sample greeting including a null byte, redundant with the file-I/O exercise. |
+| Lab Task 1 - 4/Task 1/example_win.txt | c062ef658a2c | Generated sample greeting including a null byte, redundant with the file-I/O exercise. |
+
+| Status | Count |
+| --- | ---: |
+| Unique recovered sources | 228 |
+| Previously represented | 23 |
+| New public summaries | 16 |
+| Total represented | 39 |
+| Exact original uploads | 0 |
+| Previously excluded | 13 |
+| Newly excluded | 3 |
+| Total excluded | 16 |
+| Remaining awaiting review | 173 |
+| Reviewed | 55 |
+
+Publication coverage: 39/228 = 17.11%; review coverage: 55/228 = 24.12%. All 19 distinct recovered C files have now been reviewed (18 represented, one near duplicate excluded). The four TXT files have been reviewed (two represented and two generated output files excluded). All 16 new public versions are independent static review notes; the original rights remain unverified and original programs were not executed. The CRUD schema note omits default login values and records. Course placement: OS lab CSE2306, web programming course code remains unverified. Next batch: inspect remaining lecture slides and study documents first, then PHP/SQL projects and nested archives. 
+
+বাংলা: নতুন ১৬টি প্রকাশযোগ্য সারাংশ, তিনটি বাদ। মোট ৩৯টি প্রকাশিত, ১৬টি বাদ, ১৭৩টি বাকি। ZIP-এর অসম্পূর্ণ অংশ ও nested archive-এর ভেতরের ফাইল এই হিসাবে নেই।

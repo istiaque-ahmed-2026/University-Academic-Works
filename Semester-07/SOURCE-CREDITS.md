@@ -34,3 +34,24 @@ See [upload ledger](UPLOAD-PROGRESS.md) for the source accounting. Newly authore
 - Group No.02_ProjectReport.pdf (SHA-256 prefix 3f3899c50952): CSE2301 Database Management System, group project report, Group 02. Team authorship acknowledged; personal identities and contacts omitted. [Study summary](CSE-2301-Database-Management-System/Group-Project/Smart-Waste-Tracking-Database-Overview.md).
 
 All 14 sources were inspected from the available ZIP. Original publication rights are not verified; no original PDF, assessment questions, textbook slide images, personal data or raw group database rows published. Counts: 23/228 represented; 13 excluded; 192 awaiting review.
+
+## Batch 03 / তৃতীয় ব্যাচ
+
+- Lab Task 1 - 4/Task 1/device_unix.c (9c32780ec84b): [Unix terminal I/O](Operating-Systems-Lab/Source-Review/Task-01/Unix-Terminal-IO.md); original authorship and redistribution license unverified.
+- Lab Task 1 - 4/Task 1/device_windows.c (922cf400f1ce): [Windows console I/O](Operating-Systems-Lab/Source-Review/Task-01/Windows-Console-IO.md); original authorship and redistribution license unverified.
+- Lab Task 1 - 4/Task 1/file_unix.c (ba5e977e79c1): [Unix file I/O](Operating-Systems-Lab/Source-Review/Task-01/Unix-File-IO.md); original authorship and redistribution license unverified.
+- Lab Task 1 - 4/Task 1/file_windows.c (978e2e7f3bb4): [Windows file I/O](Operating-Systems-Lab/Source-Review/Task-01/Windows-File-IO.md); original authorship and redistribution license unverified.
+- Lab Task 1 - 4/Task 1/InLabEx1.c (e7ec066d8899): [Fork: parent and child output](Operating-Systems-Lab/Source-Review/Task-01/Fork-Parent-Child-Output.md); original authorship and redistribution license unverified.
+- Lab Task 1 - 4/Task 1/InLabEx2.c (0da88d6cc52f): [Child processes for sum, average and maximum](Operating-Systems-Lab/Source-Review/Task-01/Child-Process-Aggregations.md); original authorship and redistribution license unverified.
+- Lab Task 1 - 4/Task 1/process_unix.c (b2755a8cb58d): [Unix fork, exec and wait](Operating-Systems-Lab/Source-Review/Task-01/Unix-Fork-Exec-Wait.md); original authorship and redistribution license unverified.
+- Lab Task 1 - 4/Task 1/process_unix_full.c (a023ac87c192): [Unix process lifecycle](Operating-Systems-Lab/Source-Review/Task-01/Unix-Process-Lifecycle.md); original authorship and redistribution license unverified.
+- Lab Task 1 - 4/Task 1/process_windows.c (d87a07eb54c0): [Windows process lifecycle](Operating-Systems-Lab/Source-Review/Task-01/Windows-Process-Lifecycle.md); original authorship and redistribution license unverified.
+- Lab Task 1 - 4/Task 3/Priority Scheduling.c (b37170fa4b72): [Non-preemptive priority scheduling implementation](Operating-Systems-Lab/Source-Review/Task-03/Nonpreemptive-Priority-Source-Review.md); original authorship and redistribution license unverified.
+- Lab Task 1 - 4/Task 3/Round Robin Queue.c (7fe5f25b8d79): [Round Robin with an explicit queue](Operating-Systems-Lab/Source-Review/Task-03/Round-Robin-Queue-Source-Review.md); original authorship and redistribution license unverified.
+- Lab Task 1 - 4/Task 3/Round Robin.c (5e65a7c4df65): [Round Robin by circular array scanning](Operating-Systems-Lab/Source-Review/Task-03/Round-Robin-Array-Source-Review.md); original authorship and redistribution license unverified.
+- Lab Task 1 - 4/Task 4/2 Q MLQ.c (82b0c413ee84): [Two-level multilevel queue implementation](Operating-Systems-Lab/Source-Review/Task-04/Two-Level-MLQ-Source-Review.md); original authorship and redistribution license unverified.
+- Lab Task 1 - 4/Task 4/3 Q MLQ.c (7894c72f626e): [Three-level multilevel queue implementation](Operating-Systems-Lab/Source-Review/Task-04/Three-Level-MLQ-Source-Review.md); original authorship and redistribution license unverified.
+- codes op lab.txt (d4e7ed5dc81e): [Combined scheduling and fork practice](Operating-Systems-Lab/Source-Review/Combined-Scheduling-Practice.md); original authorship and redistribution license unverified.
+- CRUD/CRUD/Database Code.txt (6d8c857b6038): [CRUD lab database schema](Web-Programming/Database-Review/CRUD-Database-Schema.md); original authorship and redistribution license unverified.
+
+Three unique items excluded: alternate FCFS source (only blank-line difference), and two generated greeting text files. No original code, third-party content or credentials reproduced. Static inspection only. Total: 39 represented, 16 excluded, 173 awaiting review.

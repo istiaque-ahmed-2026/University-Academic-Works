@@ -1,0 +1,5 @@
+# Three-level multilevel queue implementation
+
+Source: Lab Task 1 - 4/Task 4/3 Q MLQ.c (SHA-256 prefix: 7894c72f626e). Attribution: supplied Semester 07 archive, original author and redistribution license not independently verified. This is a newly written review of the inspected source, not a copy or a claim of original authorship. No source code, credentials or personal records reproduced. Static inspection only; no original program executed.
+
+The source defines six sample processes with different arrivals and three strict-priority classes: FCFS system tasks, Round Robin interactive tasks and nominally non-preemptive SJF batch tasks. The simulator reevaluates the ready candidates at every time tick. Review: it selects the next RR candidate after the last index on every tick, not only at quantum expiry, so the implemented rotation can contradict the documented quantum. It selects the shortest remaining job in queue 3 each tick, allowing same-queue preemption despite the non-preemptive label. These are static observations, not tested results.

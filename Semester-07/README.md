@@ -1,6 +1,6 @@
 # Semester 07 / সপ্তম সেমিস্টার
 
-Curated public academic study archive. Batch 01 covers a verified recoverable portion of the supplied incomplete ZIP. Current count (Batch 02): 228 unique recovered items, 23 public study summaries, 13 excluded, 192 awaiting review. 35 duplicate entries excluded from unique denominator. Full archive count is unknown.
+Curated public academic study archive. Batch 01 covers a verified recoverable portion of the supplied incomplete ZIP. Current count (Batch 03): 228 unique recovered items, 39 public study summaries, 16 excluded, 173 awaiting review. 35 duplicate entries excluded from unique denominator. Full archive count is unknown.
 
 ## Course sections
 
@@ -34,3 +34,24 @@ Remaining materials provisionally include Operating Systems theory, DBMS and web
 - [Open-ended OS lab: study overview](Operating-Systems-Lab/Reference-Materials/Open-Ended-Experiment-Overview.md)
 - [Transaction schedules: independent reference note](CSE-2301-Database-Management-System/Reference-Materials/Transaction-Schedule-Study-Overview.md)
 - [Smart waste tracking: group database design overview](CSE-2301-Database-Management-System/Group-Project/Smart-Waste-Tracking-Database-Overview.md)
+
+## Batch 03
+
+16 additional source-review notes (15 OS lab and one web programming database schema). Three redundant or generated files excluded. All 19 recovered C source items and four TXT items reviewed. Original licenses unverified; no original code or credentials published. [Current ledger](UPLOAD-PROGRESS.md).
+
+- [Unix terminal I/O](Operating-Systems-Lab/Source-Review/Task-01/Unix-Terminal-IO.md)
+- [Windows console I/O](Operating-Systems-Lab/Source-Review/Task-01/Windows-Console-IO.md)
+- [Unix file I/O](Operating-Systems-Lab/Source-Review/Task-01/Unix-File-IO.md)
+- [Windows file I/O](Operating-Systems-Lab/Source-Review/Task-01/Windows-File-IO.md)
+- [Fork: parent and child output](Operating-Systems-Lab/Source-Review/Task-01/Fork-Parent-Child-Output.md)
+- [Child processes for sum, average and maximum](Operating-Systems-Lab/Source-Review/Task-01/Child-Process-Aggregations.md)
+- [Unix fork, exec and wait](Operating-Systems-Lab/Source-Review/Task-01/Unix-Fork-Exec-Wait.md)
+- [Unix process lifecycle](Operating-Systems-Lab/Source-Review/Task-01/Unix-Process-Lifecycle.md)
+- [Windows process lifecycle](Operating-Systems-Lab/Source-Review/Task-01/Windows-Process-Lifecycle.md)
+- [Non-preemptive priority scheduling implementation](Operating-Systems-Lab/Source-Review/Task-03/Nonpreemptive-Priority-Source-Review.md)
+- [Round Robin with an explicit queue](Operating-Systems-Lab/Source-Review/Task-03/Round-Robin-Queue-Source-Review.md)
+- [Round Robin by circular array scanning](Operating-Systems-Lab/Source-Review/Task-03/Round-Robin-Array-Source-Review.md)
+- [Two-level multilevel queue implementation](Operating-Systems-Lab/Source-Review/Task-04/Two-Level-MLQ-Source-Review.md)
+- [Three-level multilevel queue implementation](Operating-Systems-Lab/Source-Review/Task-04/Three-Level-MLQ-Source-Review.md)
+- [Combined scheduling and fork practice](Operating-Systems-Lab/Source-Review/Combined-Scheduling-Practice.md)
+- [CRUD lab database schema](Web-Programming/Database-Review/CRUD-Database-Schema.md)
