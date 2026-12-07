@@ -6,7 +6,7 @@ Two AI/prompt-engineering training handouts and an IEEE paper template. Kept as 
 
 AI ও Prompt Engineering-এর দুটি হ্যান্ডআউট এবং IEEE পেপার টেমপ্লেট। নিজের কাজ নয়; প্রকাশের অনুমতি যাচাই বাকি।
 
-Selected source files: 3; published versions: 2; pending: 1. / নির্বাচিত 3, প্রকাশযোগ্য সংস্করণ 2, বাকি 1।
+Selected source files: 3; published versions: 2; not uploaded: 1. / নির্বাচিত 3, প্রকাশযোগ্য সংস্করণ 2, আপলোড হয়নি 1।
 
 
 
@@ -24,3 +24,9 @@ Batch 04 publishes newly written summaries only. Counts represent selected sourc
 ## Batch 06 review / ষষ্ঠ ব্যাচ পর্যালোচনা
 
 [Official IEEE conference author resources](https://events.ieee.org/planning-basics/ieee-conference-publications/publishing-information-for-ieee-conference-authors/) — link only; original template not redistributed. / IEEE-এর অফিসিয়াল রেফারেন্স লিংক, মূল টেমপ্লেট প্রকাশ হয়নি।
+
+## Batch 07 final review / চূড়ান্ত পর্যালোচনা
+
+1 IEEE template link-only; use the official IEEE author resource.
+
+All selected files in this group reviewed. / এই বিভাগের সব নির্বাচিত ফাইল পর্যালোচনা হয়েছে।

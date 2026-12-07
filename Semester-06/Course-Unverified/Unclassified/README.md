@@ -6,7 +6,7 @@ Three images/scanned materials remain in private review; their course, ownership
 
 তিনটি ছবি বা স্ক্যান ব্যক্তিগত পর্যালোচনায়; কোর্স, মালিকানা ও গোপনীয়তা নিশ্চিত নয়।
 
-Selected source files: 3; published versions: 0; pending: 3. / নির্বাচিত 3, প্রকাশযোগ্য সংস্করণ 0, বাকি 3।
+Selected source files: 3; published versions: 0; not uploaded: 3. / নির্বাচিত 3, প্রকাশযোগ্য সংস্করণ 0, আপলোড হয়নি 3।
 
 No original or public file version uploaded yet. / এখনো কোনো ফাইলের প্রকাশযোগ্য সংস্করণ আপলোড হয়নি।
 
@@ -15,3 +15,9 @@ Course placement is based on the archive and document headings. Teacher/group wo
 ## Batch 06 review / ষষ্ঠ ব্যাচ পর্যালোচনা
 
 Review identified a code screenshot, experience-level plot and scanned assessment material; provenance remains unresolved. No originals published. / কোড স্ক্রিনশট, চার্ট ও স্ক্যান করা প্রশ্নপত্র; উৎস নিশ্চিত নয়।
+
+## Batch 07 final review / চূড়ান্ত পর্যালোচনা
+
+1 external university examination scan excluded; 2 code/chart screenshots withheld due to unknown provenance.
+
+All selected files in this group reviewed. / এই বিভাগের সব নির্বাচিত ফাইল পর্যালোচনা হয়েছে।

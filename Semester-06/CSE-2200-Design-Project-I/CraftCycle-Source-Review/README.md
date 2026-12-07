@@ -54,3 +54,7 @@ The historical code uses local text files for accounts and plaintext passwords; 
 | [nbproject/genfiles.properties](nbproject/genfiles.properties) | Byte-identical original |
 | [nbproject/project.properties](nbproject/project.properties) | Byte-identical original |
 | [nbproject/project.xml](nbproject/project.xml) | Byte-identical original |
+
+## Optional replacement assets / বিকল্প অ্যাসেট
+
+[Six new editable SVG assets](Optional-Replacement-Assets/README.md). These are generic optional design sources, not the archived photos or icons. The 14 original images remain withheld. No Java integration or new GUI test performed. / ছয়টি নতুন SVG সহায়ক ডিজাইন; মূল ১৪টি ছবি প্রকাশ হয়নি। Java অ্যাপে যুক্ত বা নতুন করে পরীক্ষা করা হয়নি।

@@ -6,7 +6,7 @@ CraftCycle group report (DOCX/PDF), presentation, ten planning files, sample rep
 
 CraftCycle গ্রুপ রিপোর্ট, প্রেজেন্টেশন, দশটি পরিকল্পনা নথি, নমুনা রিপোর্ট ও সর্বশেষ নম্বরযুক্ত Java Swing সংস্করণ ২০ থেকে ৩৯টি ফাইল। পুরোনো সংস্করণ, compiled class, অ্যাকাউন্ট ডেটা ও স্থানীয় ব্যক্তিগত সেটিং বাদ। গ্রুপের অনুমতি, ছবি ও সোর্সের গোপনীয়তা যাচাই বাকি; কোড চালিয়ে পরীক্ষা হয়নি।
 
-Selected source files: 53; published versions: 38; pending: 15. / নির্বাচিত 53, প্রকাশযোগ্য সংস্করণ 38, বাকি 15।
+Selected source files: 53; published versions: 38; not uploaded: 15. / নির্বাচিত 53, প্রকাশযোগ্য সংস্করণ 38, আপলোড হয়নি 15।
 
 
 
@@ -42,3 +42,9 @@ Batch 04 publishes newly written summaries only. Counts represent selected sourc
 Eight public text versions: six Design Project I items and two group salary-report variants. Seven are newly written summaries and one is a selected planning table. They are not full original files. Group/instructor permission is owner-reported; third-party images, datasets and templates are not redistributed. / আটটি প্রকাশযোগ্য টেক্সট সংস্করণ: ডিজাইন প্রজেক্টের ছয়টি ও দলীয় বেতন রিপোর্টের দুটি। সাতটি সারাংশ ও একটি পরিকল্পনা টেবিল; মূল পূর্ণ নথি নয়।
 
 Remaining 15: 14 unlicensed/unverified images and one blank workbook. / বাকি ১৫: ১৪টি ছবি এবং একটি খালি ওয়ার্কবুক।
+
+## Batch 07 final review / চূড়ান্ত পর্যালোচনা
+
+1 blank workbook excluded; 14 original images withheld. [Six optional new SVG assets](CraftCycle-Source-Review/Optional-Replacement-Assets/README.md) are separate support files, not counted as original versions.
+
+All selected files in this group reviewed. / এই বিভাগের সব নির্বাচিত ফাইল পর্যালোচনা হয়েছে।

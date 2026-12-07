@@ -6,7 +6,7 @@ Study notes, dataset links, AI salary report, group EDA report versions, two ext
 
 পড়ার নোট, ডেটাসেট লিংক, AI চাকরির বেতন রিপোর্ট, দলীয় EDA, দুটি বাইরের CSV ডেটাসেট, নমুনা রিপোর্ট ও notebook। প্রকাশযোগ্য notebook থেকে আউটপুট ও অ্যাকাউন্ট মেটাডেটা বাদ। ডেটাসেট লাইসেন্স ও ফলাফল স্বাধীনভাবে যাচাই হয়নি।
 
-Selected source files: 13; published versions: 11; pending: 2. / নির্বাচিত 13, প্রকাশযোগ্য সংস্করণ 11, বাকি 2।
+Selected source files: 13; published versions: 11; not uploaded: 2. / নির্বাচিত 13, প্রকাশযোগ্য সংস্করণ 11, আপলোড হয়নি 2।
 
 - [AI-Job-Trends-EDA-Public.ipynb](Notebook/AI-Job-Trends-EDA-Public.ipynb)
 - [Dataset-Source-Links-Public.txt](Study-Notes/Dataset-Source-Links-Public.txt)
@@ -49,3 +49,9 @@ Batch 04 publishes newly written summaries only. Counts represent selected sourc
 Eight public text versions: six Design Project I items and two group salary-report variants. Seven are newly written summaries and one is a selected planning table. They are not full original files. Group/instructor permission is owner-reported; third-party images, datasets and templates are not redistributed. / আটটি প্রকাশযোগ্য টেক্সট সংস্করণ: ডিজাইন প্রজেক্টের ছয়টি ও দলীয় বেতন রিপোর্টের দুটি। সাতটি সারাংশ ও একটি পরিকল্পনা টেবিল; মূল পূর্ণ নথি নয়।
 
 Remaining 2: external CSV datasets; licenses and archived version identity unconfirmed. / বাকি দুটি CSV; লাইসেন্স ও সংস্করণ নিশ্চিত নয়।
+
+## Batch 07 final review / চূড়ান্ত পর্যালোচনা
+
+2 CSVs link-only; source links retained, exact license not established.
+
+All selected files in this group reviewed. / এই বিভাগের সব নির্বাচিত ফাইল পর্যালোচনা হয়েছে।

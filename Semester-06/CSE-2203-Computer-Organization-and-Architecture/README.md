@@ -6,7 +6,7 @@ Six study-note documents, one computer-performance assignment, five lecture-slid
 
 ছয়টি পড়ার নোট, একটি কম্পিউটার পারফরম্যান্স অ্যাসাইনমেন্ট ও পাঁচটি লেকচার ফাইল। শিক্ষকের উপকরণ আলাদা রাখা হয়েছে।
 
-Selected source files: 12; published versions: 10; pending: 2. / নির্বাচিত 12, প্রকাশযোগ্য সংস্করণ 10, বাকি 2।
+Selected source files: 12; published versions: 10; not uploaded: 2. / নির্বাচিত 12, প্রকাশযোগ্য সংস্করণ 10, আপলোড হয়নি 2।
 
 
 
@@ -39,3 +39,9 @@ Batch 04 publishes newly written summaries only. Counts represent selected sourc
 ## Batch 06 review / ষষ্ঠ ব্যাচ পর্যালোচনা
 
 Both remaining ODP files have identical content.xml, and their lesson is already represented by Lecture-19-Independent-Study-Note.txt. No separate duplicate note counted. / একই লেকচারের দুই ODP; নতুন ডুপ্লিকেট নোট গণনা করা হয়নি।
+
+## Batch 07 final review / চূড়ান্ত পর্যালোচনা
+
+2 alternate ODP files excluded because content.xml is identical and the lesson is already represented; not byte-identical whole files.
+
+All selected files in this group reviewed. / এই বিভাগের সব নির্বাচিত ফাইল পর্যালোচনা হয়েছে।

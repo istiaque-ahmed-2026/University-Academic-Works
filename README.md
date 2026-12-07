@@ -49,4 +49,6 @@ Batch 8 completed following the owner's confirmation of instructor and group per
 
 ## Semester 06 progress / ষষ্ঠ সেমিস্টার
 
-[Semester 06 upload ledger](Semester-06/UPLOAD-PROGRESS.md) — 70 of 93 curated items represented (Batch 06). Semester 03 counts remain separate. / ৯৩টির ৭০টির প্রকাশযোগ্য সংস্করণ যুক্ত হয়েছে; তৃতীয় সেমিস্টারের হিসাব আলাদা।
+[Semester 06 upload ledger](Semester-06/UPLOAD-PROGRESS.md) — 70 of 93 curated items represented (Batch 07 review complete). Semester 03 counts remain separate. / ৯৩টির ৭০টির প্রকাশযোগ্য সংস্করণ যুক্ত হয়েছে; তৃতীয় সেমিস্টারের হিসাব আলাদা।
+
+[Semester 06 final review](Semester-06/BATCH-07-FINAL-REVIEW.md): 70 published versions; 4 excluded, 3 link-only, 16 withheld; 93 reviewed, 0 unreviewed. / ৭০টি প্রকাশযোগ্য সংস্করণ; ৪টি বাদ, ৩টি শুধু লিংক, ১৬টি স্থগিত; ৯৩টির পর্যালোচনা শেষ।

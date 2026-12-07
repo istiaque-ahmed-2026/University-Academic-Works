@@ -2,11 +2,11 @@
 
 The supplied sixth-semester archive contains 2,799 file entries and 412 unique byte hashes (2,387 repeated entries). The curated private review set contains 93 files; 2,706 entries are outside the selection, including repeated/older project snapshots, compiled code, account data, routine, certificate and nested backups. This is selection accounting, not a claim that each excluded file is an exact duplicate. Original archive remains unchanged. / আর্কাইভে ২,৭৯৯টি ফাইল এন্ট্রি, ৪১২টি পৃথক hash; ২,৩৮৭টি পুনরাবৃত্তি। ব্যক্তিগত পর্যালোচনার জন্য ৯৩টি রাখা হয়েছে। পুরোনো সংস্করণ, compiled file, অ্যাকাউন্ট ডেটা, রুটিন, সার্টিফিকেট ও অন্যান্য বাদসহ ২,৭০৬টি নির্বাচনের বাইরে। সব বাদ দেওয়া ফাইল ডুপ্লিকেট নয়। মূল আর্কাইভ অপরিবর্তিত।
 
-**Current: 70 / 93 source items represented. 23 pending. 15 byte-identical originals; 55 public versions, including 25 newly written condensed summaries.**
+**Final review: 70 / 93 source items represented; 23 not uploaded (4 excluded, 3 link-only, 16 withheld). All 93 reviewed. 15 exact originals and 55 adapted public versions.**
 
 Batch 01 checkpoint: 4 published, 89 pending.
 
-| Course / কোর্স | Selected | Published versions | Pending |
+| Course / কোর্স | Selected | Published versions | Not uploaded |
 | --- | ---: | ---: | ---: |
 | [CSE 2201 — Algorithms](CSE-2201-Algorithms/README.md) | 2 | 2 | 0 |
 | [CSE 2202 — Algorithm Lab](CSE-2202-Algorithm-Lab/README.md) | 1 | 1 | 0 |
@@ -135,3 +135,21 @@ Eight public text versions: six Design Project I items and two group salary-repo
 - [Pro-Market-Sample-Report-Overview.txt](CSE-2200-Design-Project-I/Reference-Materials/Pro-Market-Sample-Report-Overview.txt) — Design Project-I_Sample_Report.pdf
 - [Salary-Patterns-Group-3-PDF-Summary.txt](Course-Unverified/Statistics-and-Data-Analysis/Group-Project/Salary-Patterns-Group-3-PDF-Summary.txt) — Group 3.pdf
 - [Salary-Patterns-Final-SAT-PDF-Summary.txt](Course-Unverified/Statistics-and-Data-Analysis/Group-Project/Salary-Patterns-Final-SAT-PDF-Summary.txt) — final report_SAT.pdf
+
+## Batch 07 / সপ্তম ব্যাচ — Final disposition
+
+70 published versions; 4 excluded, 3 link-only, 16 withheld; 93 reviewed, 0 unreviewed. / ৭০টি প্রকাশযোগ্য সংস্করণ; ৪টি বাদ, ৩টি শুধু লিংক, ১৬টি স্থগিত; ৯৩টির পর্যালোচনা শেষ।
+
+| Course | Selected | Published | Excluded | Link-only | Withheld |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Algorithms | 2 | 2 | 0 | 0 | 0 |
+| Algorithm Lab | 1 | 1 | 0 | 0 | 0 |
+| Architecture | 12 | 10 | 2 | 0 | 0 |
+| Design Project I | 53 | 38 | 1 | 0 | 14 |
+| History | 6 | 6 | 0 | 0 | 0 |
+| Statistics | 13 | 11 | 0 | 2 | 0 |
+| Training and references | 3 | 2 | 0 | 1 | 0 |
+| Unclassified | 3 | 0 | 1 | 0 | 2 |
+| Total | 93 | 70 | 4 | 3 | 16 |
+
+[Final source and license review](BATCH-07-FINAL-REVIEW.md). Six optional SVG source assets are supplemental and not counted as selected source uploads. Earlier batch pending counts are historical checkpoints. / আগের ব্যাচের বাকি হিসাব ঐতিহাসিক।
