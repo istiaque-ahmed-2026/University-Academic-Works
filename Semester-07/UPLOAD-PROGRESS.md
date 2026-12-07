@@ -372,3 +372,7 @@ Publication coverage: 149/228 = 65.35%; disposition coverage: 227/228 = 99.56%. 
 ## Batch 11 — approved second stage
 
 [70-item reconciliation and private retention review](BATCH-11-PRIVATE-RETENTION-REVIEW.md). All 70 remaining source hashes matched the recovered archive. Four redundant C/PHP/CSS comparisons rechecked directly. A separate private backup destination was created and verified owner-only; no original bytes transferred. No additional eligible academic source representation identified. Current: 158/228 (69.30%), 69 excluded, 1 audio withheld, 0 unassigned. Missing ZIP tail remains unknown.
+
+## Batch 12 — verified private backup
+
+[Private backup transfer report](BATCH-12-PRIVATE-BACKUP.md). Recovered counts reconfirmed (263 complete entries; 228 unique hashes; 35 repeats). 14 of the 70 unrepresented sources backed up in a verified owner-only Drive destination: four exact original images, ten metadata-stripped task title cards. ZIP size and SHA-256 matched Drive readback. Remaining 56 not transferred. No new academic source version published; public coverage remains 158/228 (69.30%); 69 excluded, one withheld audio. Backup counts are separate. Missing ZIP tail unresolved.
