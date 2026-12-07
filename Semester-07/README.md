@@ -1,6 +1,6 @@
 # Semester 07 / সপ্তম সেমিস্টার
 
-Curated public academic study archive. Batch 01 covers a verified recoverable portion of the supplied incomplete ZIP. Current count (Batch 15): 269 unique top-level sources, 189 public independent representations, 21 non-public private backups, 59 excluded/withheld without backup, zero initial screening pending. Both original CSVs remain link-only but are represented by quality audits. 50 duplicate entries excluded from the complete outer ZIP denominator. Full outer ZIP count is now verified in Batch 13 (319 regular entries, 269 unique contents); nested archive contents are separate.
+Curated public academic study archive. Batch 01 covers a verified recoverable portion of the supplied incomplete ZIP. Current count (Batch 16): 269 unique top-level sources, 189 public independent representations, 22 non-public private backups, 58 excluded/withheld without backup, zero initial screening pending. Both original CSVs remain link-only but are represented by quality audits. 50 duplicate entries excluded from the complete outer ZIP denominator. Full outer ZIP count is now verified in Batch 13 (319 regular entries, 269 unique contents); nested archive contents are separate.
 
 ## Course sections
 
@@ -257,3 +257,7 @@ Three independent study guides from old assessment topics; [two-stage plan](BATC
 - [Session assignment: shop interface](Web-Programming/Source-Review/Session-Assignment/Shop-Page-Review.md)
 - [Session assignment: account creation](Web-Programming/Source-Review/Session-Assignment/Signup-Review.md)
 - [Online Ticket Booking: implementation archive review](Operating-Systems-Lab/Group-Project/Online-Ticket-Booking-Archive-Implementation-Review.md)
+
+## Batch 16 — private retention of outer and nested sources
+
+[59 outer and 37 nested source retention review](BATCH-16-PRIVATE-BACKUP-REVIEW.md). Full outer ZIP CRC checked, 269 unique contents reconfirmed. One outer CSS and 13 additional nested C++ source/header/build/configuration items preserved byte-identically in a verified owner-only Drive ZIP. No logs, credentials, compiled files, private portraits or copyrighted textbook transferred. No code executed or new public source version added. Current outer: 189/269 public (70.26%), 22 non-public private backups, 58 excluded/withheld without backup, zero pending initial screening. Combined outer coverage 211/269 (78.44%). Separate nested set: 13/37 privately backed up, 24 not transferred. The two earlier private backups remain verified. No private destination link published.
