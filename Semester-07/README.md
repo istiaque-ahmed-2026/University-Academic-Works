@@ -1,6 +1,6 @@
 # Semester 07 / সপ্তম সেমিস্টার
 
-Curated public academic study archive. Batch 01 covers a verified recoverable portion of the supplied incomplete ZIP. Current count (Batch 06): 228 unique recovered items, 142 public study summaries/reviews, 27 excluded, 59 awaiting review. 35 duplicate entries excluded from unique denominator. Full archive count is unknown.
+Curated public academic study archive. Batch 01 covers a verified recoverable portion of the supplied incomplete ZIP. Current count (Batch 07): 228 unique recovered items, 149 public study summaries/reviews, 76 excluded, 2 link-only, 1 awaiting review. 35 duplicate entries excluded from unique denominator. Full archive count is unknown.
 
 ## Course sections
 
@@ -173,3 +173,15 @@ Remaining materials provisionally include Operating Systems theory, DBMS and web
 - [Food waste EDA notebook](Course-Unverified/Statistics-and-Data-Analysis/Notebook-Review/notebook-syeda-1.md)
 - [Global air pollution EDA notebook](Course-Unverified/Statistics-and-Data-Analysis/Notebook-Review/notebookdf85f11f08.md)
 - [VS Code C build task](Operating-Systems-Lab/Configuration-Review/tasks.md)
+
+## Batch 07
+
+Seven image-based independent notes, 49 exclusions, two source-link-only CSVs and one pending WAV. All nine nested archives inventoried separately; no raw image or dataset published. [Detailed review](BATCH-07-REVIEW.md).
+
+- [Bookstore ER model: classroom whiteboard](CSE-2301-Database-Management-System/Teacher-Provided-Materials/Bookstore-Whiteboard-ER-Overview.md)
+- [Ticket booking: ER diagram overview](CSE-2301-Database-Management-System/Group-Project/Ticket-Booking-ER-Diagram-Review.md)
+- [Ticket booking: module map](CSE-2301-Database-Management-System/Group-Project/Ticket-Booking-Module-Map.md)
+- [Round Robin: C++ screenshot review](Operating-Systems-Lab/Source-Review/Round-Robin-CPP-Screenshot-Overview.md)
+- [Student CRUD: flow overview](Web-Programming/Source-Review/Student-CRUD-Flow-Overview.md)
+- [Race condition: shared-value trace](Operating-Systems/Study-Notes/Race-Condition-Trace-Overview.md)
+- [Mutual exclusion: handwritten solution overview](Operating-Systems/Study-Notes/Mutual-Exclusion-Handwritten-Photo-Overview.md)

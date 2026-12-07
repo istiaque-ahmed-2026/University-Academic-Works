@@ -173,3 +173,18 @@ Two alternate ticket-booking dumps excluded because their schema is represented 
 - New folder/Lab Task 1 - 4/Task 1/.vscode/tasks.json (bd66a31907f9): [VS Code C build task](Operating-Systems-Lab/Configuration-Review/tasks.md); archive reference, original authorship and redistribution rights unverified.
 
 Five redundant source variants excluded; see ledger for comparisons. No original PHP, CSS, notebook code/output, credentials or records reproduced. Notebook sources are reference work, not asserted to be repository-owner work. Current 142 represented, 27 excluded, 59 pending.
+
+## Batch 07 / সপ্তম ব্যাচ
+
+- IMG_20251027_133118.jpg (6be7bec0e5fb): Classroom teaching diagram; individual instructor/diagram author unverified. [Independent note](CSE-2301-Database-Management-System/Teacher-Provided-Materials/Bookstore-Whiteboard-ER-Overview.md).
+- Blank diagram (2).png (3e2634c65f17): Archived project design; group authorship and rights unverified. [Independent note](CSE-2301-Database-Management-System/Group-Project/Ticket-Booking-ER-Diagram-Review.md).
+- Blank diagram (3).png (efdf98341756): Archived project design; group authorship and rights unverified. [Independent note](CSE-2301-Database-Management-System/Group-Project/Ticket-Booking-Module-Map.md).
+- code.png (d3f6a80d2850): Archived code illustration; original author unverified. [Independent note](Operating-Systems-Lab/Source-Review/Round-Robin-CPP-Screenshot-Overview.md).
+- CRUD/CRUD/Code Flow.PNG (1636baca6209): Archived flow illustration; original author unverified. [Independent note](Web-Programming/Source-Review/Student-CRUD-Flow-Overview.md).
+- download.png (dd7ef14dfdf9): Archived handwritten study illustration; author unverified. [Independent note](Operating-Systems/Study-Notes/Race-Condition-Trace-Overview.md).
+- WhatsApp study-note photo (2025-12-16; filename suffix omitted) (25ab2ae15463): Archived handwritten study-note photograph; author unverified. [Independent note](Operating-Systems/Study-Notes/Mutual-Exclusion-Handwritten-Photo-Overview.md).
+
+- Food Waste data and research - by country.csv (563a4c78cd10): 214 data rows, 12 fields: country/region, combined and sector estimates in per-capita/tonnes units, confidence, source and M49 code. Possible upstream [UNEP Food Waste Index Report 2021 appendix](https://wedocs.unep.org/items/8f137352-b90e-4340-9f07-61991ca6bd21/full); [official report](https://wedocs.unep.org/items/9f033472-298d-434f-b612-e29e329c721a). A [third-party project](https://github.com/Gkkumar2/Food-waste-and-research) reports the same filename and 214 country/territory entries. Exact CSV producer, license and bytes not verified; no rows published.
+- global air pollution dataset.csv (e1fc6e682edb): 23,463 data rows, 12 fields: country/city plus overall, CO, ozone, NO2 and PM2.5 AQI values/categories. Candidate publisher [Hasib Al Muzdadid on Kaggle](https://www.kaggle.com/datasets/hasibalmuzdadid/global-air-pollution-dataset). Direct page yielded no readable license text; [secondary project](https://github.com/Kumarimegha64/Global-Air-Pollution) reports matching dimensions. No exact archived byte or license match; no rows published.
+
+[Detailed image, nested archive and license dispositions](BATCH-07-REVIEW.md). No original images, archives, CSV rows, administrative records or audio published. Current 149 represented, 76 excluded, 2 link-only, 1 pending.

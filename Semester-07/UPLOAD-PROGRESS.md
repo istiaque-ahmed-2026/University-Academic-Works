@@ -321,3 +321,25 @@ Re-inspected the available ZIP (328,581,120 bytes). Local-header recovery yielde
 Publication coverage: 142/228 = 62.28%; review coverage: 169/228 = 74.12%. All recovered PHP, CSS, IPYNB and JSON items now have a disposition. The remaining items include images, documents, external CSVs, nested archives and other formats. The full semester total remains unknown because the archive is truncated; internal files of nested archives are outside this denominator. Course placement of the web and EDA materials remains provisional where no verified course code is available. Group and third-party work is not claimed as personal work. Next: remaining documents/images, dataset provenance and licenses, nested archive inventories; keep the original 228-item denominator separate from any newly identified inner files.
 
 বাংলা: ৭০টি উৎসের ৬৫টির স্বাধীন পর্যালোচনা প্রকাশ, পাঁচটি অতিরিক্ত সংস্করণ বাদ। মোট ১৪২টি প্রকাশিত, ২৭টি বাদ, ৫৯টি বাকি। মূল ZIP অসম্পূর্ণ; ভিতরের nested archive আলাদা হিসাব।
+
+## Batch 07 — remaining images, nested archives and dataset review
+
+[Complete per-file disposition and source evidence](BATCH-07-REVIEW.md). 59 remaining top-level files triaged: 7 independent notes, 49 new exclusions, 2 link-only datasets, 1 WAV pending actual content/rights review. All 46 images visually inspected, 9 nested archives opened (67 inner files, 55 already present, 12 new-hash promotional/design images outside top-level count), 2 CSV headers and row counts inspected, exam workbook inspected, WAV header inspected only. No original files reproduced.
+
+| Status | Count |
+| --- | ---: |
+| Unique recovered sources | 228 |
+| Previously represented | 142 |
+| New independent notes | 7 |
+| Total represented | 149 |
+| Exact original uploads | 0 |
+| Previously excluded | 27 |
+| Newly excluded | 49 |
+| Total excluded | 76 |
+| Source-link-only | 2 |
+| Remaining awaiting review | 1 |
+| Disposition assigned | 227 |
+
+Publication coverage: 149/228 = 65.35%; disposition coverage: 227/228 = 99.56%. 79 not uploaded in total. One pending WAV requires content, voice and rights evidence; incomplete ZIP tail unknown. New nested-design contents not included in denominator. No PDF/DOCX remain in recovered set.
+
+বাংলা: নতুন সাতটি স্বাধীন নোট, ৪৯টি বাদ, দুটির শুধু উৎস লিংক, একটি অডিওর পূর্ণ যাচাই বাকি। মোট ১৪৯টি প্রকাশিত, ৭৬টি বাদ, দুটি শুধু লিংক, একটি বাকি।
