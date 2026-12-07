@@ -65,8 +65,10 @@ Batch 8 completed following the owner's confirmation of instructor and group per
 
 ## Semester 07
 
-[Semester 07 overview](Semester-07/README.md) | [Upload ledger](Semester-07/UPLOAD-PROGRESS.md). Batch 09: 155 of 228 recoverable unique items represented (67.98%), 72 excluded, 1 audio withheld, 0 unassigned. Both raw CSVs remain link-only and have independent audits. Supplied ZIP is incomplete; full archive count remains unknown.
+[Semester 07 overview](Semester-07/README.md) | [Upload ledger](Semester-07/UPLOAD-PROGRESS.md). Batch 10: 158 of 228 recoverable unique items represented (69.30%), 69 excluded, 1 audio withheld, 0 unassigned. Both raw CSVs remain link-only and have independent audits. Supplied ZIP is incomplete; full archive count remains unknown.
 
 [Semester 07 Batch 08 final review](Semester-07/BATCH-08-FINAL-REVIEW.md): 228/228 top-level publication dispositions assigned; the WAV is withheld because content and rights are unverified. Complete ZIP tail still unavailable. No new source versions published in Batch 08.
 
 [Semester 07 Batch 09 remaining-files inventory and action plan](Semester-07/BATCH-09-REMAINING-FILES-PLAN.md): six additional independent notes published; original ZIP tail remains unavailable.
+
+[Semester 07 Batch 10 two-stage plan](Semester-07/BATCH-10-TWO-STAGE-PLAN.md): three new guides; remaining 70 source items reviewed for retention, stage 2 awaiting owner approval.

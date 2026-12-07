@@ -364,3 +364,7 @@ Publication coverage: 149/228 = 65.35%; disposition coverage: 227/228 = 99.56%. 
 - [Lost updates and the balance invariant](CSE-2301-Database-Management-System/Study-Notes/Annotated-Transaction-Schedules/04-Lost-Update-Annotation-Review.md) (1c031f480892)
 - [Food waste dataset: dictionary and quality audit](Course-Unverified/Statistics-and-Data-Analysis/Dataset-Review/Food-Waste-Country-Data-Quality.md) (563a4c78cd10)
 - [Global air pollution dataset: dictionary and quality audit](Course-Unverified/Statistics-and-Data-Analysis/Dataset-Review/Global-Air-Pollution-Data-Quality.md) (e1fc6e682edb)
+
+## Batch 10 — stage 1
+
+[73-item inventory and two-stage plan](BATCH-10-TWO-STAGE-PLAN.md). Three prior assessment exclusions now represented by independent learning guides; original questions and screenshots remain withheld. 158/228 represented (69.30%), 69 excluded, 1 audio withheld, 0 unassigned. Stage 2 awaits owner approval; no private backup performed. Missing ZIP tail still unknown.

@@ -203,3 +203,11 @@ Four annotated publisher slide images (Database System Concepts, 7th edition; Si
 - [Lost updates and the balance invariant](CSE-2301-Database-Management-System/Study-Notes/Annotated-Transaction-Schedules/04-Lost-Update-Annotation-Review.md) (1c031f480892)
 - [Food waste dataset: dictionary and quality audit](Course-Unverified/Statistics-and-Data-Analysis/Dataset-Review/Food-Waste-Country-Data-Quality.md) (563a4c78cd10)
 - [Global air pollution dataset: dictionary and quality audit](Course-Unverified/Statistics-and-Data-Analysis/Dataset-Review/Global-Air-Pollution-Data-Quality.md) (e1fc6e682edb)
+
+## Batch 10
+
+- Assignment 2.pdf; ULAB School of Science and Engineering, Physics II (PHY1301/0533-014-1301), Fall 2025. Original instructor not identified. (6280436d4c79): [Independent guide](Course-Unverified/Physics/Study-Notes/Relativity-and-Photon-Interactions-Practice.md).
+- Web Lab Section 02 Final Question.pdf; CSE3120 Web Programming Lab, Section 02; original instructor not identified. (0821eeb10b2d): [Independent guide](Web-Programming/Study-Notes/Form-Processing-and-Derived-Fields.md).
+- Web Lab Section 02 Final Question - Make Up.pdf; CSE3120 Web Programming Lab, Section 02; original instructor not identified. (275df27ae05a): [Independent guide](Web-Programming/Study-Notes/Date-Input-and-Deterministic-Hashing.md).
+
+Original assessment rights unverified. Textbook credit: Walker, Halliday, Resnick, Fundamentals of Physics Extended, 10th edition, Wiley (2014), ISBN 978-1-118-23072-5; original not republished.
