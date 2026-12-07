@@ -1,0 +1,6 @@
+Source: Diagrams.pdf (supplied private review archive).
+Publication type: newly written summary or selected planning table, not the original document.
+Attribution: respective project team or reference author; the owner reports permission for instructor and group documents, not independently verified. Third-party imagery and complete documents are not redistributed.
+
+The three-page diagram document presents the system through use-case, activity and class diagrams. The use-case diagram distinguishes guest, buyer, seller and admin roles. Guests discover items, buyers use cart and order functions, sellers maintain listings, and administrators manage users and listings. Separate activity diagrams depict role-based workflows; the class diagram organizes the design into related entities. These are design artifacts and not evidence that all features were implemented. Original diagrams are not reproduced.
+বাংলা: ইউজ কেস, অ্যাক্টিভিটি ও ক্লাস ডায়াগ্রামের মাধ্যমে ব্যবহারকারীর ভূমিকা, কার্যপ্রবাহ ও সিস্টেমের কাঠামো দেখানো হয়েছে।

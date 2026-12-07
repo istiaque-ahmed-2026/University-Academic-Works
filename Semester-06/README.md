@@ -7,12 +7,12 @@ The supplied sixth-semester archive contains 2,799 file entries and 412 unique b
 | [CSE 2201 — Algorithms](CSE-2201-Algorithms/README.md) | 2 | 2 | 0 |
 | [CSE 2202 — Algorithm Lab](CSE-2202-Algorithm-Lab/README.md) | 1 | 1 | 0 |
 | [CSE 2203 — Computer Organization and Architecture](CSE-2203-Computer-Organization-and-Architecture/README.md) | 12 | 10 | 2 |
-| [CSE 2200 — Design Project I](CSE-2200-Design-Project-I/README.md) | 53 | 32 | 21 |
+| [CSE 2200 — Design Project I](CSE-2200-Design-Project-I/README.md) | 53 | 38 | 15 |
 | [History (course code unverified)](Course-Unverified/History/README.md) | 6 | 6 | 0 |
-| [Statistics and Data Analysis (course code unverified)](Course-Unverified/Statistics-and-Data-Analysis/README.md) | 13 | 9 | 4 |
+| [Statistics and Data Analysis (course code unverified)](Course-Unverified/Statistics-and-Data-Analysis/README.md) | 13 | 11 | 2 |
 | [Other training and references](Course-Unverified/Other-Training-and-References/README.md) | 3 | 2 | 1 |
 | [Unclassified materials](Course-Unverified/Unclassified/README.md) | 3 | 0 | 3 |
-| Total | 93 | 62 | 31 |
+| Total | 93 | 70 | 23 |
 
 [Upload progress / আপলোডের অগ্রগতি](UPLOAD-PROGRESS.md)
 
@@ -46,3 +46,11 @@ Remaining: Design Project I 46 (including 39 Java project files); Architecture 2
 [CraftCycle source files](CSE-2200-Design-Project-I/CraftCycle-Source-Review/README.md)
 
 **62 / 93 represented; 31 pending.** Remaining: Design Project I 21 (14 images and seven other documents), Architecture 2, Statistics 4, training reference 1, unclassified 3. / ৯৩টির ৬২টি, বাকি ৩১টি।
+
+## Batch 06 / ষষ্ঠ ব্যাচ
+
+Eight public text versions: six Design Project I items and two group salary-report variants. Seven are newly written summaries and one is a selected planning table. They are not full original files. Group/instructor permission is owner-reported; third-party images, datasets and templates are not redistributed. / আটটি প্রকাশযোগ্য টেক্সট সংস্করণ: ডিজাইন প্রজেক্টের ছয়টি ও দলীয় বেতন রিপোর্টের দুটি। সাতটি সারাংশ ও একটি পরিকল্পনা টেবিল; মূল পূর্ণ নথি নয়।
+
+[License and source review / লাইসেন্স ও উৎস যাচাই](BATCH-06-LICENSE-REVIEW.md)
+
+**70 / 93 represented; 23 pending.** Remaining: 14 CraftCycle images, one blank workbook, two alternate lecture ODP files, two CSV datasets, one IEEE template and three unclassified items. / ৯৩টির ৭০টির সংস্করণ আছে; বাকি ২৩। পর্যালোচনা রিপোর্ট আপলোডের সংখ্যা হিসেবে ধরা হয়নি।

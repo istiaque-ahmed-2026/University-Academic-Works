@@ -1,0 +1,6 @@
+Source: chart.pdf (supplied private review archive).
+Publication type: newly written summary or selected planning table, not the original document.
+Attribution: respective project team or reference author; the owner reports permission for instructor and group documents, not independently verified. Third-party imagery and complete documents are not redistributed.
+
+The PDF includes a draft task schedule, a revised task presentation and a chart. The draft allocates seven days to setup, fourteen to login design and seven to each subsequent stage; it repeats cart and checkout tasks. The revised chart uses seven phases: setup, login, product display, cart, admin, testing and final documentation. It is a proposed schedule, not proof of completion. Specific historical dates and original graphics are omitted.
+বাংলা: খসড়া ও সংশোধিত Gantt পরিকল্পনার সারাংশ। লগইনের জন্য ১৪ দিন এবং অন্যান্য ধাপের জন্য সাত দিনের পরিকল্পনা; খসড়ায় কার্ট অংশ পুনরাবৃত্ত।

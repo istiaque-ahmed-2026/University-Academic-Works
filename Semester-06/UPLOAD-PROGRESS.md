@@ -2,7 +2,7 @@
 
 The supplied sixth-semester archive contains 2,799 file entries and 412 unique byte hashes (2,387 repeated entries). The curated private review set contains 93 files; 2,706 entries are outside the selection, including repeated/older project snapshots, compiled code, account data, routine, certificate and nested backups. This is selection accounting, not a claim that each excluded file is an exact duplicate. Original archive remains unchanged. / আর্কাইভে ২,৭৯৯টি ফাইল এন্ট্রি, ৪১২টি পৃথক hash; ২,৩৮৭টি পুনরাবৃত্তি। ব্যক্তিগত পর্যালোচনার জন্য ৯৩টি রাখা হয়েছে। পুরোনো সংস্করণ, compiled file, অ্যাকাউন্ট ডেটা, রুটিন, সার্টিফিকেট ও অন্যান্য বাদসহ ২,৭০৬টি নির্বাচনের বাইরে। সব বাদ দেওয়া ফাইল ডুপ্লিকেট নয়। মূল আর্কাইভ অপরিবর্তিত।
 
-**Current: 62 / 93 source items represented. 31 pending. 15 byte-identical originals; 47 modified public versions (including 18 newly written condensed summaries).**
+**Current: 70 / 93 source items represented. 23 pending. 15 byte-identical originals; 55 public versions, including 25 newly written condensed summaries.**
 
 Batch 01 checkpoint: 4 published, 89 pending.
 
@@ -11,12 +11,12 @@ Batch 01 checkpoint: 4 published, 89 pending.
 | [CSE 2201 — Algorithms](CSE-2201-Algorithms/README.md) | 2 | 2 | 0 |
 | [CSE 2202 — Algorithm Lab](CSE-2202-Algorithm-Lab/README.md) | 1 | 1 | 0 |
 | [CSE 2203 — Computer Organization and Architecture](CSE-2203-Computer-Organization-and-Architecture/README.md) | 12 | 10 | 2 |
-| [CSE 2200 — Design Project I](CSE-2200-Design-Project-I/README.md) | 53 | 32 | 21 |
+| [CSE 2200 — Design Project I](CSE-2200-Design-Project-I/README.md) | 53 | 38 | 15 |
 | [History (course code unverified)](Course-Unverified/History/README.md) | 6 | 6 | 0 |
-| [Statistics and Data Analysis (course code unverified)](Course-Unverified/Statistics-and-Data-Analysis/README.md) | 13 | 9 | 4 |
+| [Statistics and Data Analysis (course code unverified)](Course-Unverified/Statistics-and-Data-Analysis/README.md) | 13 | 11 | 2 |
 | [Other training and references](Course-Unverified/Other-Training-and-References/README.md) | 3 | 2 | 1 |
 | [Unclassified materials](Course-Unverified/Unclassified/README.md) | 3 | 0 | 3 |
-| Total | 93 | 62 | 31 |
+| Total | 93 | 70 | 23 |
 
 ## Batch 01 / প্রথম ব্যাচ
 
@@ -118,3 +118,20 @@ Remaining: Design Project I 46 (including 39 Java project files); Architecture 2
 - [nbproject/genfiles.properties](CSE-2200-Design-Project-I/CraftCycle-Source-Review/nbproject/genfiles.properties) (exact original)
 - [nbproject/project.properties](CSE-2200-Design-Project-I/CraftCycle-Source-Review/nbproject/project.properties) (exact original)
 - [nbproject/project.xml](CSE-2200-Design-Project-I/CraftCycle-Source-Review/nbproject/project.xml) (exact original)
+
+## Batch 06 / ষষ্ঠ ব্যাচ
+
+Eight public text versions: six Design Project I items and two group salary-report variants. Seven are newly written summaries and one is a selected planning table. They are not full original files. Group/instructor permission is owner-reported; third-party images, datasets and templates are not redistributed. / আটটি প্রকাশযোগ্য টেক্সট সংস্করণ: ডিজাইন প্রজেক্টের ছয়টি ও দলীয় বেতন রিপোর্টের দুটি। সাতটি সারাংশ ও একটি পরিকল্পনা টেবিল; মূল পূর্ণ নথি নয়।
+
+[License and source review / লাইসেন্স ও উৎস যাচাই](BATCH-06-LICENSE-REVIEW.md)
+
+**70 / 93 represented; 23 pending.** Remaining: 14 CraftCycle images, one blank workbook, two alternate lecture ODP files, two CSV datasets, one IEEE template and three unclassified items. / ৯৩টির ৭০টির সংস্করণ আছে; বাকি ২৩। পর্যালোচনা রিপোর্ট আপলোডের সংখ্যা হিসেবে ধরা হয়নি।
+
+- [CraftCycle-Report-PDF-Study-Summary.txt](CSE-2200-Design-Project-I/Group-Project/CraftCycle-Report-PDF-Study-Summary.txt) — CraftCycle.pdf
+- [Diagrams-PDF-Design-Overview.txt](CSE-2200-Design-Project-I/Project-Planning/Diagrams-PDF-Design-Overview.txt) — Diagrams.pdf
+- [Diagrams-DOCX-Design-Overview.txt](CSE-2200-Design-Project-I/Project-Planning/Diagrams-DOCX-Design-Overview.txt) — diagrams.docx
+- [Gantt-Draft-and-Revised-Summary.txt](CSE-2200-Design-Project-I/Project-Planning/Gantt-Draft-and-Revised-Summary.txt) — chart.pdf
+- [Planning-Workbook-01-Task-Table.txt](CSE-2200-Design-Project-I/Project-Planning/Planning-Workbook-01-Task-Table.txt) — Planning-Workbook-01.xlsx
+- [Pro-Market-Sample-Report-Overview.txt](CSE-2200-Design-Project-I/Reference-Materials/Pro-Market-Sample-Report-Overview.txt) — Design Project-I_Sample_Report.pdf
+- [Salary-Patterns-Group-3-PDF-Summary.txt](Course-Unverified/Statistics-and-Data-Analysis/Group-Project/Salary-Patterns-Group-3-PDF-Summary.txt) — Group 3.pdf
+- [Salary-Patterns-Final-SAT-PDF-Summary.txt](Course-Unverified/Statistics-and-Data-Analysis/Group-Project/Salary-Patterns-Final-SAT-PDF-Summary.txt) — final report_SAT.pdf

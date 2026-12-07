@@ -6,7 +6,7 @@ Study notes, dataset links, AI salary report, group EDA report versions, two ext
 
 পড়ার নোট, ডেটাসেট লিংক, AI চাকরির বেতন রিপোর্ট, দলীয় EDA, দুটি বাইরের CSV ডেটাসেট, নমুনা রিপোর্ট ও notebook। প্রকাশযোগ্য notebook থেকে আউটপুট ও অ্যাকাউন্ট মেটাডেটা বাদ। ডেটাসেট লাইসেন্স ও ফলাফল স্বাধীনভাবে যাচাই হয়নি।
 
-Selected source files: 13; published versions: 9; pending: 4. / নির্বাচিত 13, প্রকাশযোগ্য সংস্করণ 9, বাকি 4।
+Selected source files: 13; published versions: 11; pending: 2. / নির্বাচিত 13, প্রকাশযোগ্য সংস্করণ 11, বাকি 2।
 
 - [AI-Job-Trends-EDA-Public.ipynb](Notebook/AI-Job-Trends-EDA-Public.ipynb)
 - [Dataset-Source-Links-Public.txt](Study-Notes/Dataset-Source-Links-Public.txt)
@@ -40,3 +40,12 @@ Group salary report and a separate group's sample EDA report are represented by 
 - [Sample-EDA-Report-Overview.txt](Reference-Materials/Sample-EDA-Report-Overview.txt) — source: Sample project.pdf (new summary)
 
 Batch 04 publishes newly written summaries only. Counts represent selected source items with a corresponding public note, not original documents uploaded. Group and instructor material is not claimed as personal work; full source files, dataset records and project assets remain unpublished. / চতুর্থ ব্যাচে শুধু নতুন করে লেখা সারাংশ প্রকাশিত হয়েছে। এই সংখ্যা উৎস ফাইলের সঙ্গে সম্পর্কিত প্রকাশযোগ্য নোটের হিসাব, মূল নথি আপলোডের হিসাব নয়। দলীয় ও শিক্ষকের কাজ নিজের কাজ হিসেবে দাবি করা হয়নি।
+
+## Batch 06 / ষষ্ঠ ব্যাচ
+
+- [Salary-Patterns-Group-3-PDF-Summary.txt](Group-Project/Salary-Patterns-Group-3-PDF-Summary.txt) — Group 3.pdf
+- [Salary-Patterns-Final-SAT-PDF-Summary.txt](Group-Project/Salary-Patterns-Final-SAT-PDF-Summary.txt) — final report_SAT.pdf
+
+Eight public text versions: six Design Project I items and two group salary-report variants. Seven are newly written summaries and one is a selected planning table. They are not full original files. Group/instructor permission is owner-reported; third-party images, datasets and templates are not redistributed. / আটটি প্রকাশযোগ্য টেক্সট সংস্করণ: ডিজাইন প্রজেক্টের ছয়টি ও দলীয় বেতন রিপোর্টের দুটি। সাতটি সারাংশ ও একটি পরিকল্পনা টেবিল; মূল পূর্ণ নথি নয়।
+
+Remaining 2: external CSV datasets; licenses and archived version identity unconfirmed. / বাকি দুটি CSV; লাইসেন্স ও সংস্করণ নিশ্চিত নয়।

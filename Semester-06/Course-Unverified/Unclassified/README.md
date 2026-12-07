@@ -11,3 +11,7 @@ Selected source files: 3; published versions: 0; pending: 3. / নির্ব�
 No original or public file version uploaded yet. / এখনো কোনো ফাইলের প্রকাশযোগ্য সংস্করণ আপলোড হয়নি।
 
 Course placement is based on the archive and document headings. Teacher/group work and external resources are not claimed as personal work. Files pending publication remain in the private review archive. / প্রদত্ত আর্কাইভ ও নথির শিরোনাম অনুসারে কোর্স সাজানো হয়েছে। শিক্ষক, দলীয় ও বাইরের কাজ নিজের কাজ হিসেবে দাবি করা হয়নি।
+
+## Batch 06 review / ষষ্ঠ ব্যাচ পর্যালোচনা
+
+Review identified a code screenshot, experience-level plot and scanned assessment material; provenance remains unresolved. No originals published. / কোড স্ক্রিনশট, চার্ট ও স্ক্যান করা প্রশ্নপত্র; উৎস নিশ্চিত নয়।

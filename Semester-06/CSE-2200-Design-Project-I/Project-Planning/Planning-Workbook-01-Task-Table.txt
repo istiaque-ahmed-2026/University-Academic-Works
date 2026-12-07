@@ -1,0 +1,16 @@
+Source: Planning-Workbook-01.xlsx (supplied private review archive).
+Publication type: newly written summary or selected planning table, not the original document.
+Attribution: respective project team or reference author; the owner reports permission for instructor and group documents, not independently verified. Third-party imagery and complete documents are not redistributed.
+
+The workbook has one sheet with seven task rows and four columns. Below are the archived task names paraphrased and their stored duration values, in days. Dates and workbook metadata are omitted. Durations use the values in this workbook, which differ by one day from the elapsed-duration figures in the chart PDF.
+
+Task | Stored duration (days)
+Tool selection and setup | 8
+Login system design | 15
+Product upload and display | 8
+Cart and checkout | 8
+Admin panel | 8
+Testing and debugging | 8
+Final polish and guide | 8
+
+বাংলা: এক শিটে সাতটি পরিকল্পিত কাজের সময়কাল। মূল ওয়ার্কবুকের duration মান অপরিবর্তিত রাখা হয়েছে; তারিখ ও মেটাডেটা বাদ।

@@ -6,7 +6,7 @@ CraftCycle group report (DOCX/PDF), presentation, ten planning files, sample rep
 
 CraftCycle গ্রুপ রিপোর্ট, প্রেজেন্টেশন, দশটি পরিকল্পনা নথি, নমুনা রিপোর্ট ও সর্বশেষ নম্বরযুক্ত Java Swing সংস্করণ ২০ থেকে ৩৯টি ফাইল। পুরোনো সংস্করণ, compiled class, অ্যাকাউন্ট ডেটা ও স্থানীয় ব্যক্তিগত সেটিং বাদ। গ্রুপের অনুমতি, ছবি ও সোর্সের গোপনীয়তা যাচাই বাকি; কোড চালিয়ে পরীক্ষা হয়নি।
 
-Selected source files: 53; published versions: 32; pending: 21. / নির্বাচিত 53, প্রকাশযোগ্য সংস্করণ 32, বাকি 21।
+Selected source files: 53; published versions: 38; pending: 15. / নির্বাচিত 53, প্রকাশযোগ্য সংস্করণ 38, বাকি 15।
 
 
 
@@ -29,3 +29,16 @@ Batch 04 publishes newly written summaries only. Counts represent selected sourc
 ## Batch 05 / পঞ্চম ব্যাচ
 
 [CraftCycle source review](CraftCycle-Source-Review/README.md) — 25 Java, form and build/configuration files, 15 exact and 10 modified public copies. Compiled with javac 21; GUI and NetBeans build untested. Group source permission reported by owner. Fourteen images and seven other selected planning/report/reference documents remain pending. / ২৫টি সোর্স ও কনফিগারেশন ফাইল; ১৫টি হুবহু মূল ও ১০টি পরিবর্তিত। Java 21 কম্পাইল সফল; GUI ও NetBeans build পরীক্ষা হয়নি। ১৪টি ছবি ও সাতটি অন্যান্য নথি বাকি।
+
+## Batch 06 / ষষ্ঠ ব্যাচ
+
+- [CraftCycle-Report-PDF-Study-Summary.txt](Group-Project/CraftCycle-Report-PDF-Study-Summary.txt) — CraftCycle.pdf
+- [Diagrams-PDF-Design-Overview.txt](Project-Planning/Diagrams-PDF-Design-Overview.txt) — Diagrams.pdf
+- [Diagrams-DOCX-Design-Overview.txt](Project-Planning/Diagrams-DOCX-Design-Overview.txt) — diagrams.docx
+- [Gantt-Draft-and-Revised-Summary.txt](Project-Planning/Gantt-Draft-and-Revised-Summary.txt) — chart.pdf
+- [Planning-Workbook-01-Task-Table.txt](Project-Planning/Planning-Workbook-01-Task-Table.txt) — Planning-Workbook-01.xlsx
+- [Pro-Market-Sample-Report-Overview.txt](Reference-Materials/Pro-Market-Sample-Report-Overview.txt) — Design Project-I_Sample_Report.pdf
+
+Eight public text versions: six Design Project I items and two group salary-report variants. Seven are newly written summaries and one is a selected planning table. They are not full original files. Group/instructor permission is owner-reported; third-party images, datasets and templates are not redistributed. / আটটি প্রকাশযোগ্য টেক্সট সংস্করণ: ডিজাইন প্রজেক্টের ছয়টি ও দলীয় বেতন রিপোর্টের দুটি। সাতটি সারাংশ ও একটি পরিকল্পনা টেবিল; মূল পূর্ণ নথি নয়।
+
+Remaining 15: 14 unlicensed/unverified images and one blank workbook. / বাকি ১৫: ১৪টি ছবি এবং একটি খালি ওয়ার্কবুক।

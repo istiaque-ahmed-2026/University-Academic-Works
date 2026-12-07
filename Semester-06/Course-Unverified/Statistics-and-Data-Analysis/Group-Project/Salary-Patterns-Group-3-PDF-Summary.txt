@@ -1,0 +1,6 @@
+Source: Group 3.pdf (supplied private review archive).
+Publication type: newly written summary or selected planning table, not the original document.
+Attribution: respective project team or reference author; the owner reports permission for instructor and group documents, not independently verified. Third-party imagery and complete documents are not redistributed.
+
+This PDF version of the group salary study describes exploratory analysis of AI/ML compensation using work year, experience, job title, employment type, salary, remote-work ratio and employer characteristics. The group compares distributions and categories through charts; the contribution section describes separate roles for visualization, data management, writing and presentation. Findings are historical interpretations, not independently replicated. No original charts, member names, identifiers, individual records or long extracts are included.
+বাংলা: দলীয় EDA রিপোর্টের PDF সংস্করণে বেতন, অভিজ্ঞতা, পদ, রিমোট কাজ ও প্রতিষ্ঠানের বৈশিষ্ট্য তুলনা করা হয়েছে। সদস্যদের পরিচয় ও মূল চার্ট বাদ।

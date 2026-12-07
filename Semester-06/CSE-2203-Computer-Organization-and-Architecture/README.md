@@ -35,3 +35,7 @@ Three independent lecture study notes. Two additional Lecture 19 ODP files have 
 - [Lecture-19-Independent-Study-Note.txt](Teacher-Provided-Materials/Lecture-19-Independent-Study-Note.txt) — source: Lecture 19_Instruction Format.pdf (new summary)
 
 Batch 04 publishes newly written summaries only. Counts represent selected source items with a corresponding public note, not original documents uploaded. Group and instructor material is not claimed as personal work; full source files, dataset records and project assets remain unpublished. / চতুর্থ ব্যাচে শুধু নতুন করে লেখা সারাংশ প্রকাশিত হয়েছে। এই সংখ্যা উৎস ফাইলের সঙ্গে সম্পর্কিত প্রকাশযোগ্য নোটের হিসাব, মূল নথি আপলোডের হিসাব নয়। দলীয় ও শিক্ষকের কাজ নিজের কাজ হিসেবে দাবি করা হয়নি।
+
+## Batch 06 review / ষষ্ঠ ব্যাচ পর্যালোচনা
+
+Both remaining ODP files have identical content.xml, and their lesson is already represented by Lecture-19-Independent-Study-Note.txt. No separate duplicate note counted. / একই লেকচারের দুই ODP; নতুন ডুপ্লিকেট নোট গণনা করা হয়নি।

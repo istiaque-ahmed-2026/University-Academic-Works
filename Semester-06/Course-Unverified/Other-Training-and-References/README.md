@@ -20,3 +20,7 @@ Two independent training study notes. The IEEE template remains pending; the ori
 - [Module-02-Prompt-Engineering-Study-Note.txt](Reference-Materials/Module-02-Prompt-Engineering-Study-Note.txt) — source: AI + Prompt Engineer_ Module-2_Hands-on-1.pdf (new summary)
 
 Batch 04 publishes newly written summaries only. Counts represent selected source items with a corresponding public note, not original documents uploaded. Group and instructor material is not claimed as personal work; full source files, dataset records and project assets remain unpublished. / চতুর্থ ব্যাচে শুধু নতুন করে লেখা সারাংশ প্রকাশিত হয়েছে। এই সংখ্যা উৎস ফাইলের সঙ্গে সম্পর্কিত প্রকাশযোগ্য নোটের হিসাব, মূল নথি আপলোডের হিসাব নয়। দলীয় ও শিক্ষকের কাজ নিজের কাজ হিসেবে দাবি করা হয়নি।
+
+## Batch 06 review / ষষ্ঠ ব্যাচ পর্যালোচনা
+
+[Official IEEE conference author resources](https://events.ieee.org/planning-basics/ieee-conference-publications/publishing-information-for-ieee-conference-authors/) — link only; original template not redistributed. / IEEE-এর অফিসিয়াল রেফারেন্স লিংক, মূল টেমপ্লেট প্রকাশ হয়নি।

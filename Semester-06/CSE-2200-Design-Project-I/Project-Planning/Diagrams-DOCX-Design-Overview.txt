@@ -1,0 +1,6 @@
+Source: diagrams.docx (supplied private review archive).
+Publication type: newly written summary or selected planning table, not the original document.
+Attribution: respective project team or reference author; the owner reports permission for instructor and group documents, not independently verified. Third-party imagery and complete documents are not redistributed.
+
+The editable diagram document contains headings for use-case, activity and class diagrams and four embedded illustrations. The use-case image depicts account access, browsing and search, buyer cart and checkout, seller listing management, and admin oversight. It belongs to the same group design as the PDF diagram document. The embedded images and original metadata are omitted; this text is a newly written companion description.
+বাংলা: সম্পাদনাযোগ্য নথিতে চারটি সংযুক্ত ডায়াগ্রাম ছবি রয়েছে। ব্যবহারকারী ভূমিকা, পণ্য অনুসন্ধান, কার্ট, বিক্রেতা ও প্রশাসনিক ব্যবস্থাপনার পরিকল্পনা রয়েছে।

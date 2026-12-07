@@ -1,0 +1,6 @@
+Source: CraftCycle.pdf (supplied private review archive).
+Publication type: newly written summary or selected planning table, not the original document.
+Attribution: respective project team or reference author; the owner reports permission for instructor and group documents, not independently verified. Third-party imagery and complete documents are not redistributed.
+
+The group report describes a marketplace supporting reuse of goods and small craft businesses. Its structure moves from problem definition and requirement collection to literature, specifications, system design, development methodology, project management and intended social benefits. The survey is used as motivation for planned functions; the design distinguishes guests, buyers, sellers and administrators. Its conclusion emphasizes economic, social and environmental aims, rather than demonstrating measured impact. This is the PDF companion of the group report already represented in Batch 04. No original illustrations, personal identifiers or unverified quotations are reproduced.
+বাংলা: দলীয় রিপোর্টে প্রয়োজন নির্ধারণ, নকশা, বাস্তবায়ন পরিকল্পনা ও পুনর্ব্যবহারভিত্তিক বাজারের সামাজিক লক্ষ্য আলোচনা করা হয়েছে। ফলাফল স্বাধীনভাবে যাচাই করা হয়নি।
