@@ -241,3 +241,18 @@ No new original or independent source representation published. Prior third-part
 - web development.docx (08da7c0cc431): CSE3120 Web Programming Lab section 2, submitted to Nasir Uddin Ahmed; student identity omitted. [Independent overview](Web-Programming/Group-Project/Ticket-Booking-Web-Lab-Report-Overview.md).
 
 Original permission unverified; seven exclusions in [review](BATCH-14-DOCUMENT-REVIEW.md). No originals or identifying student details published.
+
+## Batch 15
+
+- section2/index.php (3f5c356087c8): archived academic source, original authorship and redistribution license unverified. [Independent review](Web-Programming/Source-Review/Section-02/Form-Entry-Review.md).
+- section2/submit.php (622f06cccec3): archived academic source, original authorship and redistribution license unverified. [Independent review](Web-Programming/Source-Review/Section-02/Form-Submission-Review.md).
+- web programing 2/Session/index.php (4b70ca44bab1): archived academic source, original authorship and redistribution license unverified. [Independent review](Web-Programming/Source-Review/Session-Lab/Signin-Alternate-Overview.md).
+- web programing 2/session-assignment/db.php (107f521b60c8): archived academic source, original authorship and redistribution license unverified. [Independent review](Web-Programming/Source-Review/Session-Assignment/Database-Connection-Review.md).
+- web programing 2/session-assignment/home.php (5dd1dca91663): archived academic source, original authorship and redistribution license unverified. [Independent review](Web-Programming/Source-Review/Session-Assignment/Protected-Home-Review.md).
+- web programing 2/session-assignment/login.php (2841bbdb98cc): archived academic source, original authorship and redistribution license unverified. [Independent review](Web-Programming/Source-Review/Session-Assignment/Login-Review.md).
+- web programing 2/session-assignment/logout.php (2c80f5416f57): archived academic source, original authorship and redistribution license unverified. [Independent review](Web-Programming/Source-Review/Session-Assignment/Logout-Review.md).
+- web programing 2/session-assignment/shop.php (a26eb1a69f65): archived academic source, original authorship and redistribution license unverified. [Independent review](Web-Programming/Source-Review/Session-Assignment/Shop-Page-Review.md).
+- web programing 2/session-assignment/signup.php (a7de27d6e7cc): archived academic source, original authorship and redistribution license unverified. [Independent review](Web-Programming/Source-Review/Session-Assignment/Signup-Review.md).
+- os project backup/online-ticket-booking-system.zip (5374809b5430): archived academic source, original authorship and redistribution license unverified. [Independent review](Operating-Systems-Lab/Group-Project/Online-Ticket-Booking-Archive-Implementation-Review.md).
+
+See [nested inventory](BATCH-15-NESTED-PROJECT-REVIEW.md) for all 33 inner entries. No private data, credentials, commercial assets, binaries or original code republished.

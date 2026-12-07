@@ -1,6 +1,6 @@
 # Semester 07 / সপ্তম সেমিস্টার
 
-Curated public academic study archive. Batch 01 covers a verified recoverable portion of the supplied incomplete ZIP. Current count (Batch 14): 269 unique top-level sources, 179 public independent representations, 21 non-public private backups, 56 excluded/withheld without backup, 13 newly recovered pending review. Both original CSVs remain link-only but are represented by quality audits. 50 duplicate entries excluded from the complete outer ZIP denominator. Full outer ZIP count is now verified in Batch 13 (319 regular entries, 269 unique contents); nested archive contents are separate.
+Curated public academic study archive. Batch 01 covers a verified recoverable portion of the supplied incomplete ZIP. Current count (Batch 15): 269 unique top-level sources, 189 public independent representations, 21 non-public private backups, 59 excluded/withheld without backup, zero initial screening pending. Both original CSVs remain link-only but are represented by quality audits. 50 duplicate entries excluded from the complete outer ZIP denominator. Full outer ZIP count is now verified in Batch 13 (319 regular entries, 269 unique contents); nested archive contents are separate.
 
 ## Course sections
 
@@ -242,3 +242,18 @@ Three independent study guides from old assessment topics; [two-stage plan](BATC
 - [Database theory: revision map](CSE-2301-Database-Management-System/Study-Notes/Database-Theory-13-Page-Revision.md)
 - [ACID properties: transfer concept review](CSE-2301-Database-Management-System/Study-Notes/ACID-Bank-Transfer-Concept-Review.md)
 - [Ticket Booking System: Web Programming Lab report](Web-Programming/Group-Project/Ticket-Booking-Web-Lab-Report-Overview.md)
+
+## Batch 15 — remaining source and nested project review
+
+[13-source review and nested inventory](BATCH-15-NESTED-PROJECT-REVIEW.md). Complete ZIP CRC checked; 269 unique regular-file contents, 50 repeats. Nine independent PHP reviews and one C++ project archive review published; redundant CSS, redundant RAR and installer excluded. 33 regular entries in the two new nested archives: eight match outer sources, 25 distinct additional project items outside the denominator. Across all 11 nested archives: 100 inner regular entries, 63 matching outer sources, 37 additional distinct contents. No code executed or original files published. Current: 189/269 public (70.26%), 21 privately backed up, 59 excluded/withheld without backup, zero initial screening pending. Combined coverage 210/269 (78.07%). Original audio content and rights remain unverified. No new private backup.
+
+- [Section 02: user form entry](Web-Programming/Source-Review/Section-02/Form-Entry-Review.md)
+- [Section 02: form submission and derived field](Web-Programming/Source-Review/Section-02/Form-Submission-Review.md)
+- [Session lab: alternate sign-in page](Web-Programming/Source-Review/Session-Lab/Signin-Alternate-Overview.md)
+- [Session assignment: database connection](Web-Programming/Source-Review/Session-Assignment/Database-Connection-Review.md)
+- [Session assignment: protected home page](Web-Programming/Source-Review/Session-Assignment/Protected-Home-Review.md)
+- [Session assignment: login workflow](Web-Programming/Source-Review/Session-Assignment/Login-Review.md)
+- [Session assignment: logout workflow](Web-Programming/Source-Review/Session-Assignment/Logout-Review.md)
+- [Session assignment: shop interface](Web-Programming/Source-Review/Session-Assignment/Shop-Page-Review.md)
+- [Session assignment: account creation](Web-Programming/Source-Review/Session-Assignment/Signup-Review.md)
+- [Online Ticket Booking: implementation archive review](Operating-Systems-Lab/Group-Project/Online-Ticket-Booking-Archive-Implementation-Review.md)
