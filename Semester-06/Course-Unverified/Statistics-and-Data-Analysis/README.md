@@ -55,3 +55,7 @@ Remaining 2: external CSV datasets; licenses and archived version identity uncon
 2 CSVs link-only; source links retained, exact license not established.
 
 All selected files in this group reviewed. / এই বিভাগের সব নির্বাচিত ফাইল পর্যালোচনা হয়েছে।
+
+## Source credits / উৎস ও ক্রেডিট
+
+[Detailed source attribution and publication status](../../SOURCE-CREDITS.md). Credit records identify known or possible sources without asserting redistribution rights. No additional original files were uploaded in this credit update; Semester 06 remains at 70/93 source versions. / পরিচিত ও সম্ভাব্য উৎসের ক্রেডিট যুক্ত হয়েছে; নতুন মূল ফাইল প্রকাশ হয়নি। ষষ্ঠ সেমিস্টারের হিসাব ৭০/৯৩ অপরিবর্তিত।

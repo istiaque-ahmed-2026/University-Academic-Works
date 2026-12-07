@@ -58,3 +58,7 @@ The historical code uses local text files for accounts and plaintext passwords; 
 ## Optional replacement assets / বিকল্প অ্যাসেট
 
 [Six new editable SVG assets](Optional-Replacement-Assets/README.md). These are generic optional design sources, not the archived photos or icons. The 14 original images remain withheld. No Java integration or new GUI test performed. / ছয়টি নতুন SVG সহায়ক ডিজাইন; মূল ১৪টি ছবি প্রকাশ হয়নি। Java অ্যাপে যুক্ত বা নতুন করে পরীক্ষা করা হয়নি।
+
+## Source credits / উৎস ও ক্রেডিট
+
+[Detailed source attribution and publication status](../../SOURCE-CREDITS.md). Credit records identify known or possible sources without asserting redistribution rights. No additional original files were uploaded in this credit update; Semester 06 remains at 70/93 source versions. / পরিচিত ও সম্ভাব্য উৎসের ক্রেডিট যুক্ত হয়েছে; নতুন মূল ফাইল প্রকাশ হয়নি। ষষ্ঠ সেমিস্টারের হিসাব ৭০/৯৩ অপরিবর্তিত।

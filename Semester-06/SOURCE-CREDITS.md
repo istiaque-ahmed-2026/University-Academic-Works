@@ -1,0 +1,40 @@
+# Source credits / উৎস ও কৃতজ্ঞতা
+
+Review date: 2026-12-07. This catalog covers the 23 selected source files not uploaded. Credit is not a redistribution license. Candidate sources are identified as such; unknown photographers, designers and authors are not invented. / এই তালিকায় আপলোড না করা ২৩টি উৎসের পরিচিতি রয়েছে। ক্রেডিট দেওয়া প্রকাশের অনুমতির বিকল্প নয়। অনিশ্চিত উৎসকে নিশ্চিত বলা হয়নি।
+
+## Images / ছবি (14)
+
+| Archived asset(s) | Count | Credit or source evidence | Publication status |
+| --- | ---: | --- | --- |
+| fitted.jpg; fitted (1).jpg to fitted (5).jpg | 6 | [Bikroy](https://bikroy.com/), visible listing watermark; individual photographers unknown | Withheld |
+| fitted (6).jpg | 1 | Product photographer unknown | Withheld |
+| Deccan Herald Redmi Note 9 Pro PNG | 1 | [Deccan Herald](https://www.deccanherald.com/), filename evidence only; photographer unknown | Withheld |
+| 1753738013808_photo-1618424181497-157f25b6ddd5.jpeg | 1 | Possible Unsplash image identifier; [Unsplash license](https://unsplash.com/license), exact photo and photographer not verified | Withheld |
+| cart.png, logo.png, logo2.png, logo3.png, search.png | 5 | Original graphic creators unknown | Withheld |
+
+See [Bikroy terms](https://bikroy.com/rules.html) and [Deccan Herald terms](https://www.deccanherald.com/terms). Watermarks and filenames indicate possible sources, not proven authorship. The project uses text labels and has [six newly created optional SVG alternatives](CSE-2200-Design-Project-I/CraftCycle-Source-Review/Optional-Replacement-Assets/README.md). / মূল ছবি প্রকাশ করা হয়নি; নতুন SVG বিকল্প আলাদা রাখা হয়েছে।
+
+## Dataset and template credits / ডেটাসেট ও টেমপ্লেট (3)
+
+| Archived file | Candidate publisher/source | Status |
+| --- | --- | --- |
+| ai_job_trends_dataset.csv | Kaggle account sahilislam007, [AI Impact on Job Market (2024–2030)](https://www.kaggle.com/datasets/sahilislam007/ai-impact-on-job-market-20242030) | Link only |
+| salaries.csv | Kaggle account adilshamim8, [Data Science, AI & ML Job Salaries in 2025](https://www.kaggle.com/datasets/adilshamim8/salaries-for-data-science-jobs) | Link only |
+| IEEE paper temp..docx | IEEE, [official authoring tools and templates](https://conferences.ieeeauthorcenter.ieee.org/write-your-paper/authoring-tools-and-templates/) | Link only |
+
+Kaggle dataset pages were reopened on the review date; neither exposed readable license details. The Apache 2.0 license displayed on [Sahil Islam007's separate analysis notebook](https://www.kaggle.com/code/sahilislam007/ai-impact-on-job-markets-eda-analysis) applies to that notebook and is not evidence of a dataset license. The archived CSV versions remain unmatched. / আলাদা notebook-এর লাইসেন্স ডেটাসেটের লাইসেন্স হিসেবে ধরা হয়নি। CSV প্রকাশ হয়নি।
+
+## Remaining archive items / অন্যান্য ফাইল (6)
+
+| Archived file | Attribution | Disposition |
+| --- | --- | --- |
+| Planning-Workbook-02.xlsx | CraftCycle planning archive; empty workbook | Excluded |
+| Lecture 19_Instruction Format.odp | CSE 2203 instructor material; instructor name not asserted | Excluded, same lecture content already represented |
+| Lecture 19_Instruction Format (1).odp | CSE 2203 instructor material | Excluded, same content.xml |
+| 25b4b532-5436-4f2e-8150-903b7d5fa5ae.png | Code screenshot, unknown creator | Withheld |
+| output.png | Chart, unknown creator/data provenance | Withheld |
+| CamScanner 26-08-2025 08.01.pdf | Another university's assessment material | Excluded, not student coursework |
+
+The repository owner has reported instructor and group permission, but this does not establish the rights of external photographers, dataset publishers or other institutions. The existing lecture note is an independently written summary, not the instructor's original slides. / শিক্ষকের ও দলের অনুমতির কথা মালিক জানিয়েছেন; বাইরের সৃষ্টিকর্তার অধিকার এতে নিশ্চিত হয় না।
+
+**Accounting:** 70 of 93 selected source items have public versions; 4 excluded, 3 link-only, 16 withheld. The credit catalog and six SVG assets are supplementary and do not count as original source uploads.

@@ -39,3 +39,7 @@ The two Kaggle pages were reopened, but the available page text did not expose l
 No unreviewed items remain; 23 originals still have no uploaded version. Publication review is complete, not 100% source upload. Rights evidence may permit a future revision. The 2,706 archive entries outside the original selection remain outside it.
 
 বাংলা: ৯৩টির ৭০টির প্রকাশযোগ্য সংস্করণ রয়েছে; চারটি বাদ, তিনটির শুধু উৎস লিংক, ১৬টির প্রকাশ স্থগিত। পর্যালোচনা শেষ, মূল ২৩টির কোনো সংস্করণ আপলোড হয়নি। নতুন ছয়টি SVG সহায়ক ফাইল, মূল গণনায় নেই।
+
+## Source credits / উৎস ও ক্রেডিট
+
+[Detailed source attribution and publication status](SOURCE-CREDITS.md). Credit records identify known or possible sources without asserting redistribution rights. No additional original files were uploaded in this credit update; Semester 06 remains at 70/93 source versions. / পরিচিত ও সম্ভাব্য উৎসের ক্রেডিট যুক্ত হয়েছে; নতুন মূল ফাইল প্রকাশ হয়নি। ষষ্ঠ সেমিস্টারের হিসাব ৭০/৯৩ অপরিবর্তিত।

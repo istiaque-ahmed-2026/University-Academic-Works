@@ -45,3 +45,7 @@ Both remaining ODP files have identical content.xml, and their lesson is already
 2 alternate ODP files excluded because content.xml is identical and the lesson is already represented; not byte-identical whole files.
 
 All selected files in this group reviewed. / এই বিভাগের সব নির্বাচিত ফাইল পর্যালোচনা হয়েছে।
+
+## Source credits / উৎস ও ক্রেডিট
+
+[Detailed source attribution and publication status](../SOURCE-CREDITS.md). Credit records identify known or possible sources without asserting redistribution rights. No additional original files were uploaded in this credit update; Semester 06 remains at 70/93 source versions. / পরিচিত ও সম্ভাব্য উৎসের ক্রেডিট যুক্ত হয়েছে; নতুন মূল ফাইল প্রকাশ হয়নি। ষষ্ঠ সেমিস্টারের হিসাব ৭০/৯৩ অপরিবর্তিত।

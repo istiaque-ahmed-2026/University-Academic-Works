@@ -153,3 +153,7 @@ Eight public text versions: six Design Project I items and two group salary-repo
 | Total | 93 | 70 | 4 | 3 | 16 |
 
 [Final source and license review](BATCH-07-FINAL-REVIEW.md). Six optional SVG source assets are supplemental and not counted as selected source uploads. Earlier batch pending counts are historical checkpoints. / আগের ব্যাচের বাকি হিসাব ঐতিহাসিক।
+
+## Source credits / উৎস ও ক্রেডিট
+
+[Detailed source attribution and publication status](SOURCE-CREDITS.md). Credit records identify known or possible sources without asserting redistribution rights. No additional original files were uploaded in this credit update; Semester 06 remains at 70/93 source versions. / পরিচিত ও সম্ভাব্য উৎসের ক্রেডিট যুক্ত হয়েছে; নতুন মূল ফাইল প্রকাশ হয়নি। ষষ্ঠ সেমিস্টারের হিসাব ৭০/৯৩ অপরিবর্তিত।
