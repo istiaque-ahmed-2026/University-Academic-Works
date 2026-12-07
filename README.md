@@ -62,3 +62,7 @@ Batch 8 completed following the owner's confirmation of instructor and group per
 86 of 93 reviewed items represented; 7 not uploaded (4 excluded, 3 link-only). [Batch 09 image credits](Semester-06/BATCH-09-IMAGE-PUBLICATION.md). Earlier totals are historical. / ৯৩টির ৮৬টির সংস্করণ প্রকাশিত, সাতটি আপলোড হয়নি।
 
 **Semester 06 Batch 10 final:** 86/93 public source versions (92.47%); 93/93 reviewed; 4 excluded, 3 link-only, 0 unreviewed. No new original/source version uploaded. [Final seven-item license and necessity review](Semester-06/BATCH-10-FINAL-REVIEW.md). / চূড়ান্ত পর্যালোচনা ১০০%; প্রকাশযোগ্য সংস্করণ ৯২.৪৭%।
+
+## Semester 07
+
+[Semester 07 overview](Semester-07/README.md) | [Upload ledger](Semester-07/UPLOAD-PROGRESS.md). Batch 01: 9 of 228 recoverable unique items represented, 13 excluded, 206 pending review. Supplied ZIP is incomplete; full archive count remains unknown.
