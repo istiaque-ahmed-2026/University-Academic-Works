@@ -2,7 +2,7 @@
 
 The supplied sixth-semester archive contains 2,799 file entries and 412 unique byte hashes (2,387 repeated entries). The curated private review set contains 93 files; 2,706 entries are outside the selection, including repeated/older project snapshots, compiled code, account data, routine, certificate and nested backups. This is selection accounting, not a claim that each excluded file is an exact duplicate. Original archive remains unchanged. / আর্কাইভে ২,৭৯৯টি ফাইল এন্ট্রি, ৪১২টি পৃথক hash; ২,৩৮৭টি পুনরাবৃত্তি। ব্যক্তিগত পর্যালোচনার জন্য ৯৩টি রাখা হয়েছে। পুরোনো সংস্করণ, compiled file, অ্যাকাউন্ট ডেটা, রুটিন, সার্টিফিকেট ও অন্যান্য বাদসহ ২,৭০৬টি নির্বাচনের বাইরে। সব বাদ দেওয়া ফাইল ডুপ্লিকেট নয়। মূল আর্কাইভ অপরিবর্তিত।
 
-**Final review: 70 / 93 source items represented; 23 not uploaded (4 excluded, 3 link-only, 16 withheld). All 93 reviewed. 15 exact originals and 55 adapted public versions.**
+**Current: 86 / 93 source items represented; 7 not uploaded (4 excluded, 3 link-only). All 93 reviewed. 15 exact originals and 71 adapted public versions.**
 
 Batch 01 checkpoint: 4 published, 89 pending.
 
@@ -11,12 +11,12 @@ Batch 01 checkpoint: 4 published, 89 pending.
 | [CSE 2201 — Algorithms](CSE-2201-Algorithms/README.md) | 2 | 2 | 0 |
 | [CSE 2202 — Algorithm Lab](CSE-2202-Algorithm-Lab/README.md) | 1 | 1 | 0 |
 | [CSE 2203 — Computer Organization and Architecture](CSE-2203-Computer-Organization-and-Architecture/README.md) | 12 | 10 | 2 |
-| [CSE 2200 — Design Project I](CSE-2200-Design-Project-I/README.md) | 53 | 38 | 15 |
+| [CSE 2200 — Design Project I](CSE-2200-Design-Project-I/README.md) | 53 | 52 | 1 |
 | [History (course code unverified)](Course-Unverified/History/README.md) | 6 | 6 | 0 |
 | [Statistics and Data Analysis (course code unverified)](Course-Unverified/Statistics-and-Data-Analysis/README.md) | 13 | 11 | 2 |
 | [Other training and references](Course-Unverified/Other-Training-and-References/README.md) | 3 | 2 | 1 |
-| [Unclassified materials](Course-Unverified/Unclassified/README.md) | 3 | 0 | 3 |
-| Total | 93 | 70 | 23 |
+| [Unclassified materials](Course-Unverified/Unclassified/README.md) | 3 | 2 | 1 |
+| Total | 93 | 86 | 7 |
 
 ## Batch 01 / প্রথম ব্যাচ
 
@@ -157,3 +157,23 @@ Eight public text versions: six Design Project I items and two group salary-repo
 ## Source credits / উৎস ও ক্রেডিট
 
 [Detailed source attribution and publication status](SOURCE-CREDITS.md). Credit records identify known or possible sources without asserting redistribution rights. No additional original files were uploaded in this credit update; Semester 06 remains at 70/93 source versions. / পরিচিত ও সম্ভাব্য উৎসের ক্রেডিট যুক্ত হয়েছে; নতুন মূল ফাইল প্রকাশ হয়নি। ষষ্ঠ সেমিস্টারের হিসাব ৭০/৯৩ অপরিবর্তিত।
+
+## Batch 09 / নবম ব্যাচ — Collected images
+
+16 newly published privacy-reviewed image versions: 14 CraftCycle assets and two unclassified screenshots. / নতুন ১৬টি ছবি; ১৪টি CraftCycle ও দুটি অশনাক্ত স্ক্রিনশট।
+
+The repository owner confirms having obtained permission for the collected images and requests their public archival publication. This permission is owner-reported and not independently verified. These images are third-party or group resources, not claimed as the owner's original work. Existing visible watermarks and credits are retained; images were re-encoded to strip ancillary metadata. No general reuse license is granted by this repository. / রিপোজিটরি মালিক সংগৃহীত ছবির অনুমতি নেওয়ার কথা নিশ্চিত করেছেন। অনুমতি স্বাধীনভাবে যাচাই হয়নি। এগুলো নিজের কাজ হিসেবে দাবি করা হয়নি; দৃশ্যমান ওয়াটারমার্ক ও ক্রেডিট অক্ষত রেখে মেটাডেটা সরানো হয়েছে। এই রিপোজিটরি থেকে অন্যদের পুনর্ব্যবহারের সাধারণ লাইসেন্স দেওয়া হয়নি।
+
+| Course | Selected | Published | Excluded | Link-only | Withheld |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Algorithms | 2 | 2 | 0 | 0 | 0 |
+| Algorithm Lab | 1 | 1 | 0 | 0 | 0 |
+| Architecture | 12 | 10 | 2 | 0 | 0 |
+| Design Project I | 53 | 52 | 1 | 0 | 0 |
+| History | 6 | 6 | 0 | 0 | 0 |
+| Statistics | 13 | 11 | 0 | 2 | 0 |
+| Training and references | 3 | 2 | 0 | 1 | 0 |
+| Unclassified | 3 | 2 | 1 | 0 | 0 |
+| Total | 93 | 86 | 4 | 3 | 0 |
+
+[Image publication and source attribution](BATCH-09-IMAGE-PUBLICATION.md). Earlier 70/93 and withheld counts are historical checkpoints. Two external CSVs and the IEEE template remain link-only because exact redistribution rights remain unconfirmed; one blank workbook, two redundant lecture formats and one unrelated assessment scan remain excluded. / আগের ৭০/৯৩ হিসাব ঐতিহাসিক। দুই CSV ও IEEE টেমপ্লেট শুধু লিংক; একটি খালি ওয়ার্কবুক, দুটি পুনরাবৃত্ত লেকচার ফরম্যাট ও একটি অপ্রাসঙ্গিক পরীক্ষা বাদ।

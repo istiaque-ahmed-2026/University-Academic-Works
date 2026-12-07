@@ -6,7 +6,7 @@ CraftCycle group report (DOCX/PDF), presentation, ten planning files, sample rep
 
 CraftCycle গ্রুপ রিপোর্ট, প্রেজেন্টেশন, দশটি পরিকল্পনা নথি, নমুনা রিপোর্ট ও সর্বশেষ নম্বরযুক্ত Java Swing সংস্করণ ২০ থেকে ৩৯টি ফাইল। পুরোনো সংস্করণ, compiled class, অ্যাকাউন্ট ডেটা ও স্থানীয় ব্যক্তিগত সেটিং বাদ। গ্রুপের অনুমতি, ছবি ও সোর্সের গোপনীয়তা যাচাই বাকি; কোড চালিয়ে পরীক্ষা হয়নি।
 
-Selected source files: 53; published versions: 38; not uploaded: 15. / নির্বাচিত 53, প্রকাশযোগ্য সংস্করণ 38, আপলোড হয়নি 15।
+Selected source files: 53; published versions: 52; not uploaded: 1. / নির্বাচিত 53, প্রকাশযোগ্য সংস্করণ 52, আপলোড হয়নি 1।
 
 
 
@@ -52,3 +52,11 @@ All selected files in this group reviewed. / এই বিভাগের সব
 ## Source credits / উৎস ও ক্রেডিট
 
 [Detailed source attribution and publication status](../SOURCE-CREDITS.md). Credit records identify known or possible sources without asserting redistribution rights. No additional original files were uploaded in this credit update; Semester 06 remains at 70/93 source versions. / পরিচিত ও সম্ভাব্য উৎসের ক্রেডিট যুক্ত হয়েছে; নতুন মূল ফাইল প্রকাশ হয়নি। ষষ্ঠ সেমিস্টারের হিসাব ৭০/৯৩ অপরিবর্তিত।
+
+## Batch 09 / নবম ব্যাচ
+
+14 collected images now published with source credit; the blank workbook remains excluded.
+
+The repository owner confirms having obtained permission for the collected images and requests their public archival publication. This permission is owner-reported and not independently verified. These images are third-party or group resources, not claimed as the owner's original work. Existing visible watermarks and credits are retained; images were re-encoded to strip ancillary metadata. No general reuse license is granted by this repository. / রিপোজিটরি মালিক সংগৃহীত ছবির অনুমতি নেওয়ার কথা নিশ্চিত করেছেন। অনুমতি স্বাধীনভাবে যাচাই হয়নি। এগুলো নিজের কাজ হিসেবে দাবি করা হয়নি; দৃশ্যমান ওয়াটারমার্ক ও ক্রেডিট অক্ষত রেখে মেটাডেটা সরানো হয়েছে। এই রিপোজিটরি থেকে অন্যদের পুনর্ব্যবহারের সাধারণ লাইসেন্স দেওয়া হয়নি।
+
+[Full credit inventory](../BATCH-09-IMAGE-PUBLICATION.md). Earlier withheld statuses are superseded.

@@ -33,3 +33,7 @@ Both Kaggle pages were located, but their dataset licenses were not readable in 
 - CamScanner 26-08-2025 08.01.pdf: scanned assessment/question material; not verified as student-authored work. No original exam material reproduced.
 
 উপরের ফাইলগুলোর জন্য শুধু পর্যালোচনা নথি রাখা হয়েছে, আপলোডের সংখ্যা বাড়ানো হয়নি। মূল আর্কাইভ অপরিবর্তিত।
+
+## Subsequent update / পরবর্তী আপডেট
+
+[Batch 09](BATCH-09-IMAGE-PUBLICATION.md) supersedes earlier image withholding after the owner's confirmation of permission. 16 image copies added; no general license asserted. / মালিকের অনুমতির নিশ্চিতকরণের ভিত্তিতে ১৬টি ছবি যুক্ত হয়েছে। আগের বিবরণ ঐতিহাসিক।

@@ -8,3 +8,7 @@ Six newly authored, simple SVG source assets use generic geometric shapes, not c
 - [craftcycle-wordmark.svg](craftcycle-wordmark.svg)
 - [craft-symbol.svg](craft-symbol.svg)
 - [reuse-symbol.svg](reuse-symbol.svg)
+
+## Subsequent update / পরবর্তী আপডেট
+
+[Batch 09](../../../BATCH-09-IMAGE-PUBLICATION.md) supersedes earlier image withholding after the owner's confirmation of permission. 16 image copies added; no general license asserted. / মালিকের অনুমতির নিশ্চিতকরণের ভিত্তিতে ১৬টি ছবি যুক্ত হয়েছে। আগের বিবরণ ঐতিহাসিক।
