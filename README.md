@@ -65,15 +65,15 @@ Batch 8 completed following the owner's confirmation of instructor and group per
 
 ## Semester 07
 
-[Semester 07 overview](Semester-07/README.md) | [Upload ledger](Semester-07/UPLOAD-PROGRESS.md). Batch 17 final: 189 of 269 unique top-level sources represented (70.26%), 22 non-public privately backed up, 58 excluded/withheld without backup, zero initial screening pending. Both raw CSVs remain link-only and have independent audits. Complete outer ZIP verified in Batch 13; nested archive contents remain separate.
+[Semester 07 overview](Semester-07/README.md) | [Complete course index (189 notes)](Semester-07/COURSE-INDEX.md) | [Upload ledger](Semester-07/UPLOAD-PROGRESS.md). Batch 17 final: 189 of 269 unique top-level sources represented (70.26%), 22 non-public privately backed up, 58 excluded/withheld without backup, zero initial screening pending. Both raw CSVs remain link-only and have independent audits. Complete outer ZIP verified in Batch 13; nested archive contents remain separate.
 
-[Semester 07 Batch 08 final review](Semester-07/BATCH-08-FINAL-REVIEW.md): 228/228 top-level publication dispositions assigned; the WAV is withheld because content and rights are unverified. Complete ZIP tail still unavailable. No new source versions published in Batch 08.
+[Semester 07 Batch 08 final review](Semester-07/BATCH-08-FINAL-REVIEW.md): 228/228 top-level publication dispositions assigned; the WAV is withheld because content and rights are unverified. At that historical checkpoint the ZIP tail was unavailable; the complete outer archive was later verified in Batch 13. No new source versions published in Batch 08.
 
-[Semester 07 Batch 09 remaining-files inventory and action plan](Semester-07/BATCH-09-REMAINING-FILES-PLAN.md): six additional independent notes published; original ZIP tail remains unavailable.
+[Semester 07 Batch 09 remaining-files inventory and action plan](Semester-07/BATCH-09-REMAINING-FILES-PLAN.md): six additional independent notes published; the ZIP tail was still unavailable at that checkpoint.
 
-[Semester 07 Batch 10 two-stage plan](Semester-07/BATCH-10-TWO-STAGE-PLAN.md): three new guides; remaining 70 source items reviewed for retention, stage 2 awaiting owner approval.
+[Semester 07 Batch 10 two-stage plan](Semester-07/BATCH-10-TWO-STAGE-PLAN.md): three new guides; remaining 70 source items reviewed for retention, stage 2 was awaiting owner approval at that checkpoint (completed in Batch 11).
 
-[Semester 07 Batch 11 second-stage review](Semester-07/BATCH-11-PRIVATE-RETENTION-REVIEW.md): 70 source hashes reconciled; no new source representation; private backup destination verified, no original transfer. ZIP tail remains missing.
+[Semester 07 Batch 11 second-stage review](Semester-07/BATCH-11-PRIVATE-RETENTION-REVIEW.md): 70 source hashes reconciled; no new source representation; private backup destination verified, no original transfer. ZIP tail was missing at that checkpoint.
 
 [Semester 07 Batch 12 backup review](Semester-07/BATCH-12-PRIVATE-BACKUP.md): 14 non-public source items privately backed up; 56 not transferred; public source count unchanged. No private Drive link published.
 
@@ -88,3 +88,5 @@ Batch 8 completed following the owner's confirmation of instructor and group per
 [Semester 07 Batch 16 private retention review](Semester-07/BATCH-16-PRIVATE-BACKUP-REVIEW.md): one additional outer and 13 nested originals privately backed up; outer public count unchanged; nested inventory separate.
 
 [Semester 07 Batch 17 final reconciliation](Semester-07/BATCH-17-FINAL-RECONCILIATION.md): complete archive and three private backup ZIPs verified; no new source upload; curated workflow closed. Nested retention counted separately.
+
+[Semester 07 course index](Semester-07/COURSE-INDEX.md) lists all 189 existing public source reviews. Batch 18 improved navigation only; final source and private backup counts remain unchanged.

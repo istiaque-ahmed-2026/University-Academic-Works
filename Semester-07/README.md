@@ -4,17 +4,21 @@ Curated public academic study archive. Batch 01 covers a verified recoverable po
 
 ## Course sections
 
+[**Complete course-wise index of all 189 published study notes**](COURSE-INDEX.md)
+
+All seven existing course-folder groups are listed in the index, including Operating Systems theory and Introduction to Photography. The original course placement is preserved. Historical batch descriptions below reflect their respective checkpoints, not current pending work.
+
 - [Database Management System (CSE2301)](CSE-2301-Database-Management-System/Study-Notes/Relational-Algebra.md)
 - [Database Management System Lab (CSE2302)](CSE-2302-Database-Management-System-Lab/Lab-Reports/Lab-01-SQL-Study-Summary.md)
 - [Operating Systems Lab (CSE2306)](Operating-Systems-Lab/Study-Notes/FCFS-Burst-Only.md)
 - [Web Programming](Web-Programming/Study-Notes/HTML-Fundamentals.md)
 - [C Programming (course unverified)](Course-Unverified/C-Programming/Study-Notes/C-Data-Types.md)
 
-Remaining materials provisionally include Operating Systems theory, DBMS and web projects, external datasets, teacher references, and course-unverified material. No empty placeholder folders or speculative course codes created.
+The published collection includes Operating Systems theory, DBMS and web projects, external dataset audits, teacher references, photography and course-unverified material. No empty placeholder folders or speculative course codes created.
 
 [Upload progress](UPLOAD-PROGRESS.md) | [Source credits](SOURCE-CREDITS.md)
 
-বাংলা: প্রথম ব্যাচে ৯টি স্বাধীন স্টাডি নোট প্রকাশ করা হয়েছে। মূল লেখক ও লাইসেন্স যাচাই না হওয়ায় মূল নথি বা কোড প্রকাশ করা হয়নি। ZIP-এর শেষাংশ অসম্পূর্ণ; পরবর্তী ব্যাচে উদ্ধারকৃত বাকি উপকরণ যাচাই করা প্রয়োজন।
+বাংলা: প্রথম ব্যাচে ৯টি স্বাধীন স্টাডি নোট প্রকাশ করা হয়েছিল। Batch 13-এ সম্পূর্ণ ZIP যাচাই করা হয়েছে এবং Batch 17-এ সব ২৬৯টি স্বতন্ত্র মূল উৎসের প্রকাশনা সিদ্ধান্ত ও নির্বাচিত ব্যাকআপের হিসাব চূড়ান্ত করা হয়েছে। মূল নথি বা কোড সরাসরি প্রকাশ করা হয়নি। নিচের ব্যাচের বিবরণ ঐতিহাসিক।
 
 ## Batch 02
 
@@ -265,3 +269,15 @@ Three independent study guides from old assessment topics; [two-stage plan](BATC
 ## Batch 17 — final reconciliation
 
 [Final reconciliation and remaining dispositions](BATCH-17-FINAL-RECONCILIATION.md). Complete outer archive reread: 319 regular files, 269 unique contents, 50 repeated entries; all 11 nested archives reopened, 100 inner entries, 63 matching outer, 37 extra distinct. Three private ZIPs' manifest payload hashes and Drive metadata/owner-only access verified (35 retained sources: 22 outer and 13 nested). GitHub tree confirms 189 public study/source reviews. No new eligible substantive publication or necessary backup identified; no new files transferred. Final outer: 189 public, 22 private, 58 excluded/withheld without backup, 0 pending initial disposition; combined 211/269 (78.44%). Separate nested: 13/37 private, 24 not transferred. Original audio content and rights remain unverified. Current curated workflow closed; original complete ZIP not uploaded wholesale.
+
+## Batch 18 — navigation and link audit
+
+No new source representation or private backup added. [Complete course index](COURSE-INDEX.md) lists every existing source-review document. Seven previously unlisted direct source links are included below.
+
+- [Relativity and photon interactions: practice guide](Course-Unverified/Physics/Study-Notes/Relativity-and-Photon-Interactions-Practice.md)
+- [FCFS with arrival times](Operating-Systems-Lab/Study-Notes/FCFS-Arrival-Time.md)
+- [SJF with arrival times](Operating-Systems-Lab/Study-Notes/SJF-Arrival-Time.md)
+- [SJF with burst times only](Operating-Systems-Lab/Study-Notes/SJF-Burst-Only.md)
+- [CSS fundamentals](Web-Programming/Study-Notes/CSS-Fundamentals.md)
+- [Date input and deterministic hashing](Web-Programming/Study-Notes/Date-Input-and-Deterministic-Hashing.md)
+- [Form processing and derived fields](Web-Programming/Study-Notes/Form-Processing-and-Derived-Fields.md)
