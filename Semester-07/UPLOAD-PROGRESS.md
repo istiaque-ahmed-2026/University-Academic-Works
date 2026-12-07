@@ -222,3 +222,102 @@ Re-inspected the available ZIP (288,243,712 bytes): 263 complete entries passed 
 Publication coverage: 77/228 = 33.77%; review coverage: 99/228 = 43.42%. Original redistribution rights remain unverified. Third-party student work credited as reference material without identifying information. SQL review is structural only: credential values, raw INSERT records, contacts and payment records omitted; no execution. HTML external commercial image URLs omitted; no browser test. Scanned notes represented by topic summaries, not verbatim answers. Next: remaining PHP, CSS, project assets, notebooks and nested archives; inspect licenses, credentials, records and duplication before publication. Nested archive internal files not yet added to the denominator.
 
 বাংলা: ১৯টি নতুন উৎসের ১৭টির স্বাধীন সারাংশ প্রকাশ, দুটি অপ্রয়োজনীয় SQL সংস্করণ বাদ। মোট ৭৭টি প্রকাশিত, ২২টি বাদ, ১২৯টি বাকি। অসম্পূর্ণ ZIP-এর শেষাংশ ও nested archive-এর অভ্যন্তরীণ ফাইল এই গণনায় নেই।
+
+## Batch 06 — PHP, CSS, notebook and configuration review
+
+Re-inspected the available ZIP (328,581,120 bytes). Local-header recovery yielded 263 complete entries verified by size and CRC, 228 distinct SHA-256 contents and 35 repeats; the archive stops during the XAMPP installer. Reviewed 70 new unique source items for disposition: 63 PHP, 3 CSS, 3 IPYNB, 1 JSON. Published 65 new independent reviews (60 PHP, 2 CSS, 2 IPYNB, 1 JSON); excluded 5 redundant source variants. Static source text, notebook cell structure and CSS/configuration were inspected. No source program, notebook, database or website executed. No identifiable values, login credentials, original code, outputs or commercial assets reproduced; original redistribution rights not established. Two CSV files were preliminarily inspected for header/row count only and remain pending license and provenance review; they are not counted as reviewed here.
+
+| Source | SHA-256 prefix | Public version |
+| --- | --- | --- |
+| DBMS/DBMS/dashboard.php | aaa0658a6744 | [Ticket dashboard](CSE-2301-Database-Management-System/Group-Project/Ticket-Booking-Source-Review/Expanded/dashboard.md) |
+| DBMS/DBMS/db.php | d75757601249 | [Database connection (expanded version)](CSE-2301-Database-Management-System/Group-Project/Ticket-Booking-Source-Review/Expanded/db.md) |
+| DBMS/DBMS/edit_ticket.php | 341e26697559 | [Ticket edit page](CSE-2301-Database-Management-System/Group-Project/Ticket-Booking-Source-Review/Expanded/edit_ticket.md) |
+| DBMS/DBMS/login.php | 004ee6903ced | [Ticket login](CSE-2301-Database-Management-System/Group-Project/Ticket-Booking-Source-Review/Expanded/login.md) |
+| DBMS/DBMS/logout.php | 9d46ec45e3fc | [Ticket logout](CSE-2301-Database-Management-System/Group-Project/Ticket-Booking-Source-Review/Expanded/logout.md) |
+| DBMS/DBMS/tickets.php | 6c441c7382ae | [Expanded ticket management](CSE-2301-Database-Management-System/Group-Project/Ticket-Booking-Source-Review/Expanded/tickets.md) |
+| DBMS 2/db.php | bb6491bc5930 | [Database connection (basic version)](CSE-2301-Database-Management-System/Group-Project/Ticket-Booking-Source-Review/Basic/db.md) |
+| DBMS 2/logout.php | d7207bd786e3 | [Logout and redirect](CSE-2301-Database-Management-System/Group-Project/Ticket-Booking-Source-Review/Basic/logout.md) |
+| DBMS 2/tickets.php | aa3021c637e0 | [Basic ticket management](CSE-2301-Database-Management-System/Group-Project/Ticket-Booking-Source-Review/Basic/tickets.md) |
+| dbms 3/DBMS/tickets.php | 317434fb3cf3 | [Alternate expanded ticket page](CSE-2301-Database-Management-System/Group-Project/Ticket-Booking-Source-Review/Alternate-Expanded/tickets.md) |
+| DBMSlab project/dashboard.php | 24f8c07b7034 | [Lab snapshot dashboard](CSE-2301-Database-Management-System/Group-Project/Ticket-Booking-Source-Review/Lab-Snapshot/dashboard.md) |
+| DBMSlab project/edit_ticket.php | b302e8c1db99 | [Lab snapshot edit page](CSE-2301-Database-Management-System/Group-Project/Ticket-Booking-Source-Review/Lab-Snapshot/edit_ticket.md) |
+| DBMSlab project/login.php | 87fcc29d9700 | [Lab snapshot login](CSE-2301-Database-Management-System/Group-Project/Ticket-Booking-Source-Review/Lab-Snapshot/login.md) |
+| DBMSlab project/tickets.php | 5492aa7768ff | [Lab snapshot ticket page](CSE-2301-Database-Management-System/Group-Project/Ticket-Booking-Source-Review/Lab-Snapshot/tickets.md) |
+| New folder/CRUD/CRUD/dashboard.php | 8d1a9cc97a17 | [Student CRUD dashboard](Web-Programming/Source-Review/Student-CRUD/dashboard.md) |
+| New folder/CRUD/CRUD/db.php | dae5e463905a | [Student CRUD connection](Web-Programming/Source-Review/Student-CRUD/db.md) |
+| New folder/CRUD/CRUD/login.php | f28d94e82483 | [Student CRUD login](Web-Programming/Source-Review/Student-CRUD/login.md) |
+| New folder/CRUD/CRUD/logout.php | 2effd28f976a | [Student CRUD logout](Web-Programming/Source-Review/Student-CRUD/logout.md) |
+| New folder/CRUD/CRUD/update.php | 9a87e16484a2 | [Student CRUD update page](Web-Programming/Source-Review/Student-CRUD/update.md) |
+| New folder/home.php | 152f63fb8e8f | [Session home page (standalone)](Web-Programming/Source-Review/Standalone-Pages/home.md) |
+| New folder/index.php | 1afeb21221b6 | [Session index page (standalone)](Web-Programming/Source-Review/Standalone-Pages/index.md) |
+| New folder/login (1).php | a48cbbb458fb | [Shop-oriented login variant](Web-Programming/Source-Review/Standalone-Pages/login-1.md) |
+| New folder/login (2).php | a287e2ea5f8f | [Ticket-oriented login variant](Web-Programming/Source-Review/Standalone-Pages/login-2.md) |
+| New folder/shop.php | b4083172dc55 | [Session-aware shop page](Web-Programming/Source-Review/Standalone-Pages/shop.md) |
+| New folder/Session/Session/home.php | 7d8c0131774b | [Session lab home](Web-Programming/Source-Review/Session-Lab/home.md) |
+| New folder/Session/Session/index.php | a42e36e92bbb | [Session lab index](Web-Programming/Source-Review/Session-Lab/index.md) |
+| New folder/Session/Session/logout.php | 7d2897a8db2e | [Session lab logout](Web-Programming/Source-Review/Session-Lab/logout.md) |
+| New folder/Session/Session/validate.php | cc8d80583559 | [Session lab validation](Web-Programming/Source-Review/Session-Lab/validate.md) |
+| New folder/smart_waste_tracking/center.php | 8190bd38e674 | [Recycling center form](CSE-2301-Database-Management-System/Group-Project/Smart-Waste-Source-Review/center.md) |
+| New folder/smart_waste_tracking/collection_request_add.php | 35afab6d31de | [Collection request add](CSE-2301-Database-Management-System/Group-Project/Smart-Waste-Source-Review/collection_request_add.md) |
+| New folder/smart_waste_tracking/collection_request_delete.php | 2046670bafaa | [Collection request deletion](CSE-2301-Database-Management-System/Group-Project/Smart-Waste-Source-Review/collection_request_delete.md) |
+| New folder/smart_waste_tracking/collection_request_edit.php | 3682a234b9d8 | [Collection request edit](CSE-2301-Database-Management-System/Group-Project/Smart-Waste-Source-Review/collection_request_edit.md) |
+| New folder/smart_waste_tracking/collection_request_list.php | 5a9c1909df8f | [Collection request list](CSE-2301-Database-Management-System/Group-Project/Smart-Waste-Source-Review/collection_request_list.md) |
+| New folder/smart_waste_tracking/collection_trip_add.php | 83691454369b | [Collection trip add](CSE-2301-Database-Management-System/Group-Project/Smart-Waste-Source-Review/collection_trip_add.md) |
+| New folder/smart_waste_tracking/collection_trip_delete.php | 61f607df0bb5 | [Collection trip deletion](CSE-2301-Database-Management-System/Group-Project/Smart-Waste-Source-Review/collection_trip_delete.md) |
+| New folder/smart_waste_tracking/collection_trip_edit.php | 48f1a33f38f4 | [Collection trip edit](CSE-2301-Database-Management-System/Group-Project/Smart-Waste-Source-Review/collection_trip_edit.md) |
+| New folder/smart_waste_tracking/collection_trip_list.php | 3dc719b763da | [Collection trip list](CSE-2301-Database-Management-System/Group-Project/Smart-Waste-Source-Review/collection_trip_list.md) |
+| New folder/smart_waste_tracking/db_connect.php | b856044e3836 | [Waste project PDO connection](CSE-2301-Database-Management-System/Group-Project/Smart-Waste-Source-Review/db_connect.md) |
+| New folder/smart_waste_tracking/delete_user.php | d84a57de83a3 | [User deletion](CSE-2301-Database-Management-System/Group-Project/Smart-Waste-Source-Review/delete_user.md) |
+| New folder/smart_waste_tracking/edit_user.php | c1b8712fe549 | [User edit page](CSE-2301-Database-Management-System/Group-Project/Smart-Waste-Source-Review/edit_user.md) |
+| New folder/smart_waste_tracking/form_user.php | 4afa17b6bc6e | [User input form](CSE-2301-Database-Management-System/Group-Project/Smart-Waste-Source-Review/form_user.md) |
+| New folder/smart_waste_tracking/index.php | 5744219038df | [Waste tracking navigation](CSE-2301-Database-Management-System/Group-Project/Smart-Waste-Source-Review/index.md) |
+| New folder/smart_waste_tracking/insert_user.php | 750a1141341d | [User insertion](CSE-2301-Database-Management-System/Group-Project/Smart-Waste-Source-Review/insert_user.md) |
+| New folder/smart_waste_tracking/insert_waste_type.php | 250f515d6b74 | [Waste type insertion variant](CSE-2301-Database-Management-System/Group-Project/Smart-Waste-Source-Review/insert_waste_type.md) |
+| New folder/smart_waste_tracking/recycling_center_add.php | b957fe884bdb | [Recycling center add](CSE-2301-Database-Management-System/Group-Project/Smart-Waste-Source-Review/recycling_center_add.md) |
+| New folder/smart_waste_tracking/recycling_center_delete.php | e7eedab58d2f | [Recycling center deletion](CSE-2301-Database-Management-System/Group-Project/Smart-Waste-Source-Review/recycling_center_delete.md) |
+| New folder/smart_waste_tracking/recycling_center_edit.php | d6ef664f57aa | [Recycling center edit](CSE-2301-Database-Management-System/Group-Project/Smart-Waste-Source-Review/recycling_center_edit.md) |
+| New folder/smart_waste_tracking/recycling_center_list.php | 5ad4c824bcf8 | [Recycling center list](CSE-2301-Database-Management-System/Group-Project/Smart-Waste-Source-Review/recycling_center_list.md) |
+| New folder/smart_waste_tracking/trip.php | 7b3eaef88bd7 | [Trip input form](CSE-2301-Database-Management-System/Group-Project/Smart-Waste-Source-Review/trip.md) |
+| New folder/smart_waste_tracking/update_user.php | bfee6745e7b2 | [User update variant](CSE-2301-Database-Management-System/Group-Project/Smart-Waste-Source-Review/update_user.md) |
+| New folder/smart_waste_tracking/view_centers.php | c316c674d226 | [Center display variant](CSE-2301-Database-Management-System/Group-Project/Smart-Waste-Source-Review/view_centers.md) |
+| New folder/smart_waste_tracking/view_requests.php | 191cd68bf1f5 | [Request display variant](CSE-2301-Database-Management-System/Group-Project/Smart-Waste-Source-Review/view_requests.md) |
+| New folder/smart_waste_tracking/view_trips.php | 2fd96c5dd7b1 | [Trip display variant](CSE-2301-Database-Management-System/Group-Project/Smart-Waste-Source-Review/view_trips.md) |
+| New folder/smart_waste_tracking/view_users.php | a3afedad4023 | [User display page](CSE-2301-Database-Management-System/Group-Project/Smart-Waste-Source-Review/view_users.md) |
+| New folder/smart_waste_tracking/view_waste_type.php | a5525d3774a9 | [Waste type display variant](CSE-2301-Database-Management-System/Group-Project/Smart-Waste-Source-Review/view_waste_type.md) |
+| New folder/smart_waste_tracking/waste_type.php | ef2098796334 | [Waste type input form](CSE-2301-Database-Management-System/Group-Project/Smart-Waste-Source-Review/waste_type.md) |
+| New folder/smart_waste_tracking/waste_type_add.php | c246d09d3914 | [Waste type add](CSE-2301-Database-Management-System/Group-Project/Smart-Waste-Source-Review/waste_type_add.md) |
+| New folder/smart_waste_tracking/waste_type_delete.php | 2e4c1f7df5c5 | [Waste type deletion](CSE-2301-Database-Management-System/Group-Project/Smart-Waste-Source-Review/waste_type_delete.md) |
+| New folder/smart_waste_tracking/waste_type_edit.php | 9533b3af98e2 | [Waste type edit](CSE-2301-Database-Management-System/Group-Project/Smart-Waste-Source-Review/waste_type_edit.md) |
+| New folder/smart_waste_tracking/waste_type_list.php | e31ab9134cf5 | [Waste type list](CSE-2301-Database-Management-System/Group-Project/Smart-Waste-Source-Review/waste_type_list.md) |
+| DBMS/DBMS/style.css | 25147d27ee8d | [Ticket application global stylesheet](CSE-2301-Database-Management-System/Group-Project/Ticket-Booking-Source-Review/Styles/style.md) |
+| DBMS/DBMS/style2.css | 116dd5a6fd69 | [Ticket form and table stylesheet](CSE-2301-Database-Management-System/Group-Project/Ticket-Booking-Source-Review/Styles/style2.md) |
+| New folder/notebook-syeda (1).ipynb | 19b689db52cb | [Food waste EDA notebook](Course-Unverified/Statistics-and-Data-Analysis/Notebook-Review/notebook-syeda-1.md) |
+| New folder/notebookdf85f11f08.ipynb | 6f6fbe843424 | [Global air pollution EDA notebook](Course-Unverified/Statistics-and-Data-Analysis/Notebook-Review/notebookdf85f11f08.md) |
+| New folder/Lab Task 1 - 4/Task 1/.vscode/tasks.json | bd66a31907f9 | [VS Code C build task](Operating-Systems-Lab/Configuration-Review/tasks.md) |
+
+### New exclusions
+
+| Source | SHA-256 prefix | Reason |
+| --- | --- | --- |
+| DBMS 2/dashboard.php | 7e34edaaa3c3 | Whitespace-normalized text matches aaa0658a6744; distinct bytes but redundant. |
+| DBMS 2/login.php | e088714c2d6c | Whitespace-normalized text matches 004ee6903ced; distinct bytes but redundant. |
+| DBMS 2/edit_ticket.php | c6379b4d323a | Line diff shows only the stylesheet link path changes compared with 341e26697559; no additional PHP learning content. |
+| DBMS 2/style.css | 4eae2b9f7134 | Same CSS after comment/whitespace normalization as 25147d27ee8d; extra comments only. |
+| New folder/tushi.ipynb | 2cc66edd5bce | All notebook cell objects, including code and outputs, equal those of 19b689db52cb; redundant snapshot; not byte-identical. |
+
+| Status | Count |
+| --- | ---: |
+| Unique recovered sources | 228 |
+| Previously represented | 77 |
+| New independent reviews | 65 |
+| Total represented | 142 |
+| Exact original uploads | 0 |
+| Previously excluded | 22 |
+| Newly excluded | 5 |
+| Total excluded | 27 |
+| Remaining awaiting review | 59 |
+| Reviewed | 169 |
+
+Publication coverage: 142/228 = 62.28%; review coverage: 169/228 = 74.12%. All recovered PHP, CSS, IPYNB and JSON items now have a disposition. The remaining items include images, documents, external CSVs, nested archives and other formats. The full semester total remains unknown because the archive is truncated; internal files of nested archives are outside this denominator. Course placement of the web and EDA materials remains provisional where no verified course code is available. Group and third-party work is not claimed as personal work. Next: remaining documents/images, dataset provenance and licenses, nested archive inventories; keep the original 228-item denominator separate from any newly identified inner files.
+
+বাংলা: ৭০টি উৎসের ৬৫টির স্বাধীন পর্যালোচনা প্রকাশ, পাঁচটি অতিরিক্ত সংস্করণ বাদ। মোট ১৪২টি প্রকাশিত, ২৭টি বাদ, ৫৯টি বাকি। মূল ZIP অসম্পূর্ণ; ভিতরের nested archive আলাদা হিসাব।
