@@ -1,25 +1,35 @@
 # Semester 08 / অষ্টম সেমিস্টার
 
-Collected by Istiaque Ahmed Rohit. Curated course-based educational archive. Batch 04: 106 regular entries, 94 unique sources, 12 repeats. 37 independent public notes, 0 existing-review links, 30 excluded/withheld, 27 pending. No exact original uploads. Course placement provisional where unverified.
+Collected by Istiaque Ahmed Rohit. Curated independent educational reviews. Archive: 106 regular entries, 94 unique contents, 12 repeats. Course placement provisional where unverified.
 
-[Complete current course index](COURSE-INDEX.md) | [Upload progress](UPLOAD-PROGRESS.md) | [Source credits](SOURCE-CREDITS.md)
+| Status | Count |
+| --- | ---: |
+| New independent public reviews | 45 |
+| Existing Semester 07 review links | 5 |
+| Excluded/withheld without new review | 44 |
+| Pending initial disposition | 0 |
+| Unique source contents | 94 |
+| Exact original uploads | 0 |
+| Private backup transfers | 0 |
 
-- Artificial Intelligence: 1 study notes
-- Microprocessor and Microcontroller: 15 study notes
-- Bioinformatics: 1 study notes
-- Computer Networks: 2 study notes
-- Course Unverified: 3 study notes
+[Complete course index](COURSE-INDEX.md) | [Upload progress](UPLOAD-PROGRESS.md) | [Source credits](SOURCE-CREDITS.md) | [Original permission register](ORIGINALS-WITHHELD.md)
 
-বাংলা: বর্তমান হিসাব: 37টি স্বাধীন শিক্ষামূলক রিভিউ, 0টি আগের রিভিউয়ের লিংক, 30টি বাদ/স্থগিত, 27টি প্রাথমিক পর্যালোচনা বাকি। মূল ফাইল প্রকাশ করা হয়নি।
+## Course sections
 
-## Batch 02
+- Artificial Intelligence: 1 reviews
+- Bioinformatics: 1 reviews
+- Computer Networks: 4 reviews
+- Course Unverified: 6 reviews
+- Microprocessor and Microcontroller: 15 reviews
+- Operating Systems: 1 reviews
+- System Analysis and Design: 17 reviews
 
-[Microprocessor lab and project review](BATCH-02-MICROPROCESSOR-REVIEW.md): eight CSE2203 lab reports (cover states seventh semester), three CSE3102 project proposals and one standalone ASM review. Two redundant screenshots excluded. Five exact cross-semester matches identified for later link reconciliation. No new original uploads or private backup.
+## Batch reports
 
-## Batch 03
+- [Batch 01](UPLOAD-PROGRESS.md#batch-01)
+- [Batch 02](BATCH-02-MICROPROCESSOR-REVIEW.md)
+- [Batch 03](BATCH-03-PROJECT-REVIEW.md)
+- [Batch 04](BATCH-04-DIAGRAM-REVIEW.md)
+- [Batch 05 final review](BATCH-05-FINAL-REVIEW.md)
 
-[project reports and planning](BATCH-03-PROJECT-REVIEW.md). 3 new independent reviews; 5 exclusions; 0 existing-review links. Current accounting: 25 public, 0 linked, 14 excluded, 55 pending. No original upload.
-
-## Batch 04
-
-[system design diagrams](BATCH-04-DIAGRAM-REVIEW.md). 12 new independent reviews; 16 exclusions; 0 existing-review links. Current accounting: 37 public, 0 linked, 30 excluded, 27 pending. No original upload.
+বাংলা: ৯৪টি স্বতন্ত্র উৎসের প্রাথমিক পর্যালোচনা সম্পন্ন। ৪৫টি স্বাধীন রিভিউ, পাঁচটি আগের রিভিউয়ের লিংক এবং ৪৪টি বাদ/স্থগিত। মূল ফাইলের অনুমতি প্রতিষ্ঠিত না হওয়ায় মূল ফাইল প্রকাশ করা হয়নি। নতুন ব্যক্তিগত ব্যাকআপ তৈরি হয়নি।

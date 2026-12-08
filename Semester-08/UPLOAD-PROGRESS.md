@@ -80,3 +80,7 @@ The owner's general publishing authorization removes repeated chat-level approva
 ## Batch 04 — system design diagrams
 
 [Detailed source mapping](BATCH-04-DIAGRAM-REVIEW.md). 37 independent public reviews, 0 existing-review links, 30 excluded/withheld, 27 pending, 94 unique source contents. 12 new reviews, 16 exclusions, 0 links this batch. Zero original uploads/private backups.
+
+## Batch 05 — final disposition
+
+[Final mapping](BATCH-05-FINAL-REVIEW.md): eight new reviews, five earlier review links, fourteen exclusions. Final: 45 public reviews, five links, 44 excluded/withheld, zero pending, 94 unique contents. Zero original uploads or private backups. [Original permission register](ORIGINALS-WITHHELD.md) lists all 94 decisions.

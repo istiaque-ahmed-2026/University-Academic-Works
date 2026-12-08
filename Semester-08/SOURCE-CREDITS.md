@@ -53,3 +53,20 @@ Collection credit: Istiaque Ahmed Rohit. Source course and semester labels prese
 - system/System architectural.odg (341798c24eb9): [System architecture overview](System-Analysis-and-Design/Diagram-Reviews/System-Architecture.md). Collector credit; original author/permission unverified.
 - system/Use case diagram (1).odg (278af8a0c57f): [Use case model](System-Analysis-and-Design/Diagram-Reviews/Use-Case-Model.md). Collector credit; original author/permission unverified.
 
+## Batch 05
+
+- New Microsoft Word Document (2).pdf (d2c3f6db1191): [HTTP connection reuse](Computer-Networks/Study-Notes/HTTP-Connection-Reuse.md). Collector credit; original author/permission unverified.
+- Notes/C programming.docx (2a72e25419e8): [C programming: types and conditionals](Course-Unverified/C-Programming/C-Types-and-Conditionals.md). Collector credit; original author/permission unverified.
+- Operating systems theory note (filename shortened) (d5b8c6cc93be): [Operating systems: memory, CPU and kernel](Operating-Systems/Study-Notes/Memory-CPU-and-Kernel.md). Collector credit; original author/permission unverified.
+- system.pdf (653afaad2d7e): [Information systems and analysis models](System-Analysis-and-Design/Study-Notes/Information-Systems-and-Models.md). Collector credit; original author/permission unverified.
+- will see/New Microsoft Word Document (4) - Copy.docx (0dd02287999c): [Algorithm analysis: loop growth](Course-Unverified/Algorithms/Loop-Growth-Review.md). Collector credit; original author/permission unverified.
+- will see/New Microsoft Word Document (6) - Copy.docx (1f3f7a1062ff): [Context diagram and DFD decomposition](System-Analysis-and-Design/Study-Notes/Context-and-DFD-Decomposition.md). Collector credit; original author/permission unverified.
+- will see/New Microsoft Word Document (7) - Copy.docx (e87427578782): [Switching and routing: classroom concepts](Computer-Networks/Lab-Notes/Switching-and-Routing-Concepts.md). Collector credit; original author/permission unverified.
+- will see/sql - Copy.docx (c513625d6825): [SQL joins: row preservation and matching](Course-Unverified/Database/SQL-Join-Concepts.md). Collector credit; original author/permission unverified.
+- Notes/CSS notes.docx (dd49d478e985): exact cross-semester match; [earlier review](../Semester-07/Web-Programming/Study-Notes/CSS-Fundamentals.md).
+- Notes/HTML notes.docx (143374839c17): exact cross-semester match; [earlier review](../Semester-07/Web-Programming/Study-Notes/HTML-Fundamentals.md).
+- Notes/os final.....pdf (783f6233f296): exact cross-semester match; [earlier review](../Semester-07/Operating-Systems/Study-Notes/IPC-Critical-Region-Final-Revision.md).
+- Notes/OS.docx (ecdc1ec25e3d): exact cross-semester match; [earlier review](../Semester-07/Operating-Systems/Study-Notes/IPC-Editable-Table-Review.md).
+- Notes/SQL NOTE 19-10-25.docx (5c0b151d7d3c): exact cross-semester match; [earlier review](../Semester-07/CSE-2302-Database-Management-System-Lab/Study-Notes/SQL-Lab-Workflow-Editable-Overview.md).
+
+[Original permission register](ORIGINALS-WITHHELD.md).
