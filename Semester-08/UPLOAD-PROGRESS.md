@@ -84,3 +84,7 @@ The owner's general publishing authorization removes repeated chat-level approva
 ## Batch 05 — final disposition
 
 [Final mapping](BATCH-05-FINAL-REVIEW.md): eight new reviews, five earlier review links, fourteen exclusions. Final: 45 public reviews, five links, 44 excluded/withheld, zero pending, 94 unique contents. Zero original uploads or private backups. [Original permission register](ORIGINALS-WITHHELD.md) lists all 94 decisions.
+
+## Batch 06 — supplementary upload audit
+
+[Audit report](BATCH-06-SUPPLEMENTARY-AUDIT.md). Complete archive reread: 106 regular entries, 94 unique contents, 12 repeats. One alternate DFD export reclassified as represented by an independent version comparison. Final counts: 46 new reviews, five exact cross-semester links, 43 excluded/withheld, zero pending initial disposition. Earlier batch counts remain historical. No originals uploaded.

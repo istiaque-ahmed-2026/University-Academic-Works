@@ -70,3 +70,7 @@ Collection credit: Istiaque Ahmed Rohit. Source course and semester labels prese
 - Notes/SQL NOTE 19-10-25.docx (5c0b151d7d3c): exact cross-semester match; [earlier review](../Semester-07/CSE-2302-Database-Management-System-Lab/Study-Notes/SQL-Lab-Workflow-Editable-Overview.md).
 
 [Original permission register](ORIGINALS-WITHHELD.md).
+
+## Batch 06
+
+- system/DFD Level new.jpg (325acd63f7c2), compared with system/DFD Level 1.jpg (172d6b94bbcf): [independent version comparison](System-Analysis-and-Design/Diagram-Reviews/DFD-Level-01-Version-Comparison.md). Collector credit; original diagram authorship and redistribution rights unverified. Original images not published.

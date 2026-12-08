@@ -60,7 +60,7 @@ All 94 distinct contents have an initial disposition. No original file was uploa
 | 39578ef734ba | system/Activity 2.jpg | Image export of activity 2; editable source represented. |
 | 1cba683f85e5 | system/class diagram including controller classes.jpg | Image export; editable source represented. |
 | ef3ddc88ed77 | system/contextDiagram (1).jpg | Image export; editable source represented. |
-| 325acd63f7c2 | system/DFD Level new.jpg | Alternate visually similar level-1 DFD; distinct substantive change not established. |
+| 325acd63f7c2 | system/DFD Level new.jpg | Original withheld; independent version comparison published in Batch 06. |
 | 172d6b94bbcf | system/DFD Level 1.jpg | Image export; editable source represented. |
 | 5328f04eb635 | system/DFD0 level.jpg | Image export; editable source represented. |
 | 4c9cda88de52 | system/Domain Level Class Diagram.jpg | Image export; editable source represented. |
@@ -84,7 +84,7 @@ All 94 distinct contents have an initial disposition. No original file was uploa
 | 37c319fb4a93 | routine final.pdf | Administrative timetable; private schedule omitted. |
 | 3a8901c760e8 | Routine.pdf | Administrative timetable; private schedule omitted. |
 | 9d740f09e62e | SQL NOTE 19-10-25.docx | Shorter overlapping SQL workflow variant. |
-| 90f33ddadf92 | will see/ER diagram.pdf | Collected ERD exercise; source permission unverified. |
+| 90f33ddadf92 | will see/ER diagram.pdf | Source permission unverified; related conceptual overview already exists in Semester 07 (not an exact hash match); original withheld. |
 | eed8b3aef264 | will see/New Miccxrosoft Word Document (4) - Copy.docx | Administrative timetable withheld. |
 | d454cd1906a7 | will see/New Microsoft Word Document (2) - Copy.docx | Lecture timestamp index includes private shared-chat link; withheld. |
 | 5187ba7022ad | will see/New Microsoft Word Document (2) - Copy.pdf | Overlapping lecture timestamp index; source permission unverified. |

@@ -4,9 +4,9 @@ Collected by Istiaque Ahmed Rohit. Curated independent educational reviews. Arch
 
 | Status | Count |
 | --- | ---: |
-| New independent public reviews | 45 |
+| New independent public reviews | 46 |
 | Existing Semester 07 review links | 5 |
-| Excluded/withheld without new review | 44 |
+| Excluded/withheld without new review | 43 |
 | Pending initial disposition | 0 |
 | Unique source contents | 94 |
 | Exact original uploads | 0 |
@@ -22,7 +22,7 @@ Collected by Istiaque Ahmed Rohit. Curated independent educational reviews. Arch
 - Course Unverified: 6 reviews
 - Microprocessor and Microcontroller: 15 reviews
 - Operating Systems: 1 reviews
-- System Analysis and Design: 17 reviews
+- System Analysis and Design: 18 reviews
 
 ## Batch reports
 
@@ -32,4 +32,8 @@ Collected by Istiaque Ahmed Rohit. Curated independent educational reviews. Arch
 - [Batch 04](BATCH-04-DIAGRAM-REVIEW.md)
 - [Batch 05 final review](BATCH-05-FINAL-REVIEW.md)
 
-বাংলা: ৯৪টি স্বতন্ত্র উৎসের প্রাথমিক পর্যালোচনা সম্পন্ন। ৪৫টি স্বাধীন রিভিউ, পাঁচটি আগের রিভিউয়ের লিংক এবং ৪৪টি বাদ/স্থগিত। মূল ফাইলের অনুমতি প্রতিষ্ঠিত না হওয়ায় মূল ফাইল প্রকাশ করা হয়নি। নতুন ব্যক্তিগত ব্যাকআপ তৈরি হয়নি।
+বাংলা: ৯৪টি স্বতন্ত্র উৎসের প্রাথমিক পর্যালোচনা সম্পন্ন। ৪৬টি স্বাধীন রিভিউ, পাঁচটি আগের রিভিউয়ের লিংক এবং ৪৩টি বাদ/স্থগিত। মূল ফাইলের অনুমতি প্রতিষ্ঠিত না হওয়ায় মূল ফাইল প্রকাশ করা হয়নি। নতুন ব্যক্তিগত ব্যাকআপ তৈরি হয়নি।
+
+## Batch 06
+
+[Supplementary upload audit](BATCH-06-SUPPLEMENTARY-AUDIT.md): one new independent DFD version comparison; 46 new reviews, five exact earlier-review links, 43 excluded/withheld, zero pending initial disposition. No raw original or private backup uploaded.
