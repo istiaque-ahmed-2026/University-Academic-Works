@@ -72,3 +72,7 @@ The owner's general publishing authorization removes repeated chat-level approva
 ## Batch 02 — Microprocessor lab and project review
 
 [Detailed 14-source review](BATCH-02-MICROPROCESSOR-REVIEW.md). Reconfirmed 106 regular entries, 94 unique hashes, 12 repeats. Published eight lab-report overviews, three slide-deck overviews and one standalone ASM review; excluded two redundant personal-example screenshots. Current: 22 public (23.40%), nine excluded, 63 pending, zero exact originals or private backup. All eight CSE2203 covers specify seventh semester; retained in supplied archive with explicit provenance. Three decks identify CSE3102. Five exact Semester 07 matches remain pending link reconciliation. No program executed; embedded figures not fully inspected.
+
+## Batch 03 — project reports and planning
+
+[Detailed source mapping](BATCH-03-PROJECT-REVIEW.md). 25 independent public reviews, 0 existing-review links, 14 excluded/withheld, 55 pending, 94 unique source contents. 3 new reviews, 5 exclusions, 0 links this batch. Zero original uploads/private backups.

@@ -48,4 +48,10 @@ Collected by Istiaque Ahmed Rohit. Course group names are provisional until cour
 - [C++ object-oriented programming overview](Course-Unverified/Object-Oriented-Programming/CPP-OOP-Overview.md)
 - [Algorithm time and space complexity](Course-Unverified/Algorithms/Time-Complexity-Overview.md)
 
+## Batch 03: project reports and planning
+
+- [Ticket booking: Gantt planning review](System-Analysis-and-Design/Project-Planning/Gantt-Chart-Review.md)
+- [Critical path: timing-table review](System-Analysis-and-Design/Project-Planning/Critical-Path-Review.md)
+- [Online ticket booking: group design review](System-Analysis-and-Design/Group-Project/Online-Ticket-Booking-Design-Review.md)
+
 [Semester overview](README.md) · [Upload progress](UPLOAD-PROGRESS.md) · [Source credits](SOURCE-CREDITS.md)

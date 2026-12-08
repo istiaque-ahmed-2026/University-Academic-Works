@@ -31,3 +31,10 @@ The AI note filename references a teacher; the Java roadmap explicitly contains 
 - Notes/riscv1.asm (fed1bf6ae96e): Course placement unverified; archive contains this short standalone source. [Independent overview](Microprocessor-and-Microcontroller/Lab-Notes/RISC-V-Standalone-Assembly-Review.md).
 
 Collection credit: Istiaque Ahmed Rohit. Source course and semester labels preserved; original authorship and rights not independently established.
+
+## Batch 03
+
+- gantt_chart_ticket_booking.xlsx (15b5825a3ffb): [Ticket booking: Gantt planning review](System-Analysis-and-Design/Project-Planning/Gantt-Chart-Review.md). Collector credit; original author/permission unverified.
+- system/Critical Path.xlsx (befcbebba673): [Critical path: timing-table review](System-Analysis-and-Design/Project-Planning/Critical-Path-Review.md). Collector credit; original author/permission unverified.
+- Project Report/Group 2 ticket booking report (identifier-bearing filename omitted) (3e463cc610d7): [Online ticket booking: group design review](System-Analysis-and-Design/Group-Project/Online-Ticket-Booking-Design-Review.md). Collector credit; original author/permission unverified.
+
