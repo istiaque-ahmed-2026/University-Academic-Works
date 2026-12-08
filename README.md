@@ -11,7 +11,7 @@ A course-based index of academic work and study materials from university course
 | [Semester 03](Semester-03/README.md) | Third-semester archive and separately flagged course materials / তৃতীয় সেমিস্টারের কাজ ও যাচাই প্রয়োজন এমন উপকরণ |
 | [Semester 06](Semester-06/README.md) | Sixth-semester coursework and CraftCycle source review / ষষ্ঠ সেমিস্টারের কাজ ও CraftCycle সোর্স পর্যালোচনা |
 | [Semester 07](Semester-07/README.md) | Seventh-semester curated coursework / সপ্তম সেমিস্টার |
-| [Semester 08](Semester-08/README.md) | Eighth-semester archive, Batch 03 / অষ্টম সেমিস্টার |
+| [Semester 08](Semester-08/README.md) | Eighth-semester archive, Batch 04 / অষ্টম সেমিস্টার |
 
 ## Publication policy / প্রকাশের নীতি
 
@@ -104,3 +104,7 @@ Batch 8 completed following the owner's confirmation of instructor and group per
 ## Semester 08 — Batch 03
 
 [project reports and planning](Semester-08/BATCH-03-PROJECT-REVIEW.md). Current: 25/94 independent public reviews, 0 existing-review links, 14 excluded/withheld, 55 pending. Original files remain unpublished.
+
+## Semester 08 — Batch 04
+
+[system design diagrams](Semester-08/BATCH-04-DIAGRAM-REVIEW.md). Current: 37/94 independent public reviews, 0 existing-review links, 30 excluded/withheld, 27 pending. Original files remain unpublished.

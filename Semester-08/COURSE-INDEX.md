@@ -54,4 +54,19 @@ Collected by Istiaque Ahmed Rohit. Course group names are provisional until cour
 - [Critical path: timing-table review](System-Analysis-and-Design/Project-Planning/Critical-Path-Review.md)
 - [Online ticket booking: group design review](System-Analysis-and-Design/Group-Project/Online-Ticket-Booking-Design-Review.md)
 
+## Batch 04: system design diagrams
+
+- [Activity 3: cancellation and refunds](System-Analysis-and-Design/Diagram-Reviews/Activity-03-Cancellation.md)
+- [Activity 1: registration and login](System-Analysis-and-Design/Diagram-Reviews/Activity-01-Registration-Login.md)
+- [Activity 2: ticket booking](System-Analysis-and-Design/Diagram-Reviews/Activity-02-Booking.md)
+- [Class model: controller and boundary classes](System-Analysis-and-Design/Diagram-Reviews/Controller-Class-Model.md)
+- [Context diagram: system boundary](System-Analysis-and-Design/Diagram-Reviews/Context-Diagram.md)
+- [Data flow diagram: level 1](System-Analysis-and-Design/Diagram-Reviews/DFD-Level-01.md)
+- [Data flow diagram: level 0](System-Analysis-and-Design/Diagram-Reviews/DFD-Level-00.md)
+- [Domain-level class model](System-Analysis-and-Design/Diagram-Reviews/Domain-Class-Model.md)
+- [Entity relationship model](System-Analysis-and-Design/Diagram-Reviews/Entity-Relationship-Model.md)
+- [Sequence diagram: booking interaction](System-Analysis-and-Design/Diagram-Reviews/Sequence-Model.md)
+- [System architecture overview](System-Analysis-and-Design/Diagram-Reviews/System-Architecture.md)
+- [Use case model](System-Analysis-and-Design/Diagram-Reviews/Use-Case-Model.md)
+
 [Semester overview](README.md) · [Upload progress](UPLOAD-PROGRESS.md) · [Source credits](SOURCE-CREDITS.md)

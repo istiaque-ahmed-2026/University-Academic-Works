@@ -38,3 +38,18 @@ Collection credit: Istiaque Ahmed Rohit. Source course and semester labels prese
 - system/Critical Path.xlsx (befcbebba673): [Critical path: timing-table review](System-Analysis-and-Design/Project-Planning/Critical-Path-Review.md). Collector credit; original author/permission unverified.
 - Project Report/Group 2 ticket booking report (identifier-bearing filename omitted) (3e463cc610d7): [Online ticket booking: group design review](System-Analysis-and-Design/Group-Project/Online-Ticket-Booking-Design-Review.md). Collector credit; original author/permission unverified.
 
+## Batch 04
+
+- system/Acivity 3.odg (d97d73ae3f9a): [Activity 3: cancellation and refunds](System-Analysis-and-Design/Diagram-Reviews/Activity-03-Cancellation.md). Collector credit; original author/permission unverified.
+- system/Activity 1.odg (9a903ff40f3c): [Activity 1: registration and login](System-Analysis-and-Design/Diagram-Reviews/Activity-01-Registration-Login.md). Collector credit; original author/permission unverified.
+- system/Activity 2.odg (c708c76a7ea6): [Activity 2: ticket booking](System-Analysis-and-Design/Diagram-Reviews/Activity-02-Booking.md). Collector credit; original author/permission unverified.
+- system/class diagram including controller classes.odg (bcbf57d3031f): [Class model: controller and boundary classes](System-Analysis-and-Design/Diagram-Reviews/Controller-Class-Model.md). Collector credit; original author/permission unverified.
+- system/contextDiagram (1).odg (ba52b5f40d71): [Context diagram: system boundary](System-Analysis-and-Design/Diagram-Reviews/Context-Diagram.md). Collector credit; original author/permission unverified.
+- system/DFD Level 1.odg (bfcaf7d72a4b): [Data flow diagram: level 1](System-Analysis-and-Design/Diagram-Reviews/DFD-Level-01.md). Collector credit; original author/permission unverified.
+- system/DFD0 level.odg (c63610ba1570): [Data flow diagram: level 0](System-Analysis-and-Design/Diagram-Reviews/DFD-Level-00.md). Collector credit; original author/permission unverified.
+- system/Domain Level Class Diagram.odg (b209f3290ae4): [Domain-level class model](System-Analysis-and-Design/Diagram-Reviews/Domain-Class-Model.md). Collector credit; original author/permission unverified.
+- system/ER diagram.odg (cf85165fea71): [Entity relationship model](System-Analysis-and-Design/Diagram-Reviews/Entity-Relationship-Model.md). Collector credit; original author/permission unverified.
+- system/Sequence diagram.odg (fd64375dc95a): [Sequence diagram: booking interaction](System-Analysis-and-Design/Diagram-Reviews/Sequence-Model.md). Collector credit; original author/permission unverified.
+- system/System architectural.odg (341798c24eb9): [System architecture overview](System-Analysis-and-Design/Diagram-Reviews/System-Architecture.md). Collector credit; original author/permission unverified.
+- system/Use case diagram (1).odg (278af8a0c57f): [Use case model](System-Analysis-and-Design/Diagram-Reviews/Use-Case-Model.md). Collector credit; original author/permission unverified.
+

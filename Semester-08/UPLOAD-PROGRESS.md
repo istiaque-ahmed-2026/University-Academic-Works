@@ -76,3 +76,7 @@ The owner's general publishing authorization removes repeated chat-level approva
 ## Batch 03 — project reports and planning
 
 [Detailed source mapping](BATCH-03-PROJECT-REVIEW.md). 25 independent public reviews, 0 existing-review links, 14 excluded/withheld, 55 pending, 94 unique source contents. 3 new reviews, 5 exclusions, 0 links this batch. Zero original uploads/private backups.
+
+## Batch 04 — system design diagrams
+
+[Detailed source mapping](BATCH-04-DIAGRAM-REVIEW.md). 37 independent public reviews, 0 existing-review links, 30 excluded/withheld, 27 pending, 94 unique source contents. 12 new reviews, 16 exclusions, 0 links this batch. Zero original uploads/private backups.
