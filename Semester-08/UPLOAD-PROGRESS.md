@@ -68,3 +68,7 @@ Public coverage 10/94 = 10.64%. Initial dispositions 17/94 = 18.09%. No private 
 3. Review assembly and remaining notes, reconcile exclusions and public source mapping, and verify course index links.
 
 The owner's general publishing authorization removes repeated chat-level approvals, not third-party rights or privacy obligations. Collector credit is not proof of authorship or a license. One credential-like string in an AI note was withheld; revoke and replace it if active. No phone numbers or secrets copied. Original document images, full layouts and source code behavior have not been verified. No raw originals published.
+
+## Batch 02 — Microprocessor lab and project review
+
+[Detailed 14-source review](BATCH-02-MICROPROCESSOR-REVIEW.md). Reconfirmed 106 regular entries, 94 unique hashes, 12 repeats. Published eight lab-report overviews, three slide-deck overviews and one standalone ASM review; excluded two redundant personal-example screenshots. Current: 22 public (23.40%), nine excluded, 63 pending, zero exact originals or private backup. All eight CSE2203 covers specify seventh semester; retained in supplied archive with explicit provenance. Three decks identify CSE3102. Five exact Semester 07 matches remain pending link reconciliation. No program executed; embedded figures not fully inspected.

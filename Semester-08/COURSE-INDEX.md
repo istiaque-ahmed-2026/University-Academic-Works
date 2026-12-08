@@ -6,11 +6,32 @@ Collected by Istiaque Ahmed Rohit. Course group names are provisional until cour
 
 - [AI, machine learning, language models and retrieval](Artificial-Intelligence/Study-Notes/AI-ML-LLM-and-RAG.md)
 
-## Microprocessor and Microcontroller (3)
+## Microprocessor and Microcontroller (15)
 
 - [RISC-V assembly: expanded lab review](Microprocessor-and-Microcontroller/Lab-Notes/RISC-V-Expanded-Review.md)
 - [RISC-V assembly: basic lab review](Microprocessor-and-Microcontroller/Lab-Notes/RISC-V-Basic-Review.md)
 - [Gas sensing: classroom concept review](Microprocessor-and-Microcontroller/Lab-Notes/Gas-Sensor-Concept-Review.md)
+
+### CSE2203 lab reports (source covers specify seventh semester)
+
+- [Lab 02: ESP32 digital outputs and ultrasonic sensing](Microprocessor-and-Microcontroller/Lab-Reports/CSE2203-Lab-02-ESP32-Digital-Outputs.md)
+- [Lab 03: ESP32 indicator patterns and distance sensing](Microprocessor-and-Microcontroller/Lab-Reports/CSE2203-Lab-03-ESP32-Indicators-and-Distance.md)
+- [Lab 04: RARS character and string I/O](Microprocessor-and-Microcontroller/Lab-Reports/CSE2203-Lab-04-RARS-Character-and-String-IO.md)
+- [Lab 05: gas sensing and indicator concepts](Microprocessor-and-Microcontroller/Lab-Reports/CSE2203-Lab-05-Gas-Sensing-Concepts.md)
+- [Lab 06: RARS input and string buffers](Microprocessor-and-Microcontroller/Lab-Reports/CSE2203-Lab-06-RARS-Input-and-Buffers.md)
+- [Lab 07: RARS strings and integers](Microprocessor-and-Microcontroller/Lab-Reports/CSE2203-Lab-07-RARS-Strings-and-Integers.md)
+- [Lab 08: integer storage, addition and XOR](Microprocessor-and-Microcontroller/Lab-Reports/CSE2203-Lab-08-RARS-Memory-Add-XOR.md)
+- [Lab 09: RARS functions, loops and arrays](Microprocessor-and-Microcontroller/Lab-Reports/CSE2203-Lab-09-RARS-Functions-and-Loops.md)
+
+### CSE3102 project proposals
+
+- [Smart home automation: rain and water detection proposal](Microprocessor-and-Microcontroller/Group-Projects/CSE3102-Smart-Home-Rain-Water-Overview.md)
+- [Smart home automation: extended RFID and IoT proposal](Microprocessor-and-Microcontroller/Group-Projects/CSE3102-Smart-Home-RFID-Extended-Overview.md)
+- [Diaper wetness detection: classroom proposal](Microprocessor-and-Microcontroller/Group-Projects/CSE3102-Diaper-Wetness-Detection-Proposal.md)
+
+### Standalone assembly (course placement unverified)
+
+- [RISC-V standalone assembly: static review](Microprocessor-and-Microcontroller/Lab-Notes/RISC-V-Standalone-Assembly-Review.md)
 
 ## Bioinformatics (1)
 
