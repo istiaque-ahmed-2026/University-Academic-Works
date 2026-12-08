@@ -1,4 +1,62 @@
-# CraftCycle — Java Swing academic project
+# CraftCycle — Java academic marketplace
+
+**Academic Group Project | CSE-2200 — Design Project I | Semester 06**
+
+## ১. প্রজেক্টটি কেন তৈরি করা হয়েছে?
+
+হস্তশিল্প ও ব্যবহৃত পণ্য পুনরায় বিক্রি করার জন্য ক্রেতা ও বিক্রেতার মধ্যে একটি সহজ যোগাযোগের মাধ্যম প্রয়োজন হতে পারে। CraftCycle দলীয় একাডেমিক প্রজেক্টের লক্ষ্য ছিল এমন একটি marketplace-এর প্রোটোটাইপ তৈরি করা, যেখানে পণ্য পুনর্ব্যবহার ও circular consumption উৎসাহিত করার ধারণা তুলে ধরা যায়।
+
+একাডেমিক উদ্দেশ্য ছিল requirement analysis, object-oriented programming, GUI design, বিভিন্ন ব্যবহারকারীর ভূমিকা এবং software design-এর ধারণা বাস্তবায়ন করা। এটি মূলত Java প্রজেক্ট; Swing ব্যবহৃত হয়েছে desktop interface তৈরিতে। এটি একক ব্যক্তির কাজ নয়, CraftCycle দলের সম্মিলিত প্রজেক্ট।
+
+## ২. প্রজেক্টটি কীভাবে কাজ করে?
+
+প্রকাশিত Java সোর্সে MainUI মূল marketplace interface হিসেবে কাজ করে। পণ্য স্থানীয় ফাইল থেকে লোড ও ফিল্টার করা হয়। আলাদা buyer, seller ও admin login screens, signup, seller registration, product upload এবং cart interface রয়েছে। ব্যবহারকারীর actions Swing event listeners-এর মাধ্যমে পরিচালিত হয়। এগুলো ঐতিহাসিক প্রোটোটাইপের মডিউল; পূর্ণ checkout, payment ও authentication কার্যপ্রবাহ পরীক্ষা করা হয়নি।
+
+```mermaid
+flowchart TD
+    A[MainUI: পণ্য দেখা ও সার্চ] --> B[Login বা Signup]
+    B --> C[Buyer: cart interface]
+    B --> D[Seller: product upload]
+    B --> E[Admin interface]
+    C --> F[স্থানীয় ফাইলভিত্তিক তথ্য]
+    D --> F
+```
+
+## ৩. নিজের কম্পিউটারে কীভাবে সেটআপ করবেন?
+
+প্রয়োজন: Git, JDK (সরাসরি compilation-এর জন্য আগে JDK 21 ব্যবহৃত হয়েছে), desktop GUI সমর্থিত অপারেটিং সিস্টেম।
+
+```bash
+git clone https://github.com/istiaque-ahmed-2026/University-Academic-Works.git
+cd University-Academic-Works/Semester-06/CSE-2200-Design-Project-I/CraftCycle-Source-Review
+javac -encoding UTF-8 -d out src/com/craftcycle/*.java
+java -cp out com.craftcycle.MainUI
+```
+
+Windows PowerShell-এ একই ফোল্ডার থেকে wildcard এ সমস্যা হলে:
+
+```powershell
+$files = Get-ChildItem src/com/craftcycle -Filter *.java | ForEach-Object { $_.FullName }
+javac -encoding UTF-8 -d out $files
+java -cp out com.craftcycle.MainUI
+```
+
+GUI চালুর নির্দেশনা entry point থেকে তৈরি; GUI execution এই আপডেটে পরীক্ষা করা হয়নি। প্রকাশিত source-only সংস্করণে বাস্তব account বা product records নেই। শুধুমাত্র কাল্পনিক তথ্য দিয়ে বিচ্ছিন্ন শিক্ষামূলক পরীক্ষা করুন; বাস্তব password বা ব্যক্তিগত তথ্য ব্যবহার করবেন না।
+
+NetBeans দিয়ে খুলতে চাইলে এই ফোল্ডার Open Project করুন। বিদ্যমান Ant configuration Java 23 এবং locally configured Jcheneldar library reference চায়। Missing library resolve করতে হতে পারে; সরাসরি javac compilation এবং NetBeans build এক নয়। NetBeans build যাচাই করা হয়নি।
+
+## ব্যবহৃত প্রযুক্তি
+
+| প্রযুক্তি | উদ্দেশ্য |
+| --- | --- |
+| Java | প্রোগ্রাম লজিক ও OOP |
+| Java Swing | Desktop GUI |
+| Local text files | প্রোটোটাইপের তথ্য সংরক্ষণ |
+| NetBeans / Ant | ঐতিহাসিক IDE ও build configuration |
+
+## পূর্ববর্তী সোর্স অডিট, প্রকাশনা ও সীমাবদ্ধতা
+
+নিচে আগের সোর্স অডিট ও ক্রেডিটের তথ্য অক্ষুণ্ণ রাখা হয়েছে। পুরোনো image-withheld বিবরণ আগের প্রকাশনা ব্যাচের; পরবর্তী Batch 09-এর নোট সর্বশেষ ছবির প্রকাশনার অবস্থাকে ব্যাখ্যা করে।
 
 CraftCycle is a historical group marketplace application. This source-only review version is from the latest numbered snapshot (20) in the supplied archive.
 
