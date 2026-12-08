@@ -10,6 +10,8 @@ A course-based index of academic work and study materials from university course
 | --- | --- |
 | [Semester 03](Semester-03/README.md) | Third-semester archive and separately flagged course materials / তৃতীয় সেমিস্টারের কাজ ও যাচাই প্রয়োজন এমন উপকরণ |
 | [Semester 06](Semester-06/README.md) | Sixth-semester coursework and CraftCycle source review / ষষ্ঠ সেমিস্টারের কাজ ও CraftCycle সোর্স পর্যালোচনা |
+| [Semester 07](Semester-07/README.md) | Seventh-semester curated coursework / সপ্তম সেমিস্টার |
+| [Semester 08](Semester-08/README.md) | Eighth-semester archive, Batch 01 / অষ্টম সেমিস্টার |
 
 ## Publication policy / প্রকাশের নীতি
 
@@ -90,3 +92,7 @@ Batch 8 completed following the owner's confirmation of instructor and group per
 [Semester 07 Batch 17 final reconciliation](Semester-07/BATCH-17-FINAL-RECONCILIATION.md): complete archive and three private backup ZIPs verified; no new source upload; curated workflow closed. Nested retention counted separately.
 
 [Semester 07 course index](Semester-07/COURSE-INDEX.md) lists all 189 existing public source reviews. Batch 18 improved navigation only; final source and private backup counts remain unchanged.
+
+## Semester 08 — Batch 01
+
+[Overview](Semester-08/README.md) | [Course index](Semester-08/COURSE-INDEX.md) | [Upload progress](Semester-08/UPLOAD-PROGRESS.md) | [Credits](Semester-08/SOURCE-CREDITS.md). 106 regular entries, 94 unique contents, 12 repeats; 10 independent public notes, seven exclusions, 77 pending. Collected by Istiaque Ahmed Rohit; original authorship and redistribution rights not asserted.
