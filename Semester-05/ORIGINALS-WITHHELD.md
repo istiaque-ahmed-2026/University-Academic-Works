@@ -18,7 +18,7 @@ All 37 distinct outer contents have an initial disposition. Original files were 
 | 88d376799561 | dld complete.circ / dld incomplete 1.circ | Original withheld; [independent review](CSE-2102-Digital-Logic-Design-Lab/Circuit-Reviews/Integrated-Selector-Static-Review.md) |
 | 16438bddeaa4 | Open Ended.circ / identifier-bearing circuit filename omitted | Original withheld; [independent review](CSE-2102-Digital-Logic-Design-Lab/Circuit-Reviews/Counter-and-Indicators-Static-Review.md) |
 | b48d54751633 | Open-ended DLD report DOCX (identifier-bearing filename omitted) | Original withheld; [independent review](CSE-2102-Digital-Logic-Design-Lab/Open-Ended-Lab/Counter-Based-Indicator-Overview.md) |
-| e4d8bd8fdf49 | OOP open-ended report PDF (identifier-bearing filename omitted) | Original withheld; [independent review](CSE-2104-Object-Oriented-Programming-Lab/Open-Ended-Project/Pac-Man-Swing-Overview.md) |
+| e4d8bd8fdf49 | OOP open-ended report PDF (identifying filename omitted) | Original withheld; [public text-only PDF copy](CSE-2104-Object-Oriented-Programming-Lab/Open-Ended-Project/Pac-Man-Lab-Report-Public-Text-Copy.pdf) and existing review. |
 | a21d0a266025 | Dld/New Microsoft Word Document.docx | Original withheld; [independent review](CSE-2104-Object-Oriented-Programming-Lab/Lab-Notes/Bank-Account-Encapsulation-and-Overloading.md) |
 | 94e533a48ea9 | newworld.java | Original withheld; [independent review](CSE-2104-Object-Oriented-Programming-Lab/Source-Reviews/Console-Bank-Account.md) |
 | 496e2f089d70 | New folder (2)/Ops note for mid.docx | Original withheld; [independent review](Object-Oriented-Programming/Study-Notes/Constructor-and-Method-Overloading.md) |
@@ -39,7 +39,9 @@ All 37 distinct outer contents have an initial disposition. Original files were 
 | db651e35eaed | DLD Lab 06 PDF (identifier-bearing filename omitted) | Related integrated selector report; overlap in specifications and equations, alternate format already represented. |
 | aec424788295 | New folder (2)/Ops Q&A.pdf | Related OOP revision PDF; normalized token-sequence similarity ~85.2% to editable notes, no additional substantive topic established. |
 | 2c27b04bc4e5 | New folder (2)/phy.pdf | Identical normalized extracted text to selected physics DOCX; embedded images not fully compared. |
-| 8ecae2326514 | OOP open-ended report DOCX (identifier-bearing filename omitted) | Identical normalized extracted text to selected PDF report; original source and artwork withheld. |
+| 8ecae2326514 | OOP open-ended report DOCX (identifying filename omitted) | Original withheld; [public text-only DOCX copy](CSE-2104-Object-Oriented-Programming-Lab/Open-Ended-Project/Pac-Man-Lab-Report-Public-Text-Copy.docx). |
 | 987340bb83dc | Open-ended DLD report PDF (identifier-bearing filename omitted) | Same button/counter/indicator classroom concept as editable report; alternate wording and format, not byte-identical. |
 
 [Progress](UPLOAD-PROGRESS.md) | [Course index](COURSE-INDEX.md)
+
+Owner permission confirmation recorded in [supplementary document-format report](BATCH-04-DOCUMENT-FORMAT-PUBLICATION.md). Original bytes are not uploaded; two document-format copies are now available.

@@ -124,3 +124,5 @@ Batch 8 completed following the owner's confirmation of instructor and group per
 ## Semester 05 — completed initial review
 
 [Overview](Semester-05/README.md) | [Course index](Semester-05/COURSE-INDEX.md) | [Progress](Semester-05/UPLOAD-PROGRESS.md) | [Original permission register](Semester-05/ORIGINALS-WITHHELD.md). 40 regular entries, 37 unique contents, three exact duplicates; 21 independent reviews, 16 excluded/withheld, zero pending. One nested RAR contains one exact outer Java match, no additional unique source. Three review stages in a single commit; no original upload or private backup.
+
+[Semester 05 supplementary document-format publication](Semester-05/BATCH-04-DOCUMENT-FORMAT-PUBLICATION.md): two text-only public report copies (PDF and DOCX) added; 21 existing reviews remain. One previously excluded source now represented. Original files not uploaded.

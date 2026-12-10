@@ -39,3 +39,10 @@ Collected by Istiaque Ahmed Rohit. Course placement provisional where unverified
 - [Physics practice: mechanics collection](Course-Unverified/Physics/Study-Notes/Mechanics-Practice-Overview.md)
 
 [Overview](README.md) | [Progress](UPLOAD-PROGRESS.md) | [Credits](SOURCE-CREDITS.md) | [Original file register](ORIGINALS-WITHHELD.md)
+
+## Public document-format copies (supplementary)
+
+- [Pac-Man lab report — PDF](CSE-2104-Object-Oriented-Programming-Lab/Open-Ended-Project/Pac-Man-Lab-Report-Public-Text-Copy.pdf)
+- [Pac-Man lab report — DOCX](CSE-2104-Object-Oriented-Programming-Lab/Open-Ended-Project/Pac-Man-Lab-Report-Public-Text-Copy.docx)
+
+See [document-format publication report](BATCH-04-DOCUMENT-FORMAT-PUBLICATION.md). These are not two new independent reviews.

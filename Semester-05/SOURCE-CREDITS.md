@@ -25,3 +25,7 @@
 - New folder (2)/New Microsoft Word Document.docx (dca06cea3f6e): [Physics practice: mechanics collection](Course-Unverified/Physics/Study-Notes/Mechanics-Practice-Overview.md). Independent educational review.
 
 [Original file register](ORIGINALS-WITHHELD.md).
+
+## Document-format copies
+
+Submitted CSE2104 arcade game report: [PDF](CSE-2104-Object-Oriented-Programming-Lab/Open-Ended-Project/Pac-Man-Lab-Report-Public-Text-Copy.pdf) and [DOCX](CSE-2104-Object-Oriented-Programming-Lab/Open-Ended-Project/Pac-Man-Lab-Report-Public-Text-Copy.docx). Owner confirms publication permission; cover identifying data and third-party visuals omitted. Source-reported results retained without independent testing.

@@ -67,3 +67,7 @@ The supplied Fifth semester.zip (26,061,400 bytes) opened normally. Full ZIP CRC
 One nested RAR (642 bytes): read to end using libarchive; one regular Java entry of 1,680 bytes, SHA-256 prefix 94e533a48ea9, matches the outer newworld.java exactly. Zero additional distinct nested sources. Inner file not added to the 37-source denominator. No cross-semester hash comparison performed.
 
 Final initial disposition: 37 distinct outer sources; 21 independent public reviews (56.76%), 16 excluded/withheld without a new review, zero pending initial disposition, zero original uploads and zero private backup transfers. No original group documents, source code, graphics, personal identifiers or phone numbers republished. No full original-source rights or executable-behavior verification asserted. [Original file register](ORIGINALS-WITHHELD.md).
+
+## Batch 04 — document-format publication
+
+[Detailed report](BATCH-04-DOCUMENT-FORMAT-PUBLICATION.md). Owner confirmed permission. Published two text-only format copies of the submitted CSE2104 report (one PDF, one DOCX). 21 existing reviews unchanged; one previously excluded source represented by a public DOCX copy; 15 excluded/withheld without representation. Remaining PDF/DOCX source files without a format copy: 28. No exact original upload. Original initial-disposition counts remain historical.
