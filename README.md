@@ -9,6 +9,7 @@ A course-based index of academic work and study materials from university course
 | Semester | Contents / বিষয়বস্তু |
 | --- | --- |
 | [Semester 03](Semester-03/README.md) | Third-semester archive and separately flagged course materials / তৃতীয় সেমিস্টারের কাজ ও যাচাই প্রয়োজন এমন উপকরণ |
+| [Semester 05](Semester-05/README.md) | Fifth-semester curated coursework / পঞ্চম সেমিস্টার |
 | [Semester 06](Semester-06/README.md) | Sixth-semester coursework and CraftCycle source review / ষষ্ঠ সেমিস্টারের কাজ ও CraftCycle সোর্স পর্যালোচনা |
 | [Semester 07](Semester-07/README.md) | Seventh-semester curated coursework / সপ্তম সেমিস্টার |
 | [Semester 08](Semester-08/README.md) | Eighth-semester archive, final initial review (Batch 05) / অষ্টম সেমিস্টার |
@@ -119,3 +120,7 @@ Batch 8 completed following the owner's confirmation of instructor and group per
 ## Semester 09 — completed initial review
 
 [Overview](Semester-09/README.md) | [Course index](Semester-09/COURSE-INDEX.md) | [Progress](Semester-09/UPLOAD-PROGRESS.md) | [Original-file permission register](Semester-09/ORIGINALS-WITHHELD.md). 34 unique source contents, 26 independent public reviews, eight excluded/withheld, zero pending initial disposition. ZIP CRC passed. No original uploads or private backup transfers. Three publication stages completed in a single commit.
+
+## Semester 05 — completed initial review
+
+[Overview](Semester-05/README.md) | [Course index](Semester-05/COURSE-INDEX.md) | [Progress](Semester-05/UPLOAD-PROGRESS.md) | [Original permission register](Semester-05/ORIGINALS-WITHHELD.md). 40 regular entries, 37 unique contents, three exact duplicates; 21 independent reviews, 16 excluded/withheld, zero pending. One nested RAR contains one exact outer Java match, no additional unique source. Three review stages in a single commit; no original upload or private backup.
